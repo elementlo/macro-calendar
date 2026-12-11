@@ -1,0 +1,49 @@
+name: 更新宏观日历
+
+on:
+  schedule:
+    # 上游每天 UTC 09:00 刷新，我们延后 1 小时抓，避开高峰
+    - cron: "0 10 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "*.ics"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-calendar
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安装依赖
+        run: pip install icalendar
+
+      - name: 生成合并日历
+        run: python build_merged_ics.py
+
+      - name: 校验 ICS 合法性
+        run: python verify_ics.py
+
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add macro_core.ics
+          if git diff --staged --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore: 更新日历 $(date -u +%Y-%m-%d)"
+            git push
+          fi

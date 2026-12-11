@@ -1,0 +1,3 @@
+# ICS 必须原样保留 CRLF，禁止 Git 做换行符转换
+# binary 等价于 -diff -merge -text，即完全不转换
+*.ics binary
