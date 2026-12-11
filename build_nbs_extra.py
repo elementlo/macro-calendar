@@ -26,6 +26,11 @@ from datetime import datetime, timezone
 
 import nbs_source
 
+try:
+    import i18n_zh
+except Exception:  # 翻译模块缺失时降级为原始标题
+    i18n_zh = None
+
 OUT = "nbs_extra.ics"
 
 # 统计局指标 -> (事件标题, 是否与主日历重叠需去重, 级别)
@@ -166,14 +171,16 @@ def build():
         "X-PUBLISHED-TTL:P7D",
     ]
     for start, end, title, level, raw_name, uid in rows:
+        zh_title = i18n_zh.translate(title) if i18n_zh else title
+        zh_level = {"HIGH": "高", "MEDIUM": "中", "LOW": "低"}.get(level, level)
         lines += [
             "BEGIN:VEVENT",
             f"UID:{uid}",
             f"DTSTAMP:{now}",
             f"DTSTART:{start}",
             f"DTEND:{end}",
-            fold(f"SUMMARY:{title}"),
-            fold(f"DESCRIPTION:来源 国家统计局 {year} 年发布日程表 | 原表条目：{raw_name} | 级别 {level} | 时间为北京时间换算"),
+            fold(f"SUMMARY:{zh_title}"),
+            fold(f"DESCRIPTION:来源 国家统计局 {year} 年发布日程表 | 原表条目：{raw_name} | 重要度 {zh_level} | 时间为北京时间换算"),
             "TRANSP:TRANSPARENT",
             "END:VEVENT",
         ]
