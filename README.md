@@ -9,6 +9,12 @@
 https://elementlo.github.io/macro-calendar/macro_core.ics
 ```
 
+单独订阅中国统计局官方日程（不想要其他国家时用）：
+
+```
+https://elementlo.github.io/macro-calendar/nbs_extra.ics
+```
+
 - **Apple 日历**：文件 → 新建日历订阅，粘贴上面的地址
 - **Google 日历**：左侧「其他日历」→ 加号 → 从网址添加，粘贴上面的地址
 - **Outlook**：添加日历 → 从 Internet 订阅，粘贴上面的地址
@@ -37,11 +43,37 @@ https://elementlo.github.io/macro-calendar/macro_core.ics
 |---|---|---|
 | 新增贷款 | ✅ 13 条/年 | 源站标 LOW，已单独放行 |
 | M2 同比 | ✅ 13 条/年 | 源站标 LOW，已单独放行 |
-| 社融 (TSF) | ❌ **源站不提供** | 白名单已预留匹配规则，上游一旦提供即自动收录 |
-| M0 / M1 | ❌ **源站不提供** | 同上 |
+| 社融 (TSF) | ❌ **源站与统计局均不提供** | 白名单已预留正则，上游一旦提供自动收录 |
+| M0 / M1 | ❌ **源站与统计局均不提供** | 同上 |
 
-社融、M0、M1 在源站（MarketPulse）根本没有条目，不是被过滤掉的。若需要这三项，
-需要另接中国人民银行官网或 Wind/Choice 等数据源，本项目不含。
+社融、M0、M1 在源站（MarketPulse）和统计局日程表里都没有条目，不是被过滤掉的。
+若需要这三项，需另接中国人民银行官网或 Wind/Choice 等数据源。
+
+## 中国统计局官方日程补充（nbs_extra.ics）
+
+上游源站对中国有两个问题：**2026 年 12 月 CPI/PPI 整月缺失**，且**有 6 项指标长期不存在**。
+因此本项目额外抓取[国家统计局发布日程表](https://www.stats.gov.cn/sj/fbrc/bnxxfb/)，补齐以下指标：
+
+| 指标 | 频次 | 上游状态 |
+|---|---|---|
+| 居民消费价格指数 CPI | 月度 12 次 | 2026 年 12 月缺失 |
+| 工业生产者价格指数 PPI | 月度 12 次 | 2026 年 12 月缺失 |
+| 能源生产情况 | 月度 11 次 | 完全没有 |
+| 房地产开发和销售 | 月度 11 次 | 完全没有 |
+| 工业企业利润（工业经济效益） | 月度 11 次 | 完全没有 |
+| 全国居民收支情况 | 季度 4 次 | 完全没有 |
+| 工业产能利用率 | 季度 4 次 | 完全没有 |
+| 文化及相关产业 | 季度 4 次 | 完全没有 |
+| 季度主要行业增加值 | 季度 4 次 | 完全没有 |
+| 国民经济运行情况 | 月度 11 次 | 无对应条目 |
+| 统计公报 | 年度 1 次 | 无对应条目 |
+
+**时间接续设计**：统计局只发布**当年**日程表（当前为 2026 年版，2027 年版通常 12 月下旬发布）。
+因此 2026 年的 CPI/PPI 来自统计局、2027 年的来自上游，拼接后形成 24 个月连续覆盖。
+每年 12 月底统计局发布新版后，脚本自动切换，无需改代码。
+
+**去重**：工业增加值、社零、PMI、房价指数、固投这 5 项与上游重叠，
+脚本按「同日期 + 同指标」比对后跳过，避免日历里出现重复条目。
 
 ## 已知局限
 
@@ -55,16 +87,40 @@ https://elementlo.github.io/macro-calendar/macro_core.ics
 
 - 上游：[joaoalonsocasella/Economic_Calendar](https://github.com/joaoalonsocasella/Economic_Calendar)（MIT）
 - 其数据抓取自 MarketPulse 经济日历，GitHub Actions 每日更新
-- 本项目只做筛选与合并，不改动时间与事件内容
+- 中国补充：[国家统计局主要统计信息发布日程表](https://www.stats.gov.cn/sj/fbrc/bnxxfb/)
+- 本项目只做筛选、合并与补充，不改动上游时间与事件内容
+
+## 更新频率说明
+
+每天跑一次 Action 并不是因为数据每天都变，而是因为**发布日程会改期**：
+
+- 上游每天 UTC 09:00 刷新，抓的是各机构官网的当期日程，改期会反映在源里
+- 统计局日程表一年只发布一次（12 月下旬出下一年版本），但表内注明
+  「发布日期为初步计划，届时可能有所调整」，个别月份确实会挪动
+- 美国 BLS/BEA 在政府停摆等情况下会临时推迟发布
+
+所以每日一次的收益是**及时捕捉改期**，成本是每月约 30 次 Action（公开仓库免费额度无上限）。
+如果只关心「有没有新数据」而不在乎改期，可改成每周一次：把 cron 换成 `0 10 * * 1`。
+日历客户端侧本来就是 12 小时才拉一次，Action 频率再高也不会让客户端刷新更快。
 
 ## 本地生成
 
 ```bash
 pip install icalendar
-python build_merged_ics.py            # core 模式，生成 macro_core.ics
+python build_merged_ics.py            # core 模式，生成 macro_core.ics（含统计局补充）
 python build_merged_ics.py --mode high  # 严格 HIGH（韩国会变成 0 条）
+python build_nbs_extra.py             # 单独生成 nbs_extra.ics
 python verify_ics.py                  # 校验格式
 ```
+
+文件说明：
+
+| 文件 | 作用 |
+|---|---|
+| `build_merged_ics.py` | 主流程：抓 5 地区上游 ICS + 并入统计局补充 |
+| `nbs_source.py` | 抓取并解析统计局 HTML 日程表 |
+| `build_nbs_extra.py` | 统计局数据 → ICS（含与主日历去重） |
+| `verify_ics.py` | CI 校验：CRLF、折行、配对、事件数、CPI 连续性 |
 
 ## 许可
 

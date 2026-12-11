@@ -2,7 +2,9 @@ name: 更新宏观日历
 
 on:
   schedule:
-    # 上游每天 UTC 09:00 刷新，我们延后 1 小时抓，避开高峰
+    # 上游 MarketPulse 每日 UTC 09:00 刷新；统计局日程表一年才变一次。
+    # 每日跑一次足够：主要为了及时同步上游的改期/新增/取消。
+    # 若想更省额度，可改成每周一次： "0 10 * * 1"
     - cron: "0 10 * * *"
   workflow_dispatch:
   push:
@@ -30,8 +32,11 @@ jobs:
       - name: 安装依赖
         run: pip install icalendar
 
-      - name: 生成合并日历
+      - name: 生成主日历（含统计局补充）
         run: python build_merged_ics.py
+
+      - name: 生成统计局独立日历
+        run: python build_nbs_extra.py
 
       - name: 校验 ICS 合法性
         run: python verify_ics.py
@@ -40,7 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add macro_core.ics
+          git add macro_core.ics nbs_extra.ics
           if git diff --staged --quiet; then
             echo "无变化，跳过提交"
           else

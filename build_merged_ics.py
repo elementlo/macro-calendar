@@ -55,6 +55,8 @@ FIN_CN_PATTERNS = [
     r"New Loans",
     r"Money Supply", r"\bM0\b", r"\bM1\b", r"\bM2\b",
     r"Social Financing", r"Total Social Financing", r"\bTSF\b",
+    r"House Price Index",          # 70 城房价，源站标 LOW
+    r"Fixed Asset Investment",     # 固投，源站标 LOW
 ]
 FIN_CN_RE = re.compile("|".join(FIN_CN_PATTERNS), re.I)
 
@@ -159,6 +161,31 @@ def main():
             return datetime(2100, 1, 1)
 
     events.sort(key=sort_key)
+
+    # 并入国家统计局官方日程（补齐上游缺失的 CPI/PPI 12月、能源生产、房地产投资等）
+    if args.mode == "core":
+        try:
+            import nbs_source
+            import build_nbs_extra as nbs
+            year, nbs_raw = nbs_source.load()
+            if year:
+                # 用上游已有事件构造去重索引，避免与统计局重叠指标重复
+                existing = {}
+                for uid, dtstart, _dtend, summary, _extra in events:
+                    d = dtstart[:8]
+                    existing.setdefault(d, []).append(summary)
+                nbs_rows, skipped = nbs.generate_events(year, nbs_raw, existing)
+                added = 0
+                for start, end, title, level, raw_name, uid in nbs_rows:
+                    events.append((uid, start, end, title, []))
+                    added += 1
+                print(f"[OK] 国家统计局({year}) 补充 {added} 条（去重跳过 {skipped} 条）")
+                events.sort(key=sort_key)
+            else:
+                print("[WARN] 无法识别统计局日程表年份，跳过补充", file=sys.stderr)
+        except Exception as e:
+            print(f"[WARN] 统计局补充失败: {e}", file=sys.stderr)
+
     seen, uniq = set(), []
     for e in events:
         if e[0] in seen:
@@ -180,6 +207,10 @@ def main():
         "X-PUBLISHED-TTL:PT12H",
     ]
     for uid, dtstart, dtend, summary, extra in uniq:
+        # NBS 补充事件的 DESCRIPTION 已在 build_nbs_extra 里写好，不覆盖
+        desc = ("数据源 国家统计局官方发布日程 | 北京时间换算"
+                if uid.startswith("nbs-")
+                else "数据源 joaoalonsocasella/Economic_Calendar (MIT) | UTC 存储，由客户端转本地时区")
         lines += [
             "BEGIN:VEVENT",
             f"UID:{uid}",
@@ -187,7 +218,7 @@ def main():
             f"DTSTART:{dtstart}",
             f"DTEND:{dtend or dtstart}",
             fold(f"SUMMARY:{clean_summary(summary)}"),
-            fold("DESCRIPTION:数据源 joaoalonsocasella/Economic_Calendar (MIT) | UTC 存储，由客户端转本地时区"),
+            fold(f"DESCRIPTION:{desc}"),
         ]
         lines += [fold(x) for x in extra]
         lines += ["TRANSP:TRANSPARENT", "END:VEVENT"]

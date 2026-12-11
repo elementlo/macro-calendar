@@ -10,6 +10,7 @@ except ImportError:
     sys.exit(0)
 
 FILE = "macro_core.ics"
+EXTRA = "nbs_extra.ics"
 errors = []
 
 raw = open(FILE, "rb").read()
@@ -66,6 +67,30 @@ for e in events:
 
 print(f"事件总数: {len(events)}")
 print("地区分布: " + ", ".join(f"{k}={v}" for k, v in codes.items()))
+
+# 8. 中国 CPI 连续性：2026 由统计局补、2027 由上游供，中间不能断
+cny_cpi = sorted({str(e.get("DTSTART").dt)[:7] for e in events
+                  if str(e.get("SUMMARY", "")).startswith("CNY")
+                  and ("Consumer Price Index" in str(e.get("SUMMARY", ""))
+                       or "消费价格" in str(e.get("SUMMARY", "")))})
+if len(cny_cpi) < 20:
+    errors.append(f"中国 CPI 仅覆盖 {len(cny_cpi)} 个月，疑似断层: {cny_cpi}")
+
+# 9. 统计局独立日历
+try:
+    eraw = open(EXTRA, "rb").read()
+    etext = eraw.decode("utf-8")
+    if etext.count("\n") - etext.count("\r\n"):
+        errors.append(f"{EXTRA} 存在裸 LF")
+    ecal = Calendar.from_ical(eraw)
+    eevs = [c for c in ecal.walk() if c.name == "VEVENT"]
+    print(f"{EXTRA}: {len(eevs)} 条")
+    if len(eevs) < 50:
+        errors.append(f"{EXTRA} 事件数仅 {len(eevs)}，低于 50 条下限")
+except FileNotFoundError:
+    errors.append(f"{EXTRA} 未生成")
+except Exception as e:
+    errors.append(f"{EXTRA} 解析失败: {e}")
 
 if errors:
     print("\n校验失败:")
