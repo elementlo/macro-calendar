@@ -115,6 +115,15 @@ def clean_summary(summary):
     return re.sub(r"\((HIGH|MEDIUM|LOW)\)\s*$", "", summary).strip()
 
 
+def zh_summary(summary):
+    """去掉影响等级后缀，再翻译成中文（苹果日历直接显示这个字段）。"""
+    try:
+        import i18n_zh
+        return i18n_zh.translate(clean_summary(summary))
+    except Exception:
+        return clean_summary(summary)
+
+
 def fold(line, limit=73):
     if len(line.encode("utf-8")) <= limit:
         return line
@@ -217,7 +226,7 @@ def main():
             f"DTSTAMP:{now}",
             f"DTSTART:{dtstart}",
             f"DTEND:{dtend or dtstart}",
-            fold(f"SUMMARY:{clean_summary(summary)}"),
+            fold(f"SUMMARY:{zh_summary(summary)}"),
             fold(f"DESCRIPTION:{desc}"),
         ]
         lines += [fold(x) for x in extra]
