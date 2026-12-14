@@ -88,6 +88,7 @@ footer{
 }
 footer a{color:var(--accent); text-decoration:none}
 .load{text-align:center; padding:60px 0; color:var(--muted)}
+.hint{font-size:11.5px; color:var(--muted); margin:-14px 0 18px; padding-left:2px}
 @media(max-width:560px){
   .wrap{padding:14px 11px 44px}
   .ev{grid-template-columns:42px 1fr; gap:9px; padding:10px}
@@ -117,9 +118,10 @@ footer a{color:var(--accent); text-decoration:none}
     <div class="chip" data-region="日本">日本</div>
     <div class="chip" data-region="韩国">韩国</div>
     <div class="spacer"></div>
-    <div class="chip" id="btn-past">含过去</div>
+    <div class="chip" id="btn-past">全部历史</div>
     <input class="search" id="q" placeholder="搜索指标…">
   </div>
+  <div class="hint" id="hint"></div>
 
   <div id="list"><div class="load">正在加载数据…</div></div>
 
@@ -138,6 +140,14 @@ footer a{color:var(--accent); text-decoration:none}
 const WEEK = ['周日','周一','周二','周三','周四','周五','周六'];
 let DATA = null, REGION = '全部', Q = '', SHOW_EMPTY = false, MODE = 'data', SHOW_PAST = false;
 const TODAY = new Date().toISOString().slice(0,10);
+const LOOKBACK = 30;   // 默认回看天数，保证一打开就能看到已公布的数值
+
+function cutoffDate(){
+  if(SHOW_PAST) return '0000-00-00';
+  const d = new Date();
+  d.setDate(d.getDate() - LOOKBACK);
+  return d.toISOString().slice(0,10);
+}
 
 function regionOf(s){
   for(const r of ['美国','中国','欧元区','日本','韩国']) if(s.startsWith(r)) return r;
@@ -160,10 +170,15 @@ function render(){
     `会议与讲话 <b>${stats.event_only||0}</b> ｜ 覆盖 <b>${stats.days||0}</b> 天`;
 
   const kw = Q.trim().toLowerCase();
+  const CUT = cutoffDate();
   let html = '', shown = 0;
 
+  document.getElementById('hint').textContent = SHOW_PAST
+    ? `显示全部历史数据（${DATA.days[0]?.date || ''} 起）`
+    : `默认显示最近 ${LOOKBACK} 天至未来全部，点「全部历史」可查看更早数据`;
+
   for(const day of DATA.days){
-    if(!SHOW_PAST && day.date < TODAY) continue;
+    if(day.date < CUT) continue;
     let evs = day.events;
     if(REGION !== '全部') evs = evs.filter(e => regionOf(e.summary)===REGION);
     if(MODE === 'data') evs = evs.filter(e => e.status === 'released' || e.status === 'pending');
