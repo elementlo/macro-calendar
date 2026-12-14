@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宏观数据详情 · 美 / 欧 / 中 / 日 / 韩</title>
+<style>
+:root{
+  --bg:#ffffff; --fg:#1a1a1a; --muted:#6b7280; --line:#e5e7eb;
+  --card:#ffffff; --soft:#f9fafb; --accent:#2563eb;
+  --up:#dc2626; --down:#16a34a; --inline:#9ca3af;
+  --tag-bg:#eff6ff; --tag-fg:#1d4ed8;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f1115; --fg:#e6e8eb; --muted:#9aa3ad; --line:#252a31;
+    --card:#151920; --soft:#1a1f27; --accent:#60a5fa;
+    --up:#f87171; --down:#4ade80; --inline:#6b7280;
+    --tag-bg:#1e293b; --tag-fg:#93c5fd;
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; padding:0; background:var(--bg); color:var(--fg);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:14px; line-height:1.6; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:860px; margin:0 auto; padding:20px 16px 60px}
+header{border-bottom:1px solid var(--line); padding-bottom:16px; margin-bottom:20px}
+h1{font-size:19px; font-weight:600; margin:0 0 6px}
+.sub{color:var(--muted); font-size:12.5px}
+.stats{display:flex; gap:16px; flex-wrap:wrap; margin-top:12px; font-size:12.5px; color:var(--muted)}
+.stats b{color:var(--fg); font-weight:600}
+.toolbar{
+  display:flex; gap:8px; flex-wrap:wrap; align-items:center;
+  margin:18px 0 22px; padding:12px; background:var(--soft);
+  border-radius:10px; border:1px solid var(--line);
+}
+.chip{
+  padding:5px 11px; border-radius:999px; border:1px solid var(--line);
+  background:var(--card); color:var(--fg); font-size:12.5px; cursor:pointer;
+  user-select:none; transition:.15s;
+}
+.chip:hover{border-color:var(--accent)}
+.chip.on{background:var(--accent); color:#fff; border-color:var(--accent)}
+.chip .n{opacity:.65; margin-left:3px; font-size:11px}
+.spacer{flex:1}
+.search{
+  padding:6px 11px; border-radius:8px; border:1px solid var(--line);
+  background:var(--card); color:var(--fg); font-size:12.5px; width:150px; outline:none;
+}
+.search:focus{border-color:var(--accent)}
+.day{margin-bottom:26px}
+.dayhead{
+  display:flex; align-items:baseline; gap:10px; margin-bottom:10px;
+  position:sticky; top:0; background:var(--bg); padding:8px 0 6px; z-index:2;
+}
+.dayhead .d{font-size:15px; font-weight:600}
+.dayhead .w{font-size:12px; color:var(--muted)}
+.dayhead .c{font-size:11.5px; color:var(--muted); margin-left:auto}
+.ev{
+  display:grid; grid-template-columns:48px 1fr auto; gap:12px;
+  padding:11px 13px; margin-bottom:7px; background:var(--card);
+  border:1px solid var(--line); border-radius:9px; align-items:center;
+}
+.ev.eventonly{opacity:.72}
+.t{font-variant-numeric:tabular-nums; color:var(--muted); font-size:12.5px}
+.name{font-weight:500; font-size:13.5px}
+.meta{font-size:11.5px; color:var(--muted); margin-top:2px}
+.vals{display:flex; gap:14px; align-items:center; text-align:right}
+.v{min-width:56px}
+.v .l{font-size:10.5px; color:var(--muted); display:block; line-height:1.3}
+.v .n{font-size:14px; font-variant-numeric:tabular-nums; font-weight:500; line-height:1.35}
+.v.act .n.up{color:var(--up)}
+.v.act .n.down{color:var(--down)}
+.v.act .n.inline{color:var(--inline)}
+.na{color:var(--muted); font-weight:400; font-size:12.5px}
+.badge{
+  display:inline-block; padding:1px 6px; border-radius:4px;
+  font-size:10.5px; background:var(--tag-bg); color:var(--tag-fg); margin-left:6px;
+  vertical-align:1px;
+}
+.arrow{font-size:11px; margin-left:3px}
+.empty{text-align:center; color:var(--muted); padding:50px 0; font-size:13px}
+footer{
+  margin-top:36px; padding-top:16px; border-top:1px solid var(--line);
+  color:var(--muted); font-size:11.5px; line-height:1.75;
+}
+footer a{color:var(--accent); text-decoration:none}
+.load{text-align:center; padding:60px 0; color:var(--muted)}
+@media(max-width:560px){
+  .wrap{padding:14px 11px 44px}
+  .ev{grid-template-columns:42px 1fr; gap:9px; padding:10px}
+  .vals{grid-column:1/-1; justify-content:flex-start; gap:20px; margin-top:6px}
+  .v{min-width:auto}
+  h1{font-size:17px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>宏观数据详情</h1>
+    <div class="sub">美国 · 欧元区 · 中国 · 日本 · 韩国 ｜ 实际值 / 市场预期 / 前值</div>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="toolbar">
+    <div class="chip on" data-mode="data">有数值</div>
+    <div class="chip" data-mode="event">会议与讲话</div>
+    <div class="chip" data-mode="all">全部</div>
+    <div style="width:1px;height:20px;background:var(--line);margin:0 4px"></div>
+    <div class="chip on" data-region="全部">全部地区</div>
+    <div class="chip" data-region="美国">美国</div>
+    <div class="chip" data-region="中国">中国</div>
+    <div class="chip" data-region="欧元区">欧元区</div>
+    <div class="chip" data-region="日本">日本</div>
+    <div class="chip" data-region="韩国">韩国</div>
+    <div class="spacer"></div>
+    <div class="chip" id="btn-past">含过去</div>
+    <input class="search" id="q" placeholder="搜索指标…">
+  </div>
+
+  <div id="list"><div class="load">正在加载数据…</div></div>
+
+  <footer>
+    <div>数据源：NeoData 宏观经济日历 ｜ 发布日程：国家统计局、MarketPulse（经 joaoalonsocasella/Economic_Calendar）</div>
+    <div>数值为发布后的官方口径，未做季调统一处理；「市场预期」为各家机构预测中值，非官方预测。</div>
+    <div>颜色仅表示实际值相对预期的方向，<span style="color:var(--up)">红</span>为高于预期，<span style="color:var(--down)">绿</span>为低于预期，不代表对资产价格的判断。</div>
+    <div style="margin-top:8px">
+      <a href="https://elementlo.github.io/macro-calendar/macro_core.ics">订阅日历</a> ·
+      每交易日 22:30 自动更新
+    </div>
+  </footer>
+</div>
+
+<script>
+const WEEK = ['周日','周一','周二','周三','周四','周五','周六'];
+let DATA = null, REGION = '全部', Q = '', SHOW_EMPTY = false, MODE = 'data', SHOW_PAST = false;
+const TODAY = new Date().toISOString().slice(0,10);
+
+function regionOf(s){
+  for(const r of ['美国','中国','欧元区','日本','韩国']) if(s.startsWith(r)) return r;
+  return '其他';
+}
+
+function fmt(v){
+  if(v===null||v===undefined||v==='') return null;
+  const n = Number(v);
+  if(!isFinite(n)) return String(v);
+  if(Math.abs(n)>=10000) return n.toLocaleString('zh-CN',{maximumFractionDigits:0});
+  if(Math.abs(n)>=100) return n.toFixed(1).replace(/\.0$/,'');
+  return n.toFixed(2).replace(/\.?0+$/,'');
+}
+
+function render(){
+  const stats = DATA.stats || {};
+  document.getElementById('stats').innerHTML =
+    `已公布 <b>${stats.released||0}</b> ｜ 待公布 <b>${stats.pending||0}</b> ｜ ` +
+    `会议与讲话 <b>${stats.event_only||0}</b> ｜ 覆盖 <b>${stats.days||0}</b> 天`;
+
+  const kw = Q.trim().toLowerCase();
+  let html = '', shown = 0;
+
+  for(const day of DATA.days){
+    if(!SHOW_PAST && day.date < TODAY) continue;
+    let evs = day.events;
+    if(REGION !== '全部') evs = evs.filter(e => regionOf(e.summary)===REGION);
+    if(MODE === 'data') evs = evs.filter(e => e.status === 'released' || e.status === 'pending');
+    else if(MODE === 'event') evs = evs.filter(e => e.status === 'event');
+    else if(!SHOW_EMPTY) evs = evs.filter(e => e.status !== 'no_data');
+    if(kw) evs = evs.filter(e =>
+      e.summary.toLowerCase().includes(kw) ||
+      (e.indicator||'').toLowerCase().includes(kw));
+    if(!evs.length) continue;
+
+    const dt = new Date(day.date+'T00:00:00');
+    const isToday = day.date === new Date().toISOString().slice(0,10);
+    html += `<div class="day"><div class="dayhead">
+      <span class="d">${day.date.slice(5).replace('-','/')}</span>
+      <span class="w">${WEEK[dt.getDay()]}${isToday?' · 今天':''}</span>
+      <span class="c">${evs.length} 条</span>
+    </div>`;
+
+    for(const e of evs){
+      shown++;
+      const cls = e.status==='event' ? ' eventonly' : '';
+      let vals = '';
+
+      if(e.status==='event'){
+        vals = `<div class="vals"><span class="na">事件</span></div>`;
+      } else if(e.status==='no_data'){
+        vals = `<div class="vals"><span class="na">—</span></div>`;
+      } else {
+        const p = fmt(e.previous), f = fmt(e.forecast), a = fmt(e.actual);
+        const arrow = e.surprise==='up' ? '▲' : e.surprise==='down' ? '▼' : '';
+        const ac = e.status==='pending' ? '' : (e.surprise||'');
+        vals = `<div class="vals">
+          <div class="v"><span class="l">前值</span><span class="n">${p===null?'—':p}</span></div>
+          <div class="v"><span class="l">预期</span><span class="n">${f===null?'—':f}</span></div>
+          <div class="v act"><span class="l">实际</span><span class="n ${ac}">${
+            e.status==='pending' ? '<span class="na">待公布</span>'
+              : (a===null?'—':a + (arrow?`<span class="arrow">${arrow}</span>`:''))
+          }</span></div>
+        </div>`;
+      }
+
+      const ind = e.indicator && e.status!=='event'
+        ? `<span class="badge">${e.indicator}</span>` : '';
+      html += `<div class="ev${cls}">
+        <div class="t">${e.time||'—'}</div>
+        <div><div class="name">${e.summary.replace(/^(美国|中国|欧元区|日本|韩国)\s*/,'')}</div>
+        <div class="meta">${regionOf(e.summary)}${u2(e)}</div></div>
+        ${vals}
+      </div>`;
+    }
+    html += `</div>`;
+  }
+
+  if(!shown) html = `<div class="empty">没有匹配的事件</div>`;
+  document.getElementById('list').innerHTML = html;
+}
+
+function u2(e){
+  return e.unit ? ` · ${e.unit}` : '';
+}
+
+document.querySelectorAll('.chip[data-region]').forEach(c => {
+  c.onclick = () => {
+    document.querySelectorAll('.chip[data-region]').forEach(x => x.classList.remove('on'));
+    c.classList.add('on');
+    REGION = c.dataset.region;
+    render();
+  };
+});
+document.querySelectorAll('.chip[data-mode]').forEach(c => {
+  c.onclick = () => {
+    document.querySelectorAll('.chip[data-mode]').forEach(x => x.classList.remove('on'));
+    c.classList.add('on');
+    MODE = c.dataset.mode;
+    SHOW_EMPTY = MODE === 'all';
+    render();
+  };
+});
+document.getElementById('btn-past').onclick = ev => {
+  SHOW_PAST = !SHOW_PAST;
+  ev.target.classList.toggle('on', SHOW_PAST);
+  render();
+};
+document.getElementById('q').oninput = ev => { Q = ev.target.value; render(); };
+
+fetch('macro_data.json?t=' + Date.now())
+  .then(r => { if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+  .then(d => {
+    DATA = d;
+    const g = d.generated_at ? new Date(d.generated_at) : null;
+    if(g) document.querySelector('.sub').textContent +=
+      `　·　更新于 ${g.toLocaleString('zh-CN',{hour12:false})}`;
+    render();
+  })
+  .catch(err => {
+    document.getElementById('list').innerHTML =
+      `<div class="empty">数据加载失败：${err.message}<br><br>
+       请确认 macro_data.json 已生成并部署。</div>`;
+  });
+</script>
+</body>
+</html>

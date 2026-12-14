@@ -1,0 +1,920 @@
+[
+ {
+  "query": "CPI",
+  "country": "中国",
+  "rows": [
+   {
+    "date": "2026/10/14",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国9月CPI年率(%)",
+    "region": "中国",
+    "previous": "0.8",
+    "predict": "1",
+    "current": "0.9"
+   },
+   {
+    "date": "2026/10/14",
+    "time": "09:30",
+    "importance": "不重要",
+    "name": "中国9月CPI月率(%)",
+    "region": "中国",
+    "previous": "0.4",
+    "predict": "0.3",
+    "current": "0.2"
+   },
+   {
+    "date": "2026/11/09",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国10月CPI年率(%)",
+    "region": "中国",
+    "previous": "0.9",
+    "predict": "0.8",
+    "current": "0.7"
+   },
+   {
+    "date": "2026/11/09",
+    "time": "09:30",
+    "importance": "不重要",
+    "name": "中国10月CPI月率(%)",
+    "region": "中国",
+    "previous": "0.2",
+    "predict": "0",
+    "current": "0"
+   },
+   {
+    "date": "2026/12/09",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国11月CPI年率(%)",
+    "region": "中国",
+    "previous": "0.7",
+    "predict": "0.6",
+    "current": "0.6"
+   },
+   {
+    "date": "2026/12/09",
+    "time": "09:30",
+    "importance": "不重要",
+    "name": "中国11月CPI月率(%)",
+    "region": "中国",
+    "previous": "0",
+    "predict": "-0.2",
+    "current": "-0.2"
+   },
+   {
+    "date": "2027/01/09",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国12月CPI年率(%)",
+    "region": "中国",
+    "previous": "0.6",
+    "predict": "\"\"",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/09",
+    "time": "09:30",
+    "importance": "不重要",
+    "name": "中国12月CPI月率(%)",
+    "region": "中国",
+    "previous": "-0.2",
+    "predict": "\"\"",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "PPI",
+  "country": "中国",
+  "rows": [
+   {
+    "date": "2026/10/14",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国9月PPI年率(%)",
+    "region": "中国",
+    "previous": "3.8",
+    "predict": "4.5",
+    "current": "5"
+   },
+   {
+    "date": "2026/10/14",
+    "time": "09:30",
+    "importance": "不重要",
+    "name": "中国9月PPI月率(%)",
+    "region": "中国",
+    "previous": "0.4",
+    "predict": "\"\"",
+    "current": "1.2"
+   },
+   {
+    "date": "2026/11/09",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国10月PPI年率(%)",
+    "region": "中国",
+    "previous": "5",
+    "predict": "5.3",
+    "current": "5.7"
+   },
+   {
+    "date": "2026/11/09",
+    "time": "09:30",
+    "importance": "不重要",
+    "name": "中国10月PPI月率(%)",
+    "region": "中国",
+    "previous": "1.2",
+    "predict": "\"\"",
+    "current": "0.7"
+   },
+   {
+    "date": "2026/12/09",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国11月PPI年率(%)",
+    "region": "中国",
+    "previous": "5.7",
+    "predict": "5.2",
+    "current": "5.3"
+   },
+   {
+    "date": "2026/12/09",
+    "time": "09:30",
+    "importance": "不重要",
+    "name": "中国11月PPI月率(%)",
+    "region": "中国",
+    "previous": "0.7",
+    "predict": "\"\"",
+    "current": "-0.3"
+   },
+   {
+    "date": "2027/01/09",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国12月PPI年率(%)",
+    "region": "中国",
+    "previous": "5.3",
+    "predict": "\"\"",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "社会融资",
+  "country": "中国",
+  "rows": [
+   {
+    "date": "2026/11/13",
+    "time": "16:00",
+    "importance": "重要",
+    "name": "中国10月社会融资规模-年初至今(亿元)",
+    "region": "中国",
+    "previous": "274600",
+    "predict": "289080",
+    "current": "286100"
+   },
+   {
+    "date": "2026/12/14",
+    "time": "16:00",
+    "importance": "重要",
+    "name": "中国11月社会融资规模-年初至今(亿元)",
+    "region": "中国",
+    "previous": "286100",
+    "predict": "305000",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "工业增加值",
+  "country": "中国",
+  "rows": [
+   {
+    "date": "2026/11/16",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国10月规模以上工业增加值年率-单月(%)",
+    "region": "中国",
+    "previous": "5.5",
+    "predict": "5.3",
+    "current": "4.8"
+   },
+   {
+    "date": "2026/11/16",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国10月规模以上工业增加值年率-年初至今(%)",
+    "region": "中国",
+    "previous": "5.3",
+    "predict": "\"\"",
+    "current": "5.3"
+   },
+   {
+    "date": "2026/12/15",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国11月规模以上工业增加值年率-单月(%)",
+    "region": "中国",
+    "previous": "4.8",
+    "predict": "4.9",
+    "current": "未公布"
+   },
+   {
+    "date": "2026/12/15",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国11月规模以上工业增加值年率-年初至今(%)",
+    "region": "中国",
+    "previous": "5.3",
+    "predict": "\"\"",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "PMI",
+  "country": "中国",
+  "rows": [
+   {
+    "date": "2026/11/30",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国11月官方制造业PMI",
+    "region": "中国",
+    "previous": "49.3",
+    "predict": "49.4",
+    "current": "49.4"
+   },
+   {
+    "date": "2026/12/01",
+    "time": "09:45",
+    "importance": "重要",
+    "name": "中国11月RatingDog制造业PMI",
+    "region": "中国",
+    "previous": "52",
+    "predict": "51.5",
+    "current": "51.6"
+   },
+   {
+    "date": "2026/12/03",
+    "time": "09:45",
+    "importance": "重要",
+    "name": "中国11月RatingDog服务业PMI",
+    "region": "中国",
+    "previous": "50.8",
+    "predict": "50.5",
+    "current": "51.4"
+   },
+   {
+    "date": "2026/12/31",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国12月官方制造业PMI",
+    "region": "中国",
+    "previous": "49.4",
+    "predict": "\"\"",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "PPI",
+  "country": "美国",
+  "rows": [
+   {
+    "date": "2026/11/13",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国10月PPI年率(%)",
+    "region": "美国",
+    "previous": "6.3",
+    "predict": "6.6",
+    "current": "6.5"
+   },
+   {
+    "date": "2026/11/13",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国10月核心PPI年率(%)",
+    "region": "美国",
+    "previous": "5",
+    "predict": "5",
+    "current": "5"
+   }
+  ]
+ },
+ {
+  "query": "ADP就业",
+  "country": "美国",
+  "rows": [
+   {
+    "date": "2026/11/04",
+    "time": "21:15",
+    "importance": "重要",
+    "name": "美国10月ADP就业人数变动(万)",
+    "region": "美国",
+    "previous": "9",
+    "predict": "6.5",
+    "current": "8.6"
+   },
+   {
+    "date": "2026/12/02",
+    "time": "21:15",
+    "importance": "重要",
+    "name": "美国11月ADP就业人数变动(万)",
+    "region": "美国",
+    "previous": "8.6",
+    "predict": "8",
+    "current": "7.6"
+   }
+  ]
+ },
+ {
+  "query": "利率",
+  "country": "欧元区",
+  "rows": [
+   {
+    "date": "2026/12/17",
+    "time": "21:15",
+    "importance": "重要",
+    "name": "欧元区12月欧洲央行主要再融资利率(%)",
+    "region": "欧元区",
+    "previous": "2.65",
+    "predict": "2.9",
+    "current": "未公布"
+   },
+   {
+    "date": "2026/12/17",
+    "time": "21:15",
+    "importance": "重要",
+    "name": "欧元区12月欧洲央行存款机制利率(%)",
+    "region": "欧元区",
+    "previous": "2.5",
+    "predict": "2.75",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "利率",
+  "country": "日本",
+  "rows": [
+   {
+    "date": "2026/12/18",
+    "time": "11:00",
+    "importance": "重要",
+    "name": "日本12月18日央行政策基准利率(%)",
+    "region": "日本",
+    "previous": "1.25",
+    "predict": "1.5",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "CPI",
+  "country": "日本",
+  "rows": [
+   {
+    "date": "2026/11/20",
+    "time": "07:30",
+    "importance": "重要",
+    "name": "日本10月全国CPI年率(%)",
+    "region": "日本",
+    "previous": "2.1",
+    "predict": "2.5",
+    "current": "2.3"
+   },
+   {
+    "date": "2026/11/20",
+    "time": "07:30",
+    "importance": "重要",
+    "name": "日本10月全国核心CPI年率(%)",
+    "region": "日本",
+    "previous": "2.1",
+    "predict": "2.3",
+    "current": "2.2"
+   },
+   {
+    "date": "2026/11/27",
+    "time": "07:30",
+    "importance": "重要",
+    "name": "日本11月东京CPI年率(%)",
+    "region": "日本",
+    "previous": "2.8",
+    "predict": "3",
+    "current": "2.8"
+   },
+   {
+    "date": "2026/12/18",
+    "time": "07:30",
+    "importance": "重要",
+    "name": "日本11月全国CPI年率(%)",
+    "region": "日本",
+    "previous": "2.3",
+    "predict": "\"\"",
+    "current": "未公布"
+   },
+   {
+    "date": "2026/12/18",
+    "time": "07:30",
+    "importance": "重要",
+    "name": "日本11月全国核心CPI年率(%)",
+    "region": "日本",
+    "previous": "2.2",
+    "predict": "2.6",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "非农就业",
+  "country": "美国",
+  "rows": [
+   {
+    "date": "2026/10/02",
+    "time": "20:30",
+    "importance": "重要",
+    "name": "美国9月私营企业非农就业人数变动(万)",
+    "region": "美国",
+    "previous": "8.9",
+    "predict": "8.5",
+    "current": "4.6"
+   },
+   {
+    "date": "2026/10/02",
+    "time": "20:30",
+    "importance": "重要",
+    "name": "美国9月非农就业人口变动季调后(万)",
+    "region": "美国",
+    "previous": "13.3",
+    "predict": "9",
+    "current": "2.9"
+   },
+   {
+    "date": "2026/11/06",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国10月私营企业非农就业人数变动(万)",
+    "region": "美国",
+    "previous": "7.8",
+    "predict": "6.4",
+    "current": "15.9"
+   },
+   {
+    "date": "2026/11/06",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国10月非农就业人口变动季调后(万)",
+    "region": "美国",
+    "previous": "6",
+    "predict": "6.5",
+    "current": "16.5"
+   },
+   {
+    "date": "2026/12/04",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国11月私营企业非农就业人数变动(万)",
+    "region": "美国",
+    "previous": "14.4",
+    "predict": "8.6",
+    "current": "0.6"
+   },
+   {
+    "date": "2026/12/04",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国11月非农就业人口变动季调后(万)",
+    "region": "美国",
+    "previous": "14.4",
+    "predict": "9",
+    "current": "-0.6"
+   },
+   {
+    "date": "2027/01/08",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国12月私营企业非农就业人数变动(万)",
+    "region": "美国",
+    "previous": "0.6",
+    "predict": "\"\"",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/08",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国12月非农就业人口变动季调后(万)",
+    "region": "美国",
+    "previous": "-0.6",
+    "predict": "\"\"",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "失业率",
+  "country": "美国",
+  "rows": [
+   {
+    "date": "2026/10/02",
+    "time": "20:30",
+    "importance": "重要",
+    "name": "美国9月失业率:U3:季调(%)",
+    "region": "美国",
+    "previous": "4.100000",
+    "predict": "4.1",
+    "current": "4.200000"
+   },
+   {
+    "date": "2026/11/06",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国10月失业率:U3:季调(%)",
+    "region": "美国",
+    "previous": "4.200000",
+    "predict": "4.2",
+    "current": "4.100000"
+   },
+   {
+    "date": "2026/12/04",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国11月失业率:U3:季调(%)",
+    "region": "美国",
+    "previous": "4.100000",
+    "predict": "4.1",
+    "current": "4.000000"
+   },
+   {
+    "date": "2027/01/08",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国12月失业率:U3:季调(%)",
+    "region": "美国",
+    "previous": "4.000000",
+    "predict": "\"\"",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "CPI",
+  "country": "美国",
+  "rows": [
+   {
+    "date": "2026/10/14",
+    "time": "20:30",
+    "importance": "重要",
+    "name": "美国9月CPI:1982-1984年=100:非季调:当期同比(%)",
+    "region": "美国",
+    "previous": "3.400000",
+    "predict": "3.6",
+    "current": "3.700000"
+   },
+   {
+    "date": "2026/10/14",
+    "time": "20:30",
+    "importance": "重要",
+    "name": "美国9月核心CPI:1982-1984年=100:非季调:当期同比(%)",
+    "region": "美国",
+    "previous": "2.400000",
+    "predict": "2.5",
+    "current": "2.600000"
+   },
+   {
+    "date": "2026/10/14",
+    "time": "20:30",
+    "importance": "不重要",
+    "name": "美国9月CPI:1982-1984年=100:季调:环比(%)",
+    "region": "美国",
+    "previous": "0.400000",
+    "predict": "0.6",
+    "current": "0.600000"
+   },
+   {
+    "date": "2026/11/10",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国10月CPI:1982-1984年=100:非季调:当期同比(%)",
+    "region": "美国",
+    "previous": "3.700000",
+    "predict": "3.6",
+    "current": "3.500000"
+   },
+   {
+    "date": "2026/11/10",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国10月核心CPI年率未季调(%)",
+    "region": "美国",
+    "previous": "2.6",
+    "predict": "2.9",
+    "current": "2.9"
+   },
+   {
+    "date": "2026/11/10",
+    "time": "21:30",
+    "importance": "不重要",
+    "name": "美国10月CPI:1982-1984年=100:季调:环比(%)",
+    "region": "美国",
+    "previous": "0.600000",
+    "predict": "0.3",
+    "current": "0.400000"
+   },
+   {
+    "date": "2026/12/10",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国11月CPI:1982-1984年=100:非季调:当期同比(%)",
+    "region": "美国",
+    "previous": "3.700000",
+    "predict": "3.7",
+    "current": "3.700000"
+   },
+   {
+    "date": "2026/12/10",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国10月核心CPI年率未季调(%)",
+    "region": "美国",
+    "previous": "2.6",
+    "predict": "2.9",
+    "current": "2.9"
+   },
+   {
+    "date": "2026/12/10",
+    "time": "21:30",
+    "importance": "不重要",
+    "name": "美国11月CPI:1982-1984年=100:季调:环比(%)",
+    "region": "美国",
+    "previous": "0.400000",
+    "predict": "-0.1",
+    "current": "-0.100000"
+   }
+  ]
+ },
+ {
+  "query": "利率",
+  "country": "中国",
+  "rows": [
+   {
+    "date": "2026/10/20",
+    "time": "09:00",
+    "importance": "重要",
+    "name": "中国10月一年期贷款市场报价利率LPR(%)",
+    "region": "中国",
+    "previous": "3",
+    "predict": "",
+    "current": "3"
+   },
+   {
+    "date": "2026/10/20",
+    "time": "09:00",
+    "importance": "重要",
+    "name": "中国10月五年期贷款市场报价利率LPR(%)",
+    "region": "中国",
+    "previous": "3.5",
+    "predict": "",
+    "current": "3.5"
+   },
+   {
+    "date": "2026/11/20",
+    "time": "09:00",
+    "importance": "重要",
+    "name": "中国11月一年期贷款市场报价利率LPR(%)",
+    "region": "中国",
+    "previous": "3",
+    "predict": "3",
+    "current": "3"
+   },
+   {
+    "date": "2026/11/20",
+    "time": "09:00",
+    "importance": "重要",
+    "name": "中国11月五年期贷款市场报价利率LPR(%)",
+    "region": "中国",
+    "previous": "3.5",
+    "predict": "3.5",
+    "current": "3.5"
+   },
+   {
+    "date": "2026/12/21",
+    "time": "09:00",
+    "importance": "重要",
+    "name": "中国12月一年期贷款市场报价利率LPR(%)",
+    "region": "中国",
+    "previous": "3",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2026/12/21",
+    "time": "09:00",
+    "importance": "重要",
+    "name": "中国12月五年期贷款市场报价利率LPR(%)",
+    "region": "中国",
+    "previous": "3.5",
+    "predict": "",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "货币供应",
+  "country": "中国",
+  "rows": [
+   {
+    "date": "2026/11/13",
+    "time": "16:00",
+    "importance": "重要",
+    "name": "中国10月M0货币供应年率(%)",
+    "region": "中国",
+    "previous": "10.6",
+    "predict": "",
+    "current": "10.7"
+   },
+   {
+    "date": "2026/11/13",
+    "time": "16:00",
+    "importance": "重要",
+    "name": "中国10月M1货币供应年率(%)",
+    "region": "中国",
+    "previous": "3.2",
+    "predict": "3.3",
+    "current": "4.4"
+   },
+   {
+    "date": "2026/11/13",
+    "time": "16:00",
+    "importance": "重要",
+    "name": "中国10月M2货币供应年率(%)",
+    "region": "中国",
+    "previous": "5",
+    "predict": "7.2",
+    "current": "7.2"
+   }
+  ]
+ },
+ {
+  "query": "人民币贷款",
+  "country": "中国",
+  "rows": [
+   {
+    "date": "2026/11/13",
+    "time": "16:00",
+    "importance": "重要",
+    "name": "中国10月新增人民币贷款-年初至今(亿元)",
+    "region": "中国",
+    "previous": "115200",
+    "predict": "116000",
+    "current": "114200"
+   },
+   {
+    "date": "2026/12/14",
+    "time": "16:00",
+    "importance": "重要",
+    "name": "中国11月新增人民币贷款-年初至今(亿元)",
+    "region": "中国",
+    "previous": "114200",
+    "predict": "116200",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "社会消费品零售",
+  "country": "中国",
+  "rows": [
+   {
+    "date": "2026/10/19",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国9月社会消费品零售总额年率(%)",
+    "region": "中国",
+    "previous": "0.4",
+    "predict": "0.6",
+    "current": "1.1"
+   },
+   {
+    "date": "2026/10/19",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国9月社会消费品零售总额年率-年初至今(%)",
+    "region": "中国",
+    "previous": "1.13",
+    "predict": "",
+    "current": "1.13"
+   },
+   {
+    "date": "2026/11/16",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国10月社会消费品零售总额年率(%)",
+    "region": "中国",
+    "previous": "1.1",
+    "predict": "0.8",
+    "current": "0.4"
+   },
+   {
+    "date": "2026/11/16",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国10月社会消费品零售总额年率-年初至今(%)",
+    "region": "中国",
+    "previous": "1.13",
+    "predict": "",
+    "current": "1"
+   },
+   {
+    "date": "2026/12/15",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国11月社会消费品零售总额年率(%)",
+    "region": "中国",
+    "previous": "0.4",
+    "predict": "0.7",
+    "current": "未公布"
+   },
+   {
+    "date": "2026/12/15",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国11月社会消费品零售总额年率-年初至今(%)",
+    "region": "中国",
+    "previous": "1",
+    "predict": "",
+    "current": "未公布"
+   }
+  ]
+ },
+ {
+  "query": "出口",
+  "country": "中国",
+  "rows": [
+   {
+    "date": "2026/11/10",
+    "time": "10:30",
+    "importance": "重要",
+    "name": "中国10月出口年率-人民币计价(%)",
+    "region": "中国",
+    "previous": "29.6",
+    "predict": "",
+    "current": "28.7"
+   },
+   {
+    "date": "2026/11/10",
+    "time": "10:30",
+    "importance": "重要",
+    "name": "中国10月出口年率-美元计价(%)",
+    "region": "中国",
+    "previous": "36.3",
+    "predict": "33.5",
+    "current": "35.2"
+   },
+   {
+    "date": "2026/12/08",
+    "time": "10:30",
+    "importance": "重要",
+    "name": "中国11月出口年率-人民币计价(%)",
+    "region": "中国",
+    "previous": "28.7",
+    "predict": "",
+    "current": "23.4"
+   },
+   {
+    "date": "2026/12/08",
+    "time": "10:30",
+    "importance": "重要",
+    "name": "中国11月出口年率-美元计价(%)",
+    "region": "中国",
+    "previous": "35.2",
+    "predict": "30.5",
+    "current": "30.2"
+   },
+   {
+    "date": "2027/01/07",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国12月出口年率-人民币计价(%)",
+    "region": "中国",
+    "previous": "23.4",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/07",
+    "time": "09:30",
+    "importance": "重要",
+    "name": "中国12月出口年率-美元计价(%)",
+    "region": "中国",
+    "previous": "30.2",
+    "predict": "",
+    "current": "未公布"
+   }
+  ]
+ }
+]
