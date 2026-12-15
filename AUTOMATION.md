@@ -98,17 +98,41 @@ python3 fetch_macro_data.py
 ```bash
 git add macro_data.json nd_raw.json
 git commit -m "chore: 更新宏观数据 $(date +%F)"
-git push
 ```
 
-推送用 HTTPS + token（SSH 在沙箱里会被拒）：
+**推送必须显式用 HTTPS 地址。** 仓库的 `origin` 配的是 SSH（`git@github.com:...`），
+沙箱拒绝读取 `~/.ssh/`，裸 `git push` / `git fetch origin` 会报
+`Permission denied (publickey)`：
 
 ```bash
 TOKEN=$(gh auth token)
-git push "https://x-access-token:${TOKEN}@github.com/elementlo/macro-calendar.git" main
+test -n "$TOKEN" || { echo "token 为空，中止"; exit 1; }
+
+git fetch "https://x-access-token:${TOKEN}@github.com/elementlo/macro-calendar.git" main
+git rebase FETCH_HEAD
+GIT_TERMINAL_PROMPT=0 git push "https://x-access-token:${TOKEN}@github.com/elementlo/macro-calendar.git" main
 ```
 
-若被远端 Action 抢先提交，先 `git fetch` + `git rebase FETCH_HEAD`，
+> **关于 `Invalid username or token`（2026-12-15 已查清，别再误判）**
+>
+> `gh auth token` 返回的是 `gho_` 前缀的 OAuth token，**它可以正常用于 git HTTPS push**，
+> 不是问题所在。实测对照：
+>
+> | 输入 | `push --dry-run` 结果 |
+> |---|---|
+> | 真实 `gho_` token | `rejected (fetch first)` ← 鉴权通过，只是远端有新提交 |
+> | 故意写错的 token | `Invalid username or token` |
+> | 空 token | `Invalid username or token` |
+>
+> 所以报这个错时**先检查 `$TOKEN` 是否为空**。最常见的成因是把
+> `TOKEN=$(gh auth token)` 写进 `&&` 长链里，前面的命令（如 `git commit` 无变更）
+> 返回非 0，链断在赋值之前，后面的 `git push` 用 `;` 照常执行 → 展开成
+> `https://x-access-token:@github.com/...` → 空 token → 这个报错。
+>
+> 另外注意：`git ls-remote` 读公开仓库**不校验 token**，用错误 token 也能成功，
+> 不能用它来验证 token 有效性。要验证就用 `push --dry-run`。
+
+若被远端 Action 抢先提交，先 fetch + rebase 再推。
 `macro_data.json` 冲突时**重新跑 `fetch_macro_data.py` 再 add**，不要手工解冲突。
 
 ## 失败处置
