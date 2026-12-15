@@ -65,10 +65,39 @@ h1{font-size:19px; font-weight:600; margin:0 0 5px}
 }
 .clearbtn.show{display:block}
 
+/* 日期跳转 */
+.jump{
+  padding:4px 10px; border-radius:999px; border:1px solid var(--line);
+  background:var(--card); color:var(--fg); font-size:12.5px;
+  cursor:pointer; white-space:nowrap;
+}
+.jump:hover{border-color:var(--accent); color:var(--accent)}
+.dateinput{
+  padding:3px 7px; border-radius:8px; border:1px solid var(--line);
+  background:var(--card); color:var(--fg); font-size:12px;
+  outline:none; font-family:inherit; width:132px; cursor:pointer;
+}
+.dateinput:focus{border-color:var(--accent)}
+.dateinput::-webkit-calendar-picker-indicator{cursor:pointer; opacity:.55}
+
+/* 顶部/底部加载提示 */
+.loadmore{
+  text-align:center; color:var(--muted); font-size:12px;
+  padding:14px 0 6px; min-height:34px;
+}
+.loadmore.hidden{display:none}
+.loadmore button{
+  border:1px solid var(--line); background:var(--card); color:var(--accent);
+  font-size:12.5px; padding:5px 14px; border-radius:999px; cursor:pointer;
+  font-family:inherit;
+}
+.loadmore button:hover{border-color:var(--accent)}
+.loadend{color:var(--muted); font-size:12px}
+
 .day{margin-bottom:18px}
 .dayhead{
   display:flex; align-items:baseline; gap:9px; margin-bottom:7px;
-  padding:5px 0 3px; scroll-margin-top:112px;
+  padding:5px 0 3px; scroll-margin-top:var(--stick-offset, 112px);
 }
 .dayhead .d{font-size:15px; font-weight:600; font-variant-numeric:tabular-nums}
 .dayhead .w{font-size:12px; color:var(--muted)}
@@ -83,8 +112,11 @@ h1{font-size:19px; font-weight:600; margin:0 0 5px}
   display:grid; grid-template-columns:44px 1fr auto; gap:11px;
   padding:10px 12px; margin-bottom:6px; background:var(--card);
   border:1px solid var(--line); border-radius:8px; align-items:center;
-  content-visibility:auto; contain-intrinsic-size:auto 58px;
 }
+
+/* 明确禁用浏览器原生滚动锚定。
+   向上插入内容时我们自己按锚点元素补偿；两套机制同时生效会叠加成两次跳动。 */
+html{overflow-anchor:none}
 .ev.eventonly{opacity:.68}
 .ev.minor{opacity:.8}
 .t{font-variant-numeric:tabular-nums; color:var(--muted); font-size:12.5px}
@@ -124,6 +156,23 @@ h1{font-size:19px; font-weight:600; margin:0 0 5px}
 .fab.show{display:flex}
 .fab:hover{border-color:var(--accent); color:var(--accent)}
 
+/* 轻提示：跳转没命中目标日、或临时放开了筛选时说明情况 */
+.toast{
+  position:fixed; left:50%; bottom:88px; transform:translateX(-50%) translateY(8px);
+  max-width:88vw; padding:9px 16px; border-radius:10px;
+  background:var(--fg); color:var(--bg); font-size:12.5px; line-height:1.5;
+  box-shadow:0 4px 18px rgba(0,0,0,.22);
+  opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; z-index:40;
+  display:flex; align-items:center; gap:10px;
+}
+.toast.show{opacity:.96; transform:translateX(-50%) translateY(0); pointer-events:auto}
+.toast-act{
+  flex:none; border:none; border-radius:6px; cursor:pointer;
+  padding:3px 9px; font-size:12px; font-family:inherit; font-weight:500;
+  background:rgba(127,127,127,.28); color:inherit;
+}
+.toast-act:hover{background:rgba(127,127,127,.45)}
+
 footer{
   margin-top:26px; padding-top:16px; border-top:1px solid var(--line);
   color:var(--muted); font-size:11.5px; line-height:1.8;
@@ -144,7 +193,7 @@ footer .warn b{color:var(--fg)}
   h1{font-size:17px}
   .search{width:104px}
   .fab{right:14px; bottom:18px}
-  .dayhead{scroll-margin-top:128px}
+  .dayhead{scroll-margin-top:var(--stick-offset, 128px)}
 }
 </style>
 </head>
@@ -158,10 +207,15 @@ footer .warn b{color:var(--fg)}
 
   <div class="toolbar" id="toolbar">
     <div class="trow">
-      <div class="chip on" data-range="today">今天起</div>
+      <div class="chip on" data-range="all">全部时间</div>
+      <div class="chip" data-range="today">今天起</div>
       <div class="chip" data-range="week">本周</div>
       <div class="chip" data-range="month">近一月</div>
-      <div class="chip" data-range="all">全部</div>
+      <div class="sep"></div>
+      <button class="jump" id="jumpbtn" title="跳到指定日期">
+        <span>跳到日期</span>
+      </button>
+      <input type="date" class="dateinput" id="jumpdate">
       <div class="spacer"></div>
       <div class="searchwrap">
         <input class="search" id="q" placeholder="搜索指标…">
@@ -185,11 +239,14 @@ footer .warn b{color:var(--fg)}
     </div>
   </div>
 
+  <div id="topmore" class="loadmore hidden"></div>
   <div id="list"><div class="load">正在加载数据…</div></div>
   <div id="end"></div>
 
   <footer>
     <div class="warn">
+      <b>怎么翻</b>：打开默认停在今天，<b>往上滚</b>看更早的历史，<b>往下滚</b>看后面的日程，滚到边缘会自动接着加载。要精确回到某一天，用工具栏的「跳到日期」，或点右下角「回到今天」。列表只渲染可视区附近的日期，所以再长的历史也不会卡。
+      <br><br>
       <b>数据更新节奏</b>：每天 <b>22:30</b> 自动抓取一次，页面本身不实时请求数据源（数据源的凭证是私有的，不能放进公开页面）。刷新浏览器只会重新读取已部署的数据文件，不会触发新的抓取。
       <br>
       <b>关于实际值的延迟</b>：数据源对已发布事件的实际值是<b>陆续回填</b>的，通常在公布后几小时内补齐，个别指标会到次日。所以当天较晚公布、或回填较慢的数据，往往要等到次日 22:30 那次更新后才显示。顶部「更新于」会显示数据有多旧，超过 26 小时会标红提醒。
@@ -211,7 +268,6 @@ footer .warn b{color:var(--fg)}
 
 const WEEK = ['周日','周一','周二','周三','周四','周五','周六'];
 const REGIONS = ['美国','中国','欧元区','日本','韩国'];
-const BATCH = 12;            // 每批渲染天数，避免一次性插入大量节点
 
 // 用本地日期，不用 toISOString（那是 UTC，东八区 0–8 点会差一天）
 function ymd(d){
@@ -220,14 +276,21 @@ function ymd(d){
 }
 function todayStr(){ return ymd(new Date()); }
 function shiftDays(n){ const d = new Date(); d.setDate(d.getDate()+n); return ymd(d); }
+// 对任意 YYYY-MM-DD 加减天数
+function shiftDate(dateStr, n){
+  const d = new Date(dateStr + 'T00:00:00');
+  d.setDate(d.getDate() + n);
+  return ymd(d);
+}
 
 const TODAY = todayStr();
 
 const state = {
   raw: null,
-  days: [],
-  cursor: 0,
-  range: 'today',
+  days: [],       // 过滤后的全部日期（升序）
+  lo: 0,          // 已渲染窗口的起始下标
+  hi: 0,          // 已渲染窗口的结束下标（不含）
+  range: 'all',
   mode: 'data',
   imp: 2,
   region: '全部',
@@ -250,6 +313,49 @@ function esc(s){
   return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 }
 
+// 2026-12-15 → 2026/12/15（界面统一用斜杠，和日期头一致）
+function fmtDate(d){
+  return String(d).replace(/-/g, '/');
+}
+
+let toastTimer = null;
+function toast(msg){
+  let el = document.getElementById('toast');
+  if(!el){
+    el = document.createElement('div');
+    el.id = 'toast';
+    el.className = 'toast';
+    document.body.appendChild(el);
+  }
+  clearTimeout(toastTimer);
+  if(!msg){ el.classList.remove('show'); return; }   // 传空串 = 主动清掉
+  el.textContent = msg;
+  el.classList.add('show');
+  toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 3200);
+}
+
+/* 给提示条挂一个操作按钮（例如「恢复原筛选」）。
+   传 null 就撤掉按钮。 */
+function toastAction(label, fn){
+  const el = document.getElementById('toast');
+  if(!el) return;
+  let btn = el.querySelector('.toast-act');
+  if(!label){
+    if(btn) btn.remove();
+    return;
+  }
+  if(!btn){
+    btn = document.createElement('button');
+    btn.className = 'toast-act';
+    el.appendChild(btn);
+  }
+  btn.textContent = label;
+  btn.onclick = function(){ toast(''); fn(); };
+  // 有操作按钮时给足阅读时间
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 8000);
+}
+
 function rangeBounds(){
   switch(state.range){
     case 'today': return [TODAY, '9999'];
@@ -259,6 +365,7 @@ function rangeBounds(){
   }
 }
 
+// 只做过滤，不动窗口下标（窗口由 render / jumpTo 自己控制）
 function applyFilter(){
   const b = rangeBounds(), lo = b[0], hi = b[1];
   const kw = state.q.trim().toLowerCase();
@@ -278,7 +385,6 @@ function applyFilter(){
     if(evs.length) out.push({date: day.date, events: evs});
   }
   state.days = out;
-  state.cursor = 0;
 }
 
 function dayHTML(day){
@@ -328,31 +434,101 @@ function dayHTML(day){
   return h + '</div>';
 }
 
-const listEl = document.getElementById('list');
-const endEl  = document.getElementById('end');
-const fab    = document.getElementById('fab');
+const listEl   = document.getElementById('list');
+const endEl    = document.getElementById('end');
+const topMore  = document.getElementById('topmore');
+const fab      = document.getElementById('fab');
 
-const sentinel = document.createElement('div');
-sentinel.className = 'sentinel';
+const BATCH_UP = 10;    // 向上（更早）每次加载的天数
+const BATCH_DN = 16;    // 向下（更晚）每次加载的天数
+const UP_TRIGGER = 800; // 滚动位置距页顶小于这个值，就自动补一批更早的日子
 
-const io = new IntersectionObserver(entries => {
-  if(entries.some(e => e.isIntersecting)) renderBatch();
+// 已渲染窗口 [state.lo, state.hi)。
+// 向下用底部哨兵自动加载；向上用滚动位置判断（哨兵在列表最顶端，
+// 加载后仍停在视口里，IntersectionObserver 的相交比例不变就不会再回调，
+// 用它做触发会「只加载一次」）。
+const sentinelTop = document.createElement('div');
+sentinelTop.className = 'sentinel';
+const sentinelBot = document.createElement('div');
+sentinelBot.className = 'sentinel';
+
+const ioBot = new IntersectionObserver(function(es){
+  if(es.some(function(e){ return e.isIntersecting; })) loadNewer();
 }, {rootMargin: '900px 0px'});
 
-function renderBatch(){
-  if(!state.days || state.cursor >= state.days.length) return false;
-  const end = Math.min(state.cursor + BATCH, state.days.length);
-  let h = '';
-  for(let i = state.cursor; i < end; i++) h += dayHTML(state.days[i]);
-  listEl.insertAdjacentHTML('beforeend', h);
-  state.cursor = end;
-
-  if(state.cursor >= state.days.length){
-    endEl.innerHTML = '<div class="endnote">已显示全部 ' + state.days.length + ' 天</div>';
-    endEl.appendChild(sentinel);
-    io.unobserve(sentinel);
+// 找到今天在 state.days 里的位置；没有就返回第一个「不早于今天」的位置
+function todayIndex(){
+  for(let i = 0; i < state.days.length; i++){
+    if(state.days[i].date >= TODAY) return i;
   }
+  return state.days.length - 1;
+}
+
+/* 向上加载更早的日子。
+   关键是「视觉上不能跳」：先记住列表里第一个日期头在屏幕上的位置，
+   插完内容后再把它拉回原位。用元素坐标差而不是 scrollHeight 差值——
+   后者受图片/字体加载与布局时序影响，测出来不可靠。 */
+function loadOlder(){
+  if(state.lo <= 0) return false;
+
+  const from = Math.max(0, state.lo - BATCH_UP);
+
+  // 锚点：当前已渲染的第一天（补偿基准）
+  const anchor = listEl.querySelector('.dayhead');
+  const anchorTop = anchor ? anchor.getBoundingClientRect().top : 0;
+
+  let h = '';
+  for(let i = from; i < state.lo; i++) h += dayHTML(state.days[i]);
+  listEl.insertAdjacentHTML('afterbegin', h);
+  state.lo = from;
+
+  // 先更新顶部按钮（它显示出来会占高度，必须在补偿前完成）
+  updateTopMore();
+
+  // 再把锚点拉回原来的屏幕位置
+  if(anchor){
+    const drift = anchor.getBoundingClientRect().top - anchorTop;
+    if(drift) window.scrollBy(0, drift);
+  }
+
   return true;
+}
+
+/* 向下加载更晚的日子。
+   注意 sentinelBot 是 #list 的子节点，必须插在它前面，
+   否则新内容会跑到哨兵之后，滚动位置看起来像「没加载」。 */
+function loadNewer(){
+  if(state.hi >= state.days.length) return false;
+  const to = Math.min(state.days.length, state.hi + BATCH_DN);
+
+  let h = '';
+  for(let i = state.hi; i < to; i++) h += dayHTML(state.days[i]);
+  sentinelBot.insertAdjacentHTML('beforebegin', h);
+  state.hi = to;
+
+  if(state.hi >= state.days.length){
+    endEl.innerHTML = '<div class="endnote">已显示全部 ' + state.days.length + ' 天</div>';
+    ioBot.unobserve(sentinelBot);
+  }
+  updateTopMore();
+  return true;
+}
+
+/* 列表顶部的状态行。
+   还有更早的 → 可点击按钮（自动加载之外的兜底）；
+   已到最早 → 明确告诉用户「到头了」，避免一直往上滚找。 */
+function updateTopMore(){
+  const hasMore = state.lo > 0;
+  topMore.classList.toggle('hidden', false);
+
+  if(hasMore){
+    const rest = state.days[state.lo - 1].date;
+    topMore.innerHTML = '<button id="loadolder">↑ 还有 ' + state.lo + ' 天更早的记录（至 ' +
+      fmtDate(rest) + '）</button>';
+  } else {
+    topMore.innerHTML = '<span class="loadend">已到最早的记录 · ' +
+      fmtDate(state.days[0].date) + '</span>';
+  }
 }
 
 function renderStats(){
@@ -362,46 +538,320 @@ function renderStats(){
     '</b> ｜ 会议 <b>' + (s.event_only || 0) + '</b> ｜ 共 <b>' + (s.days || 0) + '</b> 天';
 }
 
-function render(){
+/* 首屏渲染：以今天为锚点铺设窗口
+   这样打开就看到今天，往上能回溯历史，往下能看未来 */
+function render(anchorToday){
   applyFilter();
-  listEl.innerHTML = '';
-  endEl.innerHTML = '';
 
   if(!state.days.length){
-    listEl.innerHTML = '<div class="empty">这个范围内没有匹配的事件<br><br>试试切到「近一月」或「全部级别」</div>';
+    listEl.innerHTML = '<div class="empty">这个范围内没有匹配的事件<br><br>试试切到「全部时间」或「全部级别」</div>';
+    endEl.innerHTML = '';
+    topMore.classList.add('hidden');
+    ioBot.unobserve(sentinelBot);
     updateFab();
     return;
   }
-  endEl.appendChild(sentinel);
-  io.observe(sentinel);
-  renderBatch();
+
+  layoutWindow(anchorToday ? todayIndex() : 0);
   updateFab();
+
+  // 定位到今天
+  if(anchorToday){
+    const el = listEl.querySelector('.dayhead[data-date="' + TODAY + '"]');
+    if(el){
+      requestAnimationFrame(function(){
+        const top = el.getBoundingClientRect().top + window.scrollY - scrollOffset();
+        markProgScroll(300);
+        window.scrollTo(0, Math.max(0, top));
+      });
+    }
+  }
 }
 
-function todayVisible(){
-  if(!state.days.length) return false;
-  return state.days[0].date <= TODAY && state.days[state.days.length-1].date >= TODAY;
+/* 定位到某天时要预留的顶部空间：吸顶工具条的实际高度 + 一点余量。
+   不能写死——移动端工具条会折成 3 行，高度和桌面差很多，
+   写死 108 会导致日期头被工具条盖住。 */
+function scrollOffset(){
+  const tb = document.getElementById('toolbar');
+  const h = tb ? tb.getBoundingClientRect().height : 0;
+  return Math.round(h + 16);
+}
+
+/* 把工具条高度写进 CSS 变量，让 scroll-margin-top 也用同一个值 */
+function syncStickOffset(){
+  document.documentElement.style.setProperty('--stick-offset', scrollOffset() + 'px');
+}
+window.addEventListener('resize', syncStickOffset, {passive:true});
+
+// 今天是否已在渲染出的 DOM 里（而不是在数据范围内）
+function todayRendered(){
+  return !!listEl.querySelector('.dayhead[data-date="' + TODAY + '"]');
+}
+
+// 今天是否已经在屏幕上（滚动位置到了今天附近就不用再提示「回到今天」）
+function todayOnScreen(){
+  const el = listEl.querySelector('.dayhead[data-date="' + TODAY + '"]');
+  if(!el) return false;
+  const r = el.getBoundingClientRect();
+  return r.top > -40 && r.top < window.innerHeight - 60;
 }
 
 function updateFab(){
-  if(!todayVisible()){ fab.classList.add('show'); return; }
-  fab.classList.toggle('show', window.scrollY > 420);
+  /* 今天没渲染 → 按钮常驻，方便一键回来；
+     今天已渲染但滚走了 → 只在往下翻了一段后出现；
+     今天就在眼前 → 不显示，避免挡视线。 */
+  if(!todayRendered()){ fab.classList.add('show'); return; }
+  fab.classList.toggle('show', !todayOnScreen() && window.scrollY > 200);
 }
 
 fab.onclick = function(){
+  // 今天在已渲染窗口内 → 直接滚过去
   const el = listEl.querySelector('.dayhead[data-date="' + TODAY + '"]');
-  if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); return; }
-  state.range = 'today';
-  syncChips();
-  render();
-  window.scrollTo({top:0, behavior:'smooth'});
+  if(el){
+    const top = el.getBoundingClientRect().top + window.scrollY - scrollOffset();
+    markProgScroll(1000);
+    window.scrollTo({top: Math.max(0, top), behavior:'smooth'});
+    return;
+  }
+  // 不在窗口内 → 重新以今天为锚点渲染
+  render(true);
 };
 
+/* ---------- 日期跳转 ---------- */
+const jumpDate = document.getElementById('jumpdate');
+const jumpBtn  = document.getElementById('jumpbtn');
+
+/* 以某个下标为中心铺设渲染窗口，并接好底部哨兵。
+   中心往前给 6 天做上下文，一次铺满 BATCH_DN 天撑住首屏。 */
+function layoutWindow(center){
+  const start = Math.max(0, Math.min(center - 6, Math.max(0, state.days.length - 1)));
+  state.lo = start;
+  state.hi = start;
+
+  let h = '';
+  const firstEnd = Math.min(state.days.length, start + BATCH_DN);
+  for(let i = start; i < firstEnd; i++){
+    h += dayHTML(state.days[i]);
+    state.hi = i + 1;
+  }
+  listEl.innerHTML = h;
+  endEl.innerHTML = '';
+
+  // 顶部哨兵放在列表最前面（向上加载的视觉占位），底部哨兵放在列表末尾
+  listEl.insertBefore(sentinelTop, listEl.firstChild);
+  listEl.appendChild(sentinelBot);
+
+  if(state.hi < state.days.length) ioBot.observe(sentinelBot); else ioBot.unobserve(sentinelBot);
+
+  updateTopMore();
+}
+
+/* ---------- 日期跳转 ---------- */
+
+/* 在「当前筛选」下找第一个不早于 dateStr 的下标 */
+function findIndex(dateStr){
+  for(let i = 0; i < state.days.length; i++){
+    if(state.days[i].date >= dateStr) return i;
+  }
+  return -1;
+}
+
+/* 某一天的事件是否通过「内容类」筛选（时间范围不算，它由跳转逻辑单独处理） */
+function passContent(e){
+  if(state.mode === 'data' && !(e.status === 'released' || e.status === 'pending')) return false;
+  if(state.mode === 'event' && e.status !== 'event') return false;
+  if(state.region !== '全部' && regionOf(e.summary) !== state.region) return false;
+  if(state.imp && (e.importance || 2) < state.imp) return false;
+  const kw = state.q.trim().toLowerCase();
+  if(kw && !(e.summary.toLowerCase().indexOf(kw) >= 0 ||
+             (e.indicator || '').toLowerCase().indexOf(kw) >= 0)) return false;
+  return true;
+}
+
+/* 找出「目标日附近的数据被哪些筛选挡住了」。
+
+   做法：取 [date-10, date+10] 的原始事件，对每条算出它要显示出来
+   需要放开哪几项；挑「需要放开项最少」的那条，只放开它需要的那几项。
+
+   这样就不会出现「只想跳到 3 月，结果级别/类型/地区全被清空」的情况。 */
+function blockingFilters(dateStr){
+  const raw = state.raw && state.raw.days;
+  if(!raw) return null;
+
+  const from = shiftDate(dateStr, -10);
+  const to = shiftDate(dateStr, 10);
+  const kw = state.q.trim().toLowerCase();
+
+  let best = null;   // {need: [...], cost: n}
+
+  for(const day of raw){
+    if(day.date < from || day.date > to) continue;
+    for(const e of day.events){
+      if(passContent(e)) return {need: [], cost: 0};   // 已有可见数据，无需放开
+
+      const need = [];
+      // 级别
+      if(state.imp && (e.importance || 2) < state.imp) need.push('级别');
+      // 类型
+      if(state.mode === 'data' && !(e.status === 'released' || e.status === 'pending')) need.push('类型');
+      if(state.mode === 'event' && e.status !== 'event') need.push('类型');
+      // 地区
+      if(state.region !== '全部' && regionOf(e.summary) !== state.region) need.push('地区');
+      // 搜索词（不在自动放开的范围里，只记录）
+      if(kw && !(e.summary.toLowerCase().indexOf(kw) >= 0 ||
+                 (e.indicator || '').toLowerCase().indexOf(kw) >= 0)) need.push('搜索');
+
+      if(!best || need.length < best.need.length) best = {need: need, cost: need.length};
+    }
+  }
+  return best;   // null 表示附近压根没有数据
+}
+
+/* 跳转时的筛选处理策略：
+
+   · 时间范围 —— 用户明确要去某一天，范围筛选天然冲突，直接放开
+   · 级别/类型/地区 —— 先算出目标日附近的数据到底被哪几项挡住，
+     只放开那几项，其余保持用户原样，并提供「恢复原筛选」
+
+   关键点是「只放开真正挡路的」，而不是按顺序一路放到底。 */
+function jumpTo(dateStr){
+  if(!dateStr || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return;
+
+  const backup = {range: state.range, mode: state.mode, imp: state.imp, region: state.region};
+  const relaxed = [];
+
+  // ① 时间范围：与「跳到某一天」直接冲突，无条件放开
+  const b = rangeBounds();
+  if(dateStr < b[0] || dateStr > b[1]){
+    state.range = 'all';
+    relaxed.push('时间范围');
+    syncChips();
+  }
+
+  applyFilter();
+  let idx = findIndex(dateStr);
+  const near = shiftDate(dateStr, 10);
+  const ok = () => idx >= 0 && state.days[idx].date <= near;
+
+  // ② 内容筛选：只放开真正挡路的那几项
+  if(!ok()){
+    const blk = blockingFilters(dateStr);
+    if(blk && blk.need.length){
+      // 搜索词没法「放开」，只能提示用户
+      if(blk.need.indexOf('搜索') >= 0){
+        toast('没有匹配「' + state.q.trim() + '」的记录，试试清空搜索');
+        return;
+      }
+      if(blk.need.indexOf('级别') >= 0){ state.imp = 0; relaxed.push('级别'); }
+      if(blk.need.indexOf('类型') >= 0){ state.mode = 'all'; relaxed.push('类型'); }
+      if(blk.need.indexOf('地区') >= 0){ state.region = '全部'; relaxed.push('地区'); }
+      syncChips();
+      applyFilter();
+      idx = findIndex(dateStr);
+    }
+  }
+
+  if(idx < 0){
+    if(!state.days.length){
+      Object.assign(state, backup); syncChips(); applyFilter();
+      toast('这个日期之后没有任何记录');
+      return;
+    }
+    idx = state.days.length - 1;
+  }
+
+  layoutWindow(idx);
+
+  const target = state.days[idx].date;
+  const lastDate = state.days[state.days.length - 1].date;
+
+  /* 提示落到哪一天；如果放开了筛选，说明放开了哪些 */
+  if(target !== dateStr){
+    const msg = dateStr > lastDate
+      ? '数据只覆盖到 ' + fmtDate(lastDate) + '，已跳到该日'
+      : fmtDate(dateStr) + ' 附近没有记录，已跳到最近的 ' + fmtDate(target);
+    toast(msg + (relaxed.length ? '（已放开' + relaxed.join('、') + '）' : ''));
+  } else if(relaxed.length){
+    toast('已放开' + relaxed.join('、') + '，才能定位到 ' + fmtDate(target));
+  } else {
+    toast('');   // 命中就清掉上一次的提示，避免留着误导
+  }
+
+  // 放开过筛选 → 给一个恢复入口（下次跳转不需要放开时自动消失）
+  if(relaxed.length){
+    toastAction('恢复原筛选', function(){
+      Object.assign(state, backup);
+      syncChips();
+      render(true);
+      toast('');
+    });
+  } else {
+    toastAction(null);
+  }
+
+  const el = listEl.querySelector('.dayhead[data-date="' + target + '"]');
+  if(el){
+    requestAnimationFrame(function(){
+      const top = el.getBoundingClientRect().top + window.scrollY - scrollOffset();
+      markProgScroll(1000);
+      window.scrollTo({top: Math.max(0, top), behavior:'smooth'});
+    });
+  }
+  updateFab();
+}
+
+jumpBtn.onclick = function(){
+  if(jumpDate.showPicker){ try{ jumpDate.showPicker(); return; }catch(e){} }
+  jumpDate.focus();
+};
+jumpDate.onchange = function(){ jumpTo(jumpDate.value); };
+
+/* 日期框默认落在今天，并限制在数据实际覆盖的区间内，
+   避免用户选一个空区间后一头雾水。 */
+function initJumpRange(){
+  const all = state.raw && state.raw.days;
+  if(!all || !all.length) return;
+  const first = all[0].date, last = all[all.length - 1].date;
+  jumpDate.min = first;
+  jumpDate.max = last;
+  jumpDate.value = (TODAY >= first && TODAY <= last) ? TODAY : last;
+  jumpDate.title = '数据范围 ' + fmtDate(first) + ' ~ ' + fmtDate(last);
+}
+
+// 顶部「加载更早」按钮（哨兵失效时的兜底）
+topMore.addEventListener('click', function(ev){
+  if(ev.target.id === 'loadolder') loadOlder();
+});
+
 let ticking = false;
+let lastY = window.scrollY;
+let progScrollUntil = 0;   // 程序化滚动的静默期，避免被当成用户上滚
+
+/* 标记一次程序化滚动（平滑滚动会持续几百毫秒，期间不该触发向上加载） */
+function markProgScroll(ms){
+  progScrollUntil = Date.now() + (ms || 900);
+}
+
 window.addEventListener('scroll', function(){
   if(ticking) return;
   ticking = true;
-  requestAnimationFrame(function(){ updateFab(); ticking = false; });
+  requestAnimationFrame(function(){
+    const y = window.scrollY;
+    const goingUp = y < lastY;
+    lastY = y;
+
+    /* 快滚到顶了 → 补一批更早的日子。
+       三个前提缺一不可：
+       ① 正在往上滚（否则首屏定位到今天那次向下滚动也会命中）
+       ② 不在程序化滚动的静默期（跳转/回到今天都会长距离滚动）
+       ③ 确实还有更早的数据没渲染 */
+    if(goingUp && Date.now() > progScrollUntil && y < UP_TRIGGER && state.lo > 0){
+      loadOlder();
+    }
+
+    updateFab();
+    ticking = false;
+  });
 }, {passive:true});
 
 function syncChips(){
@@ -428,8 +878,8 @@ document.getElementById('toolbar').addEventListener('click', function(ev){
   else if(c.dataset.region) state.region = c.dataset.region;
   else return;
   syncChips();
-  render();
-  window.scrollTo({top:0, behavior:'smooth'});
+  // 换筛选后以今天为锚点，避免每次都被丢到最早的那天
+  render(true);
 });
 
 const qEl = document.getElementById('q');
@@ -439,13 +889,17 @@ let qTimer = null;
 qEl.addEventListener('input', function(){
   qClear.classList.toggle('show', qEl.value.length > 0);
   clearTimeout(qTimer);
-  qTimer = setTimeout(function(){ state.q = qEl.value; render(); }, 180);
+  qTimer = setTimeout(function(){
+    state.q = qEl.value;
+    // 搜索时从最早匹配处开始，方便逐条看
+    render(state.q.trim() === '');
+  }, 180);
 });
 qClear.onclick = function(){
   qEl.value = '';
   qClear.classList.remove('show');
   state.q = '';
-  render();
+  render(true);
   qEl.focus();
 };
 
@@ -489,7 +943,9 @@ fetch('macro_data.json?t=' + Date.now(), {cache:'no-store'})
     renderStats();
     setSub(d.generated_at);
     syncChips();
-    render();
+    initJumpRange();
+    syncStickOffset();
+    render(true);       // 打开就定位到今天
   })
   .catch(function(err){
     listEl.innerHTML = '<div class="empty">数据加载失败：' + esc(err.message) +
