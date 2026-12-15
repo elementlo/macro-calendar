@@ -36,6 +36,20 @@ OUT = Path("macro_data.json")
 PENDING = {"未公布", "", '""', "None", "-", "—", "N/A", "n/a"}
 BJ = timezone(timedelta(hours=8))
 
+# 重要性归一：NeoData 用中文档位，统一成 1/2/3 便于前端筛选
+IMP_MAP = {"非常重要": 3, "高": 3, "重要": 2, "中": 2, "不重要": 1, "低": 1}
+
+
+def norm_importance(v):
+    s = str(v or "").strip()
+    if s in IMP_MAP:
+        return IMP_MAP[s]
+    try:
+        n = int(s)
+        return n if 1 <= n <= 3 else 2
+    except (TypeError, ValueError):
+        return 2
+
 
 # ---------- 数值清洗 ----------
 
@@ -174,16 +188,43 @@ def parse_ics(path):
     return out
 
 
+# ---------- 历史值合并（防回填延迟丢值） ----------
+
+def load_prev_actuals():
+    """读取上一版 macro_data.json，建立 (日期, 指标名) → 实际值 的索引。
+
+    为什么需要：NeoData 对已发布事件存在**回填延迟**——22:30 抓取时可能仍返回
+    「未公布」，次日才补上。若不合并，某次抓取偶发缺失会把已有的实际值抹掉。
+    """
+    if not OUT.exists():
+        return {}
+    try:
+        old = json.loads(OUT.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return {}
+    idx = {}
+    for day in old.get("days", []):
+        d = day.get("date")
+        for e in day.get("events", []):
+            if e.get("status") == "released" and e.get("actual") is not None:
+                idx[(d, e.get("indicator") or e.get("summary"))] = {
+                    "actual": e["actual"],
+                    "surprise": e.get("surprise"),
+                }
+    return idx
+
+
 # ---------- 主流程 ----------
 
 def main():
     if not RAW.exists():
         sys.exit("缺少 nd_raw.json")
     raw = json.loads(RAW.read_text(encoding="utf-8"))
+    prev_idx = load_prev_actuals()
 
     days = {}
     used = set()          # 已被 NeoData 占用的 (日期, 地区) 组合，用于日历去重
-    released = pending = 0
+    released = pending = backfilled = 0
 
     # === 主表：NeoData 发布事件 ===
     for rec in raw:
@@ -210,20 +251,32 @@ def main():
                 continue
 
             status = "pending" if cur_pending else "released"
+            ind_name = tidy_name(name)
+
+            # 本次抓取缺值但历史上有值 → 用历史值补上（NeoData 回填延迟）
+            if status == "pending":
+                hit = prev_idx.get((date, ind_name))
+                if hit:
+                    cur_v = hit["actual"]
+                    cur_pending = False
+                    status = "released"
+                    backfilled += 1
+
             if status == "released":
                 released += 1
             else:
                 pending += 1
 
             ev = {
-                "summary": f"{ctry} {tidy_name(name)}",
+                "summary": f"{ctry} {ind_name}",
                 "time": (r.get("time") or "").strip()[:5],
-                "indicator": tidy_name(name),
+                "indicator": ind_name,
                 "raw_name": name,
                 "previous": prev_v,
                 "forecast": pred_v,
                 "actual": None if cur_pending else cur_v,
                 "unit": extract_unit(name),
+                "importance": norm_importance(r.get("importance")),
                 "surprise": surprise(pred_v, cur_v) if status == "released" else None,
                 "status": status,
                 "source": "neodata",
@@ -242,7 +295,7 @@ def main():
                 ev = {
                     "summary": summary, "time": hm, "indicator": None,
                     "previous": None, "forecast": None, "actual": None,
-                    "unit": None, "surprise": None,
+                    "unit": None, "importance": 2, "surprise": None,
                     "status": "event", "source": "calendar",
                 }
                 days.setdefault(date, []).append(ev)
@@ -258,6 +311,7 @@ def main():
         "released": released,
         "pending": pending,
         "event_only": added_event,
+        "backfilled": backfilled,
         "days": len(out_days),
         "regions": {},
     }
@@ -271,9 +325,11 @@ def main():
         "stats": stats,
         "days": out_days,
     }
-    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"[OK] {OUT}")
     print(f"     条目 {total}（已公布 {released} / 待公布 {pending} / 事件 {added_event}）")
+    if backfilled:
+        print(f"     其中 {backfilled} 条实际值由上一版数据回补（NeoData 回填延迟）")
     print(f"     覆盖 {len(out_days)} 天｜地区 {stats['regions']}")
     if out_days:
         print(f"     时间范围 {out_days[0]['date']} → {out_days[-1]['date']}")

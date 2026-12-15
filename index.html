@@ -25,76 +25,125 @@ body{
   font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
   font-size:14px; line-height:1.6; -webkit-font-smoothing:antialiased;
 }
-.wrap{max-width:860px; margin:0 auto; padding:20px 16px 60px}
-header{border-bottom:1px solid var(--line); padding-bottom:16px; margin-bottom:20px}
-h1{font-size:19px; font-weight:600; margin:0 0 6px}
+.wrap{max-width:860px; margin:0 auto; padding:18px 16px 100px}
+
+header{padding-bottom:12px}
+h1{font-size:19px; font-weight:600; margin:0 0 5px}
 .sub{color:var(--muted); font-size:12.5px}
-.stats{display:flex; gap:16px; flex-wrap:wrap; margin-top:12px; font-size:12.5px; color:var(--muted)}
+.stats{display:flex; gap:14px; flex-wrap:wrap; margin-top:9px; font-size:12.5px; color:var(--muted)}
 .stats b{color:var(--fg); font-weight:600}
+
+/* 工具条：吸顶，两行紧凑 */
 .toolbar{
-  display:flex; gap:8px; flex-wrap:wrap; align-items:center;
-  margin:18px 0 22px; padding:12px; background:var(--soft);
-  border-radius:10px; border:1px solid var(--line);
+  position:sticky; top:0; z-index:20;
+  margin:0 -16px; padding:9px 16px;
+  background:var(--bg); border-bottom:1px solid var(--line);
+  display:flex; flex-direction:column; gap:7px;
 }
+.trow{display:flex; gap:5px; flex-wrap:wrap; align-items:center}
 .chip{
-  padding:5px 11px; border-radius:999px; border:1px solid var(--line);
+  padding:4px 10px; border-radius:999px; border:1px solid var(--line);
   background:var(--card); color:var(--fg); font-size:12.5px; cursor:pointer;
-  user-select:none; transition:.15s;
+  user-select:none; transition:background .12s,border-color .12s,color .12s;
+  white-space:nowrap;
 }
 .chip:hover{border-color:var(--accent)}
 .chip.on{background:var(--accent); color:#fff; border-color:var(--accent)}
-.chip .n{opacity:.65; margin-left:3px; font-size:11px}
+.sep{width:1px; height:17px; background:var(--line); margin:0 2px; flex:none}
 .spacer{flex:1}
+.searchwrap{position:relative; display:flex; align-items:center}
 .search{
-  padding:6px 11px; border-radius:8px; border:1px solid var(--line);
-  background:var(--card); color:var(--fg); font-size:12.5px; width:150px; outline:none;
+  padding:5px 22px 5px 10px; border-radius:8px; border:1px solid var(--line);
+  background:var(--card); color:var(--fg); font-size:12.5px; width:132px; outline:none;
 }
 .search:focus{border-color:var(--accent)}
-.day{margin-bottom:26px}
-.dayhead{
-  display:flex; align-items:baseline; gap:10px; margin-bottom:10px;
-  position:sticky; top:0; background:var(--bg); padding:8px 0 6px; z-index:2;
+.search::placeholder{color:var(--muted)}
+.clearbtn{
+  position:absolute; right:4px; border:none; background:none; color:var(--muted);
+  cursor:pointer; font-size:15px; padding:0 3px; line-height:1; display:none;
 }
-.dayhead .d{font-size:15px; font-weight:600}
+.clearbtn.show{display:block}
+
+.day{margin-bottom:18px}
+.dayhead{
+  display:flex; align-items:baseline; gap:9px; margin-bottom:7px;
+  padding:5px 0 3px; scroll-margin-top:112px;
+}
+.dayhead .d{font-size:15px; font-weight:600; font-variant-numeric:tabular-nums}
 .dayhead .w{font-size:12px; color:var(--muted)}
 .dayhead .c{font-size:11.5px; color:var(--muted); margin-left:auto}
-.ev{
-  display:grid; grid-template-columns:48px 1fr auto; gap:12px;
-  padding:11px 13px; margin-bottom:7px; background:var(--card);
-  border:1px solid var(--line); border-radius:9px; align-items:center;
+.dayhead.today .d{color:var(--accent)}
+.badge-today{
+  font-size:10.5px; padding:1px 6px; border-radius:4px;
+  background:var(--accent); color:#fff; margin-left:6px; vertical-align:1px;
 }
-.ev.eventonly{opacity:.72}
+
+.ev{
+  display:grid; grid-template-columns:44px 1fr auto; gap:11px;
+  padding:10px 12px; margin-bottom:6px; background:var(--card);
+  border:1px solid var(--line); border-radius:8px; align-items:center;
+  content-visibility:auto; contain-intrinsic-size:auto 58px;
+}
+.ev.eventonly{opacity:.68}
+.ev.minor{opacity:.8}
 .t{font-variant-numeric:tabular-nums; color:var(--muted); font-size:12.5px}
+.nm{display:flex; align-items:center; gap:6px; flex-wrap:wrap}
 .name{font-weight:500; font-size:13.5px}
-.meta{font-size:11.5px; color:var(--muted); margin-top:2px}
-.vals{display:flex; gap:14px; align-items:center; text-align:right}
-.v{min-width:56px}
-.v .l{font-size:10.5px; color:var(--muted); display:block; line-height:1.3}
+.meta{font-size:11.5px; color:var(--muted); margin-top:1px}
+.vals{display:flex; gap:13px; align-items:center; text-align:right}
+.v{min-width:52px}
+.v .l{font-size:10.5px; color:var(--muted); display:block; line-height:1.25}
 .v .n{font-size:14px; font-variant-numeric:tabular-nums; font-weight:500; line-height:1.35}
 .v.act .n.up{color:var(--up)}
 .v.act .n.down{color:var(--down)}
 .v.act .n.inline{color:var(--inline)}
 .na{color:var(--muted); font-weight:400; font-size:12.5px}
 .badge{
-  display:inline-block; padding:1px 6px; border-radius:4px;
-  font-size:10.5px; background:var(--tag-bg); color:var(--tag-fg); margin-left:6px;
-  vertical-align:1px;
+  display:inline-block; padding:0 5px; border-radius:4px;
+  font-size:10.5px; background:var(--tag-bg); color:var(--tag-fg);
+  vertical-align:1px; white-space:nowrap;
 }
-.arrow{font-size:11px; margin-left:3px}
-.empty{text-align:center; color:var(--muted); padding:50px 0; font-size:13px}
+.arrow{font-size:11px; margin-left:2px}
+.dot{width:5px; height:5px; border-radius:50%; flex:none; display:inline-block}
+.dot.i2{background:var(--accent)}
+.dot.i1{background:transparent; border:1px solid var(--muted)}
+
+.empty{text-align:center; color:var(--muted); padding:60px 0; font-size:13px}
+.load{text-align:center; padding:40px 0; color:var(--muted); font-size:12.5px}
+.sentinel{height:1px}
+.endnote{text-align:center; color:var(--muted); font-size:12px; padding:22px 0 8px}
+
+.fab{
+  position:fixed; right:20px; bottom:24px; z-index:30;
+  padding:9px 15px; border-radius:999px; border:1px solid var(--line);
+  background:var(--card); color:var(--fg); font-size:13px; font-weight:500;
+  cursor:pointer; box-shadow:0 3px 12px rgba(0,0,0,.14);
+  display:none; align-items:center; gap:5px;
+}
+.fab.show{display:flex}
+.fab:hover{border-color:var(--accent); color:var(--accent)}
+
 footer{
-  margin-top:36px; padding-top:16px; border-top:1px solid var(--line);
-  color:var(--muted); font-size:11.5px; line-height:1.75;
+  margin-top:26px; padding-top:16px; border-top:1px solid var(--line);
+  color:var(--muted); font-size:11.5px; line-height:1.8;
 }
 footer a{color:var(--accent); text-decoration:none}
-.load{text-align:center; padding:60px 0; color:var(--muted)}
-.hint{font-size:11.5px; color:var(--muted); margin:-14px 0 18px; padding-left:2px}
+footer .warn{
+  background:var(--soft); border-left:2px solid var(--accent);
+  padding:8px 11px; border-radius:4px; margin:0 0 12px; line-height:1.75;
+}
+footer .warn b{color:var(--fg)}
+
 @media(max-width:560px){
-  .wrap{padding:14px 11px 44px}
-  .ev{grid-template-columns:42px 1fr; gap:9px; padding:10px}
-  .vals{grid-column:1/-1; justify-content:flex-start; gap:20px; margin-top:6px}
+  .wrap{padding:14px 11px 90px}
+  .toolbar{margin:0 -11px; padding:8px 11px}
+  .ev{grid-template-columns:40px 1fr; gap:8px; padding:9px 10px}
+  .vals{grid-column:1/-1; justify-content:flex-start; gap:18px; margin-top:3px}
   .v{min-width:auto}
   h1{font-size:17px}
+  .search{width:104px}
+  .fab{right:14px; bottom:18px}
+  .dayhead{scroll-margin-top:128px}
 }
 </style>
 </head>
@@ -106,26 +155,42 @@ footer a{color:var(--accent); text-decoration:none}
     <div class="stats" id="stats"></div>
   </header>
 
-  <div class="toolbar">
-    <div class="chip on" data-mode="data">有数值</div>
-    <div class="chip" data-mode="event">会议与讲话</div>
-    <div class="chip" data-mode="all">全部</div>
-    <div style="width:1px;height:20px;background:var(--line);margin:0 4px"></div>
-    <div class="chip on" data-region="全部">全部地区</div>
-    <div class="chip" data-region="美国">美国</div>
-    <div class="chip" data-region="中国">中国</div>
-    <div class="chip" data-region="欧元区">欧元区</div>
-    <div class="chip" data-region="日本">日本</div>
-    <div class="chip" data-region="韩国">韩国</div>
-    <div class="spacer"></div>
-    <div class="chip" id="btn-past">全部历史</div>
-    <input class="search" id="q" placeholder="搜索指标…">
+  <div class="toolbar" id="toolbar">
+    <div class="trow">
+      <div class="chip on" data-range="today">今天起</div>
+      <div class="chip" data-range="week">本周</div>
+      <div class="chip" data-range="month">近一月</div>
+      <div class="chip" data-range="all">全部</div>
+      <div class="spacer"></div>
+      <div class="searchwrap">
+        <input class="search" id="q" placeholder="搜索指标…">
+        <button class="clearbtn" id="qclear" title="清空">×</button>
+      </div>
+    </div>
+    <div class="trow">
+      <div class="chip on" data-mode="data">有数值</div>
+      <div class="chip" data-mode="event">会议与讲话</div>
+      <div class="chip" data-mode="all">全部</div>
+      <div class="sep"></div>
+      <div class="chip" data-imp="0">全部级别</div>
+      <div class="chip on" data-imp="2">仅重要</div>
+      <div class="sep"></div>
+      <div class="chip on" data-region="全部">全部</div>
+      <div class="chip" data-region="美国">美国</div>
+      <div class="chip" data-region="中国">中国</div>
+      <div class="chip" data-region="欧元区">欧元区</div>
+      <div class="chip" data-region="日本">日本</div>
+      <div class="chip" data-region="韩国">韩国</div>
+    </div>
   </div>
-  <div class="hint" id="hint"></div>
 
   <div id="list"><div class="load">正在加载数据…</div></div>
+  <div id="end"></div>
 
   <footer>
+    <div class="warn">
+      <b>关于实际值的延迟</b>：数据源对已发布事件的实际值是<b>陆续回填</b>的，通常在公布后几小时内补齐，个别指标会到次日。页面每天 22:30 自动更新一次，因此当天较晚公布、或回填较慢的数据，可能要等到第二天才显示。
+    </div>
     <div>数据源：NeoData 宏观经济日历 ｜ 发布日程：国家统计局、MarketPulse（经 joaoalonsocasella/Economic_Calendar）</div>
     <div>数值为发布后的官方口径，未做季调统一处理；「市场预期」为各家机构预测中值，非官方预测。</div>
     <div>颜色仅表示实际值相对预期的方向，<span style="color:var(--up)">红</span>为高于预期，<span style="color:var(--down)">绿</span>为低于预期，不代表对资产价格的判断。</div>
@@ -136,147 +201,265 @@ footer a{color:var(--accent); text-decoration:none}
   </footer>
 </div>
 
-<script>
-const WEEK = ['周日','周一','周二','周三','周四','周五','周六'];
-let DATA = null, REGION = '全部', Q = '', SHOW_EMPTY = false, MODE = 'data', SHOW_PAST = false;
-const TODAY = new Date().toISOString().slice(0,10);
-const LOOKBACK = 30;   // 默认回看天数，保证一打开就能看到已公布的数值
+<button class="fab" id="fab">↑ 回到今天</button>
 
-function cutoffDate(){
-  if(SHOW_PAST) return '0000-00-00';
-  const d = new Date();
-  d.setDate(d.getDate() - LOOKBACK);
-  return d.toISOString().slice(0,10);
+<script>
+'use strict';
+
+const WEEK = ['周日','周一','周二','周三','周四','周五','周六'];
+const REGIONS = ['美国','中国','欧元区','日本','韩国'];
+const BATCH = 12;            // 每批渲染天数，避免一次性插入大量节点
+
+// 用本地日期，不用 toISOString（那是 UTC，东八区 0–8 点会差一天）
+function ymd(d){
+  const p = n => String(n).padStart(2,'0');
+  return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;
 }
+function todayStr(){ return ymd(new Date()); }
+function shiftDays(n){ const d = new Date(); d.setDate(d.getDate()+n); return ymd(d); }
+
+const TODAY = todayStr();
+
+const state = {
+  raw: null,
+  days: [],
+  cursor: 0,
+  range: 'today',
+  mode: 'data',
+  imp: 2,
+  region: '全部',
+  q: '',
+};
 
 function regionOf(s){
-  for(const r of ['美国','中国','欧元区','日本','韩国']) if(s.startsWith(r)) return r;
+  for(const r of REGIONS) if(s.startsWith(r)) return r;
   return '其他';
 }
-
 function fmt(v){
-  if(v===null||v===undefined||v==='') return null;
+  if(v === null || v === undefined || v === '') return null;
   const n = Number(v);
   if(!isFinite(n)) return String(v);
-  if(Math.abs(n)>=10000) return n.toLocaleString('zh-CN',{maximumFractionDigits:0});
-  if(Math.abs(n)>=100) return n.toFixed(1).replace(/\.0$/,'');
+  if(Math.abs(n) >= 10000) return n.toLocaleString('zh-CN',{maximumFractionDigits:0});
+  if(Math.abs(n) >= 100) return n.toFixed(1).replace(/\.0$/,'');
   return n.toFixed(2).replace(/\.?0+$/,'');
+}
+function esc(s){
+  return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+}
+
+function rangeBounds(){
+  switch(state.range){
+    case 'today': return [TODAY, '9999'];
+    case 'week':  return [shiftDays(-7), shiftDays(7)];
+    case 'month': return [shiftDays(-30), shiftDays(30)];
+    default:      return ['0000', '9999'];
+  }
+}
+
+function applyFilter(){
+  const b = rangeBounds(), lo = b[0], hi = b[1];
+  const kw = state.q.trim().toLowerCase();
+  const out = [];
+  for(const day of state.raw.days){
+    if(day.date < lo || day.date > hi) continue;
+    const evs = [];
+    for(const e of day.events){
+      if(state.mode === 'data' && !(e.status === 'released' || e.status === 'pending')) continue;
+      if(state.mode === 'event' && e.status !== 'event') continue;
+      if(state.region !== '全部' && regionOf(e.summary) !== state.region) continue;
+      if(state.imp && (e.importance || 2) < state.imp) continue;
+      if(kw && !(e.summary.toLowerCase().indexOf(kw) >= 0 ||
+                 (e.indicator || '').toLowerCase().indexOf(kw) >= 0)) continue;
+      evs.push(e);
+    }
+    if(evs.length) out.push({date: day.date, events: evs});
+  }
+  state.days = out;
+  state.cursor = 0;
+}
+
+function dayHTML(day){
+  const dt = new Date(day.date + 'T00:00:00');
+  const isToday = day.date === TODAY;
+  let h = '<div class="day"><div class="dayhead' + (isToday ? ' today' : '') +
+    '" data-date="' + day.date + '">' +
+    '<span class="d">' + day.date.slice(5).replace('-','/') + '</span>' +
+    '<span class="w">' + WEEK[dt.getDay()] +
+    (isToday ? '<span class="badge-today">今天</span>' : '') + '</span>' +
+    '<span class="c">' + day.events.length + ' 条</span></div>';
+
+  for(let i = 0; i < day.events.length; i++){
+    const e = day.events[i];
+    const imp = e.importance || 2;
+    const cls = e.status === 'event' ? ' eventonly' : (imp < 2 ? ' minor' : '');
+    let vals;
+
+    if(e.status === 'event'){
+      vals = '<div class="vals"><span class="na">事件</span></div>';
+    } else {
+      const p = fmt(e.previous), f = fmt(e.forecast), a = fmt(e.actual);
+      const arrow = e.surprise === 'up' ? '▲' : e.surprise === 'down' ? '▼' : '';
+      const ac = e.status === 'pending' ? '' : (e.surprise || '');
+      const actCell = e.status === 'pending'
+        ? '<span class="na">待公布</span>'
+        : (a === null ? '—' : a + (arrow ? '<span class="arrow">' + arrow + '</span>' : ''));
+      vals = '<div class="vals">' +
+        '<div class="v"><span class="l">前值</span><span class="n">' + (p === null ? '—' : p) + '</span></div>' +
+        '<div class="v"><span class="l">预期</span><span class="n">' + (f === null ? '—' : f) + '</span></div>' +
+        '<div class="v act"><span class="l">实际</span><span class="n ' + ac + '">' + actCell + '</span></div>' +
+        '</div>';
+    }
+
+    const dot = '<span class="dot i' + (imp >= 2 ? 2 : 1) + '"></span>';
+    const badge = (e.indicator && e.status !== 'event' && e.indicator !== e.summary)
+      ? '<span class="badge">' + esc(e.indicator) + '</span>' : '';
+    const unit = e.unit ? ' · ' + esc(e.unit) : '';
+
+    h += '<div class="ev' + cls + '">' +
+      '<div class="t">' + (e.time || '—') + '</div>' +
+      '<div><div class="nm">' + dot +
+      '<span class="name">' + esc(e.summary.replace(/^(美国|中国|欧元区|日本|韩国)\s*/, '')) + '</span>' +
+      badge + '</div><div class="meta">' + regionOf(e.summary) + unit + '</div></div>' +
+      vals + '</div>';
+  }
+  return h + '</div>';
+}
+
+const listEl = document.getElementById('list');
+const endEl  = document.getElementById('end');
+const fab    = document.getElementById('fab');
+
+const sentinel = document.createElement('div');
+sentinel.className = 'sentinel';
+
+const io = new IntersectionObserver(entries => {
+  if(entries.some(e => e.isIntersecting)) renderBatch();
+}, {rootMargin: '900px 0px'});
+
+function renderBatch(){
+  if(!state.days || state.cursor >= state.days.length) return false;
+  const end = Math.min(state.cursor + BATCH, state.days.length);
+  let h = '';
+  for(let i = state.cursor; i < end; i++) h += dayHTML(state.days[i]);
+  listEl.insertAdjacentHTML('beforeend', h);
+  state.cursor = end;
+
+  if(state.cursor >= state.days.length){
+    endEl.innerHTML = '<div class="endnote">已显示全部 ' + state.days.length + ' 天</div>';
+    endEl.appendChild(sentinel);
+    io.unobserve(sentinel);
+  }
+  return true;
+}
+
+function renderStats(){
+  const s = state.raw.stats || {};
+  document.getElementById('stats').innerHTML =
+    '已公布 <b>' + (s.released || 0) + '</b> ｜ 待公布 <b>' + (s.pending || 0) +
+    '</b> ｜ 会议 <b>' + (s.event_only || 0) + '</b> ｜ 共 <b>' + (s.days || 0) + '</b> 天';
 }
 
 function render(){
-  const stats = DATA.stats || {};
-  document.getElementById('stats').innerHTML =
-    `已公布 <b>${stats.released||0}</b> ｜ 待公布 <b>${stats.pending||0}</b> ｜ ` +
-    `会议与讲话 <b>${stats.event_only||0}</b> ｜ 覆盖 <b>${stats.days||0}</b> 天`;
+  applyFilter();
+  listEl.innerHTML = '';
+  endEl.innerHTML = '';
 
-  const kw = Q.trim().toLowerCase();
-  const CUT = cutoffDate();
-  let html = '', shown = 0;
-
-  document.getElementById('hint').textContent = SHOW_PAST
-    ? `显示全部历史数据（${DATA.days[0]?.date || ''} 起）`
-    : `默认显示最近 ${LOOKBACK} 天至未来全部，点「全部历史」可查看更早数据`;
-
-  for(const day of DATA.days){
-    if(day.date < CUT) continue;
-    let evs = day.events;
-    if(REGION !== '全部') evs = evs.filter(e => regionOf(e.summary)===REGION);
-    if(MODE === 'data') evs = evs.filter(e => e.status === 'released' || e.status === 'pending');
-    else if(MODE === 'event') evs = evs.filter(e => e.status === 'event');
-    else if(!SHOW_EMPTY) evs = evs.filter(e => e.status !== 'no_data');
-    if(kw) evs = evs.filter(e =>
-      e.summary.toLowerCase().includes(kw) ||
-      (e.indicator||'').toLowerCase().includes(kw));
-    if(!evs.length) continue;
-
-    const dt = new Date(day.date+'T00:00:00');
-    const isToday = day.date === new Date().toISOString().slice(0,10);
-    html += `<div class="day"><div class="dayhead">
-      <span class="d">${day.date.slice(5).replace('-','/')}</span>
-      <span class="w">${WEEK[dt.getDay()]}${isToday?' · 今天':''}</span>
-      <span class="c">${evs.length} 条</span>
-    </div>`;
-
-    for(const e of evs){
-      shown++;
-      const cls = e.status==='event' ? ' eventonly' : '';
-      let vals = '';
-
-      if(e.status==='event'){
-        vals = `<div class="vals"><span class="na">事件</span></div>`;
-      } else if(e.status==='no_data'){
-        vals = `<div class="vals"><span class="na">—</span></div>`;
-      } else {
-        const p = fmt(e.previous), f = fmt(e.forecast), a = fmt(e.actual);
-        const arrow = e.surprise==='up' ? '▲' : e.surprise==='down' ? '▼' : '';
-        const ac = e.status==='pending' ? '' : (e.surprise||'');
-        vals = `<div class="vals">
-          <div class="v"><span class="l">前值</span><span class="n">${p===null?'—':p}</span></div>
-          <div class="v"><span class="l">预期</span><span class="n">${f===null?'—':f}</span></div>
-          <div class="v act"><span class="l">实际</span><span class="n ${ac}">${
-            e.status==='pending' ? '<span class="na">待公布</span>'
-              : (a===null?'—':a + (arrow?`<span class="arrow">${arrow}</span>`:''))
-          }</span></div>
-        </div>`;
-      }
-
-      const ind = e.indicator && e.status!=='event'
-        ? `<span class="badge">${e.indicator}</span>` : '';
-      html += `<div class="ev${cls}">
-        <div class="t">${e.time||'—'}</div>
-        <div><div class="name">${e.summary.replace(/^(美国|中国|欧元区|日本|韩国)\s*/,'')}</div>
-        <div class="meta">${regionOf(e.summary)}${u2(e)}</div></div>
-        ${vals}
-      </div>`;
-    }
-    html += `</div>`;
+  if(!state.days.length){
+    listEl.innerHTML = '<div class="empty">这个范围内没有匹配的事件<br><br>试试切到「近一月」或「全部级别」</div>';
+    updateFab();
+    return;
   }
-
-  if(!shown) html = `<div class="empty">没有匹配的事件</div>`;
-  document.getElementById('list').innerHTML = html;
+  endEl.appendChild(sentinel);
+  io.observe(sentinel);
+  renderBatch();
+  updateFab();
 }
 
-function u2(e){
-  return e.unit ? ` · ${e.unit}` : '';
+function todayVisible(){
+  if(!state.days.length) return false;
+  return state.days[0].date <= TODAY && state.days[state.days.length-1].date >= TODAY;
 }
 
-document.querySelectorAll('.chip[data-region]').forEach(c => {
-  c.onclick = () => {
-    document.querySelectorAll('.chip[data-region]').forEach(x => x.classList.remove('on'));
-    c.classList.add('on');
-    REGION = c.dataset.region;
-    render();
-  };
-});
-document.querySelectorAll('.chip[data-mode]').forEach(c => {
-  c.onclick = () => {
-    document.querySelectorAll('.chip[data-mode]').forEach(x => x.classList.remove('on'));
-    c.classList.add('on');
-    MODE = c.dataset.mode;
-    SHOW_EMPTY = MODE === 'all';
-    render();
-  };
-});
-document.getElementById('btn-past').onclick = ev => {
-  SHOW_PAST = !SHOW_PAST;
-  ev.target.classList.toggle('on', SHOW_PAST);
+function updateFab(){
+  if(!todayVisible()){ fab.classList.add('show'); return; }
+  fab.classList.toggle('show', window.scrollY > 420);
+}
+
+fab.onclick = function(){
+  const el = listEl.querySelector('.dayhead[data-date="' + TODAY + '"]');
+  if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); return; }
+  state.range = 'today';
+  syncChips();
   render();
+  window.scrollTo({top:0, behavior:'smooth'});
 };
-document.getElementById('q').oninput = ev => { Q = ev.target.value; render(); };
+
+let ticking = false;
+window.addEventListener('scroll', function(){
+  if(ticking) return;
+  ticking = true;
+  requestAnimationFrame(function(){ updateFab(); ticking = false; });
+}, {passive:true});
+
+function syncChips(){
+  document.querySelectorAll('.chip[data-range]').forEach(function(c){
+    c.classList.toggle('on', c.dataset.range === state.range);
+  });
+  document.querySelectorAll('.chip[data-mode]').forEach(function(c){
+    c.classList.toggle('on', c.dataset.mode === state.mode);
+  });
+  document.querySelectorAll('.chip[data-imp]').forEach(function(c){
+    c.classList.toggle('on', Number(c.dataset.imp) === state.imp);
+  });
+  document.querySelectorAll('.chip[data-region]').forEach(function(c){
+    c.classList.toggle('on', c.dataset.region === state.region);
+  });
+}
+
+document.getElementById('toolbar').addEventListener('click', function(ev){
+  const c = ev.target.closest('.chip');
+  if(!c) return;
+  if(c.dataset.range) state.range = c.dataset.range;
+  else if(c.dataset.mode) state.mode = c.dataset.mode;
+  else if(c.dataset.imp !== undefined) state.imp = Number(c.dataset.imp);
+  else if(c.dataset.region) state.region = c.dataset.region;
+  else return;
+  syncChips();
+  render();
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+
+const qEl = document.getElementById('q');
+const qClear = document.getElementById('qclear');
+let qTimer = null;
+
+qEl.addEventListener('input', function(){
+  qClear.classList.toggle('show', qEl.value.length > 0);
+  clearTimeout(qTimer);
+  qTimer = setTimeout(function(){ state.q = qEl.value; render(); }, 180);
+});
+qClear.onclick = function(){
+  qEl.value = '';
+  qClear.classList.remove('show');
+  state.q = '';
+  render();
+  qEl.focus();
+};
 
 fetch('macro_data.json?t=' + Date.now())
-  .then(r => { if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
-  .then(d => {
-    DATA = d;
+  .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+  .then(function(d){
+    state.raw = d;
+    renderStats();
     const g = d.generated_at ? new Date(d.generated_at) : null;
     if(g) document.querySelector('.sub').textContent +=
-      `　·　更新于 ${g.toLocaleString('zh-CN',{hour12:false})}`;
+      '　·　更新于 ' + g.toLocaleString('zh-CN', {hour12:false});
+    syncChips();
     render();
   })
-  .catch(err => {
-    document.getElementById('list').innerHTML =
-      `<div class="empty">数据加载失败：${err.message}<br><br>
-       请确认 macro_data.json 已生成并部署。</div>`;
+  .catch(function(err){
+    listEl.innerHTML = '<div class="empty">数据加载失败：' + esc(err.message) +
+      '<br><br>请确认 macro_data.json 已生成并部署。</div>';
   });
 </script>
 </body>
