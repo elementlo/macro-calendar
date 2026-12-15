@@ -4,3 +4,4 @@ __pycache__/
 venv/
 .DS_Store
 macro_high_only.ics
+.workbuddy/

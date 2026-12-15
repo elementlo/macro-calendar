@@ -64,6 +64,29 @@ h1{font-size:19px; font-weight:600; margin:0 0 5px}
 }
 .clearbtn.show{display:block}
 
+/* 刷新按钮 */
+.refresh{
+  flex:none; width:28px; height:28px; padding:0; border-radius:8px;
+  border:1px solid var(--line); background:var(--card); color:var(--muted);
+  cursor:pointer; display:flex; align-items:center; justify-content:center;
+  transition:border-color .15s,color .15s;
+}
+.refresh:hover{border-color:var(--accent); color:var(--accent)}
+.refresh:disabled{cursor:default; opacity:.6}
+.refresh .ico{font-size:15px; line-height:1; display:block}
+.refresh.busy .ico{animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* 提示条 */
+.toast{
+  position:fixed; left:50%; bottom:80px; transform:translateX(-50%) translateY(12px);
+  background:var(--fg); color:var(--bg); font-size:12.5px;
+  padding:8px 16px; border-radius:999px; z-index:50;
+  opacity:0; pointer-events:none; transition:opacity .22s,transform .22s;
+  max-width:calc(100vw - 40px); text-align:center; line-height:1.5;
+}
+.toast.show{opacity:.95; transform:translateX(-50%) translateY(0)}
+
 .day{margin-bottom:18px}
 .dayhead{
   display:flex; align-items:baseline; gap:9px; margin-bottom:7px;
@@ -166,6 +189,9 @@ footer .warn b{color:var(--fg)}
         <input class="search" id="q" placeholder="搜索指标…">
         <button class="clearbtn" id="qclear" title="清空">×</button>
       </div>
+      <button class="refresh" id="refresh" title="重新获取数据">
+        <span class="ico" id="ricon">⟳</span>
+      </button>
     </div>
     <div class="trow">
       <div class="chip on" data-mode="data">有数值</div>
@@ -190,6 +216,8 @@ footer .warn b{color:var(--fg)}
   <footer>
     <div class="warn">
       <b>关于实际值的延迟</b>：数据源对已发布事件的实际值是<b>陆续回填</b>的，通常在公布后几小时内补齐，个别指标会到次日。页面每天 22:30 自动更新一次，因此当天较晚公布、或回填较慢的数据，可能要等到第二天才显示。
+      <br>
+      <b>右上角 ⟳ 刷新</b>会重新下载最新的数据文件（绕开浏览器与 CDN 缓存），适合在定时任务跑完后手动拉一次。但它只读取已部署的数据，<b>不会触发新的抓取</b>——数据本身仍由每天 22:30 的任务更新。
     </div>
     <div>数据源：NeoData 宏观经济日历 ｜ 发布日程：国家统计局、MarketPulse（经 joaoalonsocasella/Economic_Calendar）</div>
     <div>数值为发布后的官方口径，未做季调统一处理；「市场预期」为各家机构预测中值，非官方预测。</div>
@@ -202,6 +230,7 @@ footer .warn b{color:var(--fg)}
 </div>
 
 <button class="fab" id="fab">↑ 回到今天</button>
+<div class="toast" id="toast"></div>
 
 <script>
 'use strict';
@@ -446,21 +475,88 @@ qClear.onclick = function(){
   qEl.focus();
 };
 
-fetch('macro_data.json?t=' + Date.now())
-  .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-  .then(function(d){
-    state.raw = d;
-    renderStats();
-    const g = d.generated_at ? new Date(d.generated_at) : null;
-    if(g) document.querySelector('.sub').textContent +=
-      '　·　更新于 ' + g.toLocaleString('zh-CN', {hour12:false});
-    syncChips();
-    render();
-  })
-  .catch(function(err){
-    listEl.innerHTML = '<div class="empty">数据加载失败：' + esc(err.message) +
-      '<br><br>请确认 macro_data.json 已生成并部署。</div>';
-  });
+/* ---------- 数据加载与刷新 ---------- */
+const SUB_EL = document.querySelector('.sub');
+const SUB_BASE = SUB_EL.textContent;
+const rBtn  = document.getElementById('refresh');
+const toastEl = document.getElementById('toast');
+let loading = false;
+let toastTimer = null;
+
+function showToast(msg, ms){
+  toastEl.textContent = msg;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, ms || 2600);
+}
+
+function fmtTime(iso){
+  const g = iso ? new Date(iso) : null;
+  if(!g || isNaN(g.getTime())) return '未知时间';
+  return g.toLocaleString('zh-CN', {hour12:false});
+}
+
+// 数据超过 26 小时没更新 → 说明定时任务可能没跑成
+function isStale(iso){
+  const g = iso ? new Date(iso) : null;
+  if(!g || isNaN(g.getTime())) return true;
+  return (Date.now() - g.getTime()) > 26 * 3600 * 1000;
+}
+
+function setSub(iso){
+  SUB_EL.textContent = SUB_BASE + '　·　更新于 ' + fmtTime(iso) + (isStale(iso) ? '（已超过 26 小时未更新）' : '');
+}
+
+function loadData(isRefresh){
+  if(loading) return;
+  loading = true;
+  rBtn.disabled = true;
+  rBtn.classList.add('busy');
+
+  const oldGen = state.raw ? state.raw.generated_at : null;
+
+  fetch('macro_data.json?t=' + Date.now(), {cache:'no-store'})
+    .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(d){
+      const newGen = d.generated_at;
+
+      // 刷新时数据没变 → 不重绘，避免滚动位置被打断
+      if(isRefresh && oldGen && newGen === oldGen){
+        setSub(newGen);
+        showToast('已是最新　更新于 ' + fmtTime(newGen), 2600);
+        return;
+      }
+
+      state.raw = d;
+      renderStats();
+      setSub(newGen);
+      syncChips();
+      render();
+
+      if(isRefresh){
+        showToast(oldGen && newGen !== oldGen
+          ? '已获取新数据　更新于 ' + fmtTime(newGen)
+          : '已加载　更新于 ' + fmtTime(newGen), 3200);
+      }
+    })
+    .catch(function(err){
+      if(isRefresh && state.raw){
+        showToast('刷新失败：' + err.message, 3400);
+      } else {
+        listEl.innerHTML = '<div class="empty">数据加载失败：' + esc(err.message) +
+          '<br><br>请确认 macro_data.json 已生成并部署。</div>';
+      }
+    })
+    .finally(function(){
+      loading = false;
+      rBtn.disabled = false;
+      rBtn.classList.remove('busy');
+    });
+}
+
+rBtn.onclick = function(){ loadData(true); };
+
+loadData(false);
 </script>
 </body>
 </html>
