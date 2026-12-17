@@ -2061,7 +2061,7 @@
     "region": "韩国",
     "previous": "2.5",
     "predict": "",
-    "current": "未公布"
+    "current": "2.6"
    }
   ]
  },
@@ -2430,6 +2430,16 @@
     "previous": "2.200000",
     "predict": "",
     "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国12月关联GDP的零售额控制组月率-季调后(%)",
+    "region": "美国",
+    "previous": "",
+    "predict": "",
+    "current": "未公布"
    }
   ]
  },
@@ -2443,9 +2453,9 @@
     "importance": "重要",
     "name": "中国第三季度GDP季率-单季度(%)",
     "region": "中国",
-    "previous": "0.9",
-    "predict": "1.1",
-    "current": "1.2"
+    "previous": "1.1",
+    "predict": "1.2",
+    "current": "2"
    },
    {
     "date": "2026/10/19",
@@ -2740,6 +2750,16 @@
     "previous": "-0.430000",
     "predict": "0.1",
     "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "22:15",
+    "importance": "重要",
+    "name": "美国12月工业产出:环比(%)",
+    "region": "美国",
+    "previous": "-0.430000",
+    "predict": "",
+    "current": "未公布"
    }
   ]
  },
@@ -2882,6 +2902,16 @@
     "previous": "0.21",
     "predict": "",
     "current": "0.31"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国12月规模以上工业增加值年率-单月(%)",
+    "region": "中国",
+    "previous": "4.6",
+    "predict": "",
+    "current": "未公布"
    }
   ]
  },
@@ -3058,6 +3088,56 @@
     "previous": "",
     "predict": "",
     "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "21:30",
+    "importance": "不重要",
+    "name": "美国12月核心零售销售(亿美元)",
+    "region": "美国",
+    "previous": "",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国12月核心零售销售月率(%)",
+    "region": "美国",
+    "previous": "",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "21:30",
+    "importance": "不重要",
+    "name": "美国12月零售销售(亿美元)",
+    "region": "美国",
+    "previous": "",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国12月零售销售年率(%)",
+    "region": "美国",
+    "previous": "",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国12月零售销售月率(%)",
+    "region": "美国",
+    "previous": "",
+    "predict": "",
+    "current": "未公布"
    }
   ]
  },
@@ -3220,6 +3300,26 @@
     "previous": "0.02",
     "predict": "",
     "current": "-0.15"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国12月社会消费品零售总额年率-年初至今(%)",
+    "region": "中国",
+    "previous": "1",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "10:00",
+    "importance": "重要",
+    "name": "中国12月社会消费品零售总额月率(%)",
+    "region": "中国",
+    "previous": "-0.15",
+    "predict": "",
+    "current": "未公布"
    }
   ]
  },
@@ -3832,7 +3932,7 @@
     "region": "日本",
     "previous": "53.6",
     "predict": "",
-    "current": "未公布"
+    "current": "54.8"
    },
    {
     "date": "2026/12/16",
@@ -3842,7 +3942,7 @@
     "region": "日本",
     "previous": "50.9",
     "predict": "",
-    "current": "未公布"
+    "current": "52.7"
    },
    {
     "date": "2026/12/16",
@@ -3852,7 +3952,7 @@
     "region": "日本",
     "previous": "51.7",
     "predict": "",
-    "current": "未公布"
+    "current": "53"
    },
    {
     "date": "2027/01/01",
@@ -5129,6 +5229,26 @@
     "previous": "",
     "predict": "",
     "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "00:30",
+    "importance": "不重要",
+    "name": "美国1月14日4星期国债竞拍-中标利率(%)",
+    "region": "美国",
+    "previous": "",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "00:30",
+    "importance": "不重要",
+    "name": "美国1月15日8周国债竞拍-中标利率(%)",
+    "region": "美国",
+    "previous": "",
+    "predict": "",
+    "current": "未公布"
    }
   ]
  },
@@ -5193,6 +5313,16 @@
     "name": "中国12月五年期贷款市场报价利率LPR(%)",
     "region": "中国",
     "previous": "3.5",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "09:20",
+    "importance": "重要",
+    "name": "中国1月15日中期借贷便利MLF中标利率(%)",
+    "region": "中国",
+    "previous": "",
     "predict": "",
     "current": "未公布"
    }
@@ -5638,6 +5768,26 @@
     "previous": "-103",
     "predict": "",
     "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "18:00",
+    "importance": "重要",
+    "name": "欧元区11月季调后贸易帐(亿欧元)",
+    "region": "欧元区",
+    "previous": "",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/15",
+    "time": "18:00",
+    "importance": "不重要",
+    "name": "欧元区11月未季调贸易帐(亿欧元)",
+    "region": "欧元区",
+    "previous": "",
+    "predict": "",
+    "current": "未公布"
    }
   ]
  },
@@ -5693,7 +5843,7 @@
     "region": "日本",
     "previous": "-4765",
     "predict": "-6021",
-    "current": "未公布"
+    "current": "-12166"
    },
    {
     "date": "2026/12/16",
@@ -5703,7 +5853,7 @@
     "region": "日本",
     "previous": "-7672.17",
     "predict": "",
-    "current": "未公布"
+    "current": "-7520.39"
    }
   ]
  },
