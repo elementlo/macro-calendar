@@ -17,11 +17,31 @@
     "date": "2026/11/10",
     "time": "21:30",
     "importance": "不重要",
+    "name": "美国10月CPI:1982-1984年=100:季调:环比(%)",
+    "region": "美国",
+    "previous": "0.600000",
+    "predict": "0.3",
+    "current": "0.400000"
+   },
+   {
+    "date": "2026/11/10",
+    "time": "21:30",
+    "importance": "不重要",
     "name": "美国10月CPI:1982-1984年=100:非季调",
     "region": "美国",
     "previous": "336.940000",
     "predict": "337.04",
     "current": "337.511000"
+   },
+   {
+    "date": "2026/11/10",
+    "time": "21:30",
+    "importance": "不重要",
+    "name": "美国10月CPI:1982-1984年=100:非季调:环比(%)",
+    "region": "美国",
+    "previous": "0.600000",
+    "predict": "",
+    "current": "0.200000"
    },
    {
     "date": "2026/11/10",
@@ -42,6 +62,16 @@
     "previous": "338.896000",
     "predict": "",
     "current": "339.900000"
+   },
+   {
+    "date": "2026/11/10",
+    "time": "21:30",
+    "importance": "不重要",
+    "name": "美国10月核心CPI:1982-1984年=100:季调:环比(%)",
+    "region": "美国",
+    "previous": "0.300000",
+    "predict": "0.2",
+    "current": "0.300000"
    },
    {
     "date": "2026/11/11",
@@ -77,11 +107,41 @@
     "date": "2026/12/10",
     "time": "21:30",
     "importance": "不重要",
+    "name": "美国11月CPI:1982-1984年=100:季调:环比(%)",
+    "region": "美国",
+    "previous": "0.400000",
+    "predict": "-0.1",
+    "current": "-0.100000"
+   },
+   {
+    "date": "2026/12/10",
+    "time": "21:30",
+    "importance": "不重要",
     "name": "美国11月CPI:1982-1984年=100:非季调",
     "region": "美国",
     "previous": "337.511000",
     "predict": "335.95",
     "current": "336.040000"
+   },
+   {
+    "date": "2026/12/10",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国11月CPI:1982-1984年=100:非季调:当期同比(%)",
+    "region": "美国",
+    "previous": "3.700000",
+    "predict": "3.7",
+    "current": "3.700000"
+   },
+   {
+    "date": "2026/12/10",
+    "time": "21:30",
+    "importance": "不重要",
+    "name": "美国11月CPI:1982-1984年=100:非季调:环比(%)",
+    "region": "美国",
+    "previous": "0.200000",
+    "predict": "",
+    "current": "-0.400000"
    },
    {
     "date": "2026/12/10",
@@ -102,6 +162,16 @@
     "previous": "339.900000",
     "predict": "",
     "current": "340.732000"
+   },
+   {
+    "date": "2026/12/10",
+    "time": "21:30",
+    "importance": "不重要",
+    "name": "美国11月核心CPI:1982-1984年=100:季调:环比(%)",
+    "region": "美国",
+    "previous": "0.300000",
+    "predict": "0.2",
+    "current": "0.200000"
    },
    {
     "date": "2026/12/11",
@@ -166,7 +236,7 @@
     "name": "中国12月CPI年率(%)",
     "region": "中国",
     "previous": "0.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -176,7 +246,7 @@
     "name": "中国12月CPI月率(%)",
     "region": "中国",
     "previous": "-0.2",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -202,7 +272,7 @@
     "name": "欧元区10月未季调CPI读数初值",
     "region": "欧元区",
     "previous": "104.30",
-    "predict": "",
+    "predict": "\"\"",
     "current": "104.77"
    },
    {
@@ -222,7 +292,7 @@
     "name": "欧元区10月核心调和CPI月率初值(%)",
     "region": "欧元区",
     "previous": "0.2",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.3"
    },
    {
@@ -252,7 +322,7 @@
     "name": "欧元区10月不含烟草的CPI读数终值",
     "region": "欧元区",
     "previous": "104.29",
-    "predict": "",
+    "predict": "\"\"",
     "current": "104.78"
    },
    {
@@ -262,7 +332,7 @@
     "name": "欧元区10月不含烟草的调和CPI读数终值",
     "region": "欧元区",
     "previous": "104.29",
-    "predict": "",
+    "predict": "\"\"",
     "current": "104.78"
    },
    {
@@ -272,7 +342,7 @@
     "name": "欧元区10月扣除烟草的调和CPI年率终值(%)",
     "region": "欧元区",
     "previous": "3.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4"
    },
    {
@@ -302,7 +372,7 @@
     "name": "欧元区10月扣除食品能源烟酒的调和CPI月率终值(%)",
     "region": "欧元区",
     "previous": "0.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.3"
    },
    {
@@ -352,7 +422,7 @@
     "name": "欧元区10月欧洲央行1年期CPI预期(%)",
     "region": "欧元区",
     "previous": "3.1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3.5"
    },
    {
@@ -362,7 +432,7 @@
     "name": "欧元区10月欧洲央行3年期CPI预期(%)",
     "region": "欧元区",
     "previous": "2.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3"
    },
    {
@@ -382,7 +452,7 @@
     "name": "欧元区11月扣除食品能源烟酒的调和CPI月率初值(%)",
     "region": "欧元区",
     "previous": "0.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-0.7"
    },
    {
@@ -392,7 +462,7 @@
     "name": "欧元区11月未季调CPI读数初值",
     "region": "欧元区",
     "previous": "104.77",
-    "predict": "",
+    "predict": "\"\"",
     "current": "104.15"
    },
    {
@@ -412,7 +482,7 @@
     "name": "欧元区11月核心调和CPI月率初值(%)",
     "region": "欧元区",
     "previous": "0.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-0.6"
    },
    {
@@ -442,8 +512,8 @@
     "name": "欧元区11月不含烟草的CPI读数终值",
     "region": "欧元区",
     "previous": "104.78",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "104.09"
    },
    {
     "date": "2026/12/17",
@@ -452,8 +522,8 @@
     "name": "欧元区11月不含烟草的调和CPI读数终值",
     "region": "欧元区",
     "previous": "104.78",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "104.09"
    },
    {
     "date": "2026/12/17",
@@ -463,7 +533,7 @@
     "region": "欧元区",
     "previous": "4",
     "predict": "4",
-    "current": "未公布"
+    "current": "3.6"
    },
    {
     "date": "2026/12/17",
@@ -473,7 +543,7 @@
     "region": "欧元区",
     "previous": "0.5",
     "predict": "-0.6",
-    "current": "未公布"
+    "current": "-0.7"
    },
    {
     "date": "2026/12/17",
@@ -483,7 +553,7 @@
     "region": "欧元区",
     "previous": "2.4",
     "predict": "2.4",
-    "current": "未公布"
+    "current": "2.4"
    },
    {
     "date": "2026/12/17",
@@ -493,7 +563,7 @@
     "region": "欧元区",
     "previous": "-0.7",
     "predict": "-0.7",
-    "current": "未公布"
+    "current": "-0.7"
    },
    {
     "date": "2026/12/17",
@@ -502,7 +572,7 @@
     "name": "欧元区11月未季调CPI读数终值",
     "region": "欧元区",
     "previous": "104.15",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -513,7 +583,7 @@
     "region": "欧元区",
     "previous": "2.1",
     "predict": "2.1",
-    "current": "未公布"
+    "current": "2.1"
    },
    {
     "date": "2026/12/17",
@@ -523,7 +593,7 @@
     "region": "欧元区",
     "previous": "-0.6",
     "predict": "-0.6",
-    "current": "未公布"
+    "current": "-0.6"
    },
    {
     "date": "2026/12/17",
@@ -533,7 +603,7 @@
     "region": "欧元区",
     "previous": "3.7",
     "predict": "3.7",
-    "current": "未公布"
+    "current": "3.7"
    },
    {
     "date": "2026/12/17",
@@ -543,7 +613,7 @@
     "region": "欧元区",
     "previous": "-0.6",
     "predict": "-0.6",
-    "current": "未公布"
+    "current": "-0.6"
    },
    {
     "date": "2027/01/08",
@@ -551,8 +621,8 @@
     "importance": "不重要",
     "name": "欧元区12月扣除食品能源烟酒的调和CPI年率初值(%)",
     "region": "欧元区",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -561,8 +631,8 @@
     "importance": "不重要",
     "name": "欧元区12月扣除食品能源烟酒的调和CPI月率初值(%)",
     "region": "欧元区",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -571,8 +641,8 @@
     "importance": "不重要",
     "name": "欧元区12月未季调CPI读数初值",
     "region": "欧元区",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -581,8 +651,8 @@
     "importance": "重要",
     "name": "欧元区12月核心调和CPI年率-未季调初值(%)",
     "region": "欧元区",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -591,8 +661,8 @@
     "importance": "不重要",
     "name": "欧元区12月核心调和CPI月率初值(%)",
     "region": "欧元区",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -601,8 +671,8 @@
     "importance": "重要",
     "name": "欧元区12月调和CPI年率-未季调初值(%)",
     "region": "欧元区",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -611,8 +681,8 @@
     "importance": "不重要",
     "name": "欧元区12月调和CPI月率初值(%)",
     "region": "欧元区",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -628,7 +698,7 @@
     "name": "日本10月不含新鲜食品的CPI读数",
     "region": "日本",
     "previous": "102",
-    "predict": "",
+    "predict": "\"\"",
     "current": "102.3"
    },
    {
@@ -638,7 +708,7 @@
     "name": "日本10月不含食品与能源的CPI年率(%)",
     "region": "日本",
     "previous": "1.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.1"
    },
    {
@@ -648,7 +718,7 @@
     "name": "日本10月扣除食品与能源的季调后CPI读数",
     "region": "日本",
     "previous": "102.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "102.8"
    },
    {
@@ -658,7 +728,7 @@
     "name": "日本10月未季调CPI读数",
     "region": "日本",
     "previous": "102.2",
-    "predict": "",
+    "predict": "\"\"",
     "current": "102.2"
    },
    {
@@ -668,7 +738,7 @@
     "name": "日本9月全国CPI年率(%)",
     "region": "日本",
     "previous": "1.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.1"
    },
    {
@@ -678,7 +748,7 @@
     "name": "日本9月全国CPI月率(%)",
     "region": "日本",
     "previous": "0.1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0"
    },
    {
@@ -688,7 +758,7 @@
     "name": "日本9月全国核心-核心CPI年率(%)",
     "region": "日本",
     "previous": "1.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.4"
    },
    {
@@ -698,7 +768,7 @@
     "name": "日本9月全国核心-核心CPI月率(%)",
     "region": "日本",
     "previous": "0.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.2"
    },
    {
@@ -718,7 +788,7 @@
     "name": "日本10月不含食品与能源的东京CPI年率(%)",
     "region": "日本",
     "previous": "3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.4"
    },
    {
@@ -728,7 +798,7 @@
     "name": "日本10月不含食品与能源的东京CPI月率(%)",
     "region": "日本",
     "previous": "0.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.6"
    },
    {
@@ -748,7 +818,7 @@
     "name": "日本10月东京CPI月率(%)",
     "region": "日本",
     "previous": "0.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "1"
    },
    {
@@ -758,7 +828,7 @@
     "name": "日本10月东京核心-核心CPI年率(%)",
     "region": "日本",
     "previous": "3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.6"
    },
    {
@@ -778,7 +848,7 @@
     "name": "日本10月不含新鲜食品的CPI读数",
     "region": "日本",
     "previous": "102.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "102.9"
    },
    {
@@ -808,7 +878,7 @@
     "name": "日本10月全国CPI月率(%)",
     "region": "日本",
     "previous": "0",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.8"
    },
    {
@@ -818,7 +888,7 @@
     "name": "日本10月全国核心-核心CPI年率(%)",
     "region": "日本",
     "previous": "2.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.2"
    },
    {
@@ -828,7 +898,7 @@
     "name": "日本10月全国核心-核心CPI月率(%)",
     "region": "日本",
     "previous": "0.2",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.68"
    },
    {
@@ -848,7 +918,7 @@
     "name": "日本10月扣除食品与能源的季调后CPI读数",
     "region": "日本",
     "previous": "102.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "103"
    },
    {
@@ -858,7 +928,7 @@
     "name": "日本10月未季调CPI读数",
     "region": "日本",
     "previous": "102.2",
-    "predict": "",
+    "predict": "\"\"",
     "current": "103.1"
    },
    {
@@ -868,7 +938,7 @@
     "name": "日本11月不含食品与能源的东京CPI年率(%)",
     "region": "日本",
     "previous": "2.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.3"
    },
    {
@@ -878,7 +948,7 @@
     "name": "日本11月不含食品与能源的东京CPI月率(%)",
     "region": "日本",
     "previous": "0.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0"
    },
    {
@@ -898,7 +968,7 @@
     "name": "日本11月东京CPI月率(%)",
     "region": "日本",
     "previous": "1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.3"
    },
    {
@@ -908,7 +978,7 @@
     "name": "日本11月东京核心-核心CPI年率(%)",
     "region": "日本",
     "previous": "2.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.5"
    },
    {
@@ -928,8 +998,8 @@
     "name": "日本11月不含新鲜食品的CPI读数",
     "region": "日本",
     "previous": "102.9",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "103.7"
    },
    {
     "date": "2026/12/18",
@@ -938,8 +1008,8 @@
     "name": "日本11月不含食品与能源的CPI年率(%)",
     "region": "日本",
     "previous": "2.18",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "2.18"
    },
    {
     "date": "2026/12/18",
@@ -948,8 +1018,8 @@
     "name": "日本11月全国CPI年率(%)",
     "region": "日本",
     "previous": "2.3",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "2.5"
    },
    {
     "date": "2026/12/18",
@@ -958,8 +1028,8 @@
     "name": "日本11月全国CPI月率(%)",
     "region": "日本",
     "previous": "0.8",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "0.5"
    },
    {
     "date": "2026/12/18",
@@ -968,8 +1038,8 @@
     "name": "日本11月全国核心-核心CPI年率(%)",
     "region": "日本",
     "previous": "2.2",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "2.2"
    },
    {
     "date": "2026/12/18",
@@ -978,8 +1048,8 @@
     "name": "日本11月全国核心-核心CPI月率(%)",
     "region": "日本",
     "previous": "0.68",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "0"
    },
    {
     "date": "2026/12/18",
@@ -989,7 +1059,7 @@
     "region": "日本",
     "previous": "2.2",
     "predict": "2.6",
-    "current": "未公布"
+    "current": "2.6"
    },
    {
     "date": "2026/12/18",
@@ -998,8 +1068,8 @@
     "name": "日本11月扣除食品与能源的季调后CPI读数",
     "region": "日本",
     "previous": "103",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "103.2"
    },
    {
     "date": "2026/12/18",
@@ -1008,8 +1078,8 @@
     "name": "日本11月未季调CPI读数",
     "region": "日本",
     "previous": "103.1",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "103.6"
    },
    {
     "date": "2026/12/25",
@@ -1018,7 +1088,7 @@
     "name": "日本12月不含食品与能源的东京CPI年率(%)",
     "region": "日本",
     "previous": "2.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1028,7 +1098,7 @@
     "name": "日本12月不含食品与能源的东京CPI月率(%)",
     "region": "日本",
     "previous": "0",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1038,7 +1108,7 @@
     "name": "日本12月东京CPI年率(%)",
     "region": "日本",
     "previous": "2.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1048,7 +1118,7 @@
     "name": "日本12月东京CPI月率(%)",
     "region": "日本",
     "previous": "0.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1058,7 +1128,7 @@
     "name": "日本12月东京核心-核心CPI年率(%)",
     "region": "日本",
     "previous": "2.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1068,7 +1138,7 @@
     "name": "日本12月东京核心CPI年率(%)",
     "region": "日本",
     "previous": "2.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -1104,7 +1174,7 @@
     "name": "韩国10月未季调CPI读数",
     "region": "韩国",
     "previous": "120.43",
-    "predict": "",
+    "predict": "\"\"",
     "current": "120.73"
    },
    {
@@ -1114,7 +1184,7 @@
     "name": "韩国10月核心CPI年率(%)",
     "region": "韩国",
     "previous": "2.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.8"
    },
    {
@@ -1144,7 +1214,7 @@
     "name": "韩国11月未季调CPI读数",
     "region": "韩国",
     "previous": "120.73",
-    "predict": "",
+    "predict": "\"\"",
     "current": "120.4"
    },
    {
@@ -1154,7 +1224,7 @@
     "name": "韩国11月核心CPI年率(%)",
     "region": "韩国",
     "previous": "2.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.9"
    },
    {
@@ -1164,7 +1234,7 @@
     "name": "韩国12月CPI年率(%)",
     "region": "韩国",
     "previous": "2.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1174,7 +1244,7 @@
     "name": "韩国12月CPI月率(%)",
     "region": "韩国",
     "previous": "-0.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1184,7 +1254,7 @@
     "name": "韩国12月未季调CPI读数",
     "region": "韩国",
     "previous": "120.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1194,7 +1264,7 @@
     "name": "韩国12月核心CPI年率(%)",
     "region": "韩国",
     "previous": "2.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -1250,7 +1320,7 @@
     "name": "美国10月扣除食品能源和贸易的最终需求PPI年率(%)",
     "region": "美国",
     "previous": "5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.9"
    },
    {
@@ -1260,7 +1330,7 @@
     "name": "美国10月扣除食品能源和贸易的最终需求PPI月率(%)",
     "region": "美国",
     "previous": "0.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.5"
    },
    {
@@ -1270,7 +1340,7 @@
     "name": "美国10月机械制造PPI",
     "region": "美国",
     "previous": "200.1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "200.8"
    },
    {
@@ -1320,7 +1390,7 @@
     "name": "美国11月扣除食品能源和贸易的最终需求PPI年率(%)",
     "region": "美国",
     "previous": "4.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.9"
    },
    {
@@ -1330,7 +1400,7 @@
     "name": "美国11月扣除食品能源和贸易的最终需求PPI月率(%)",
     "region": "美国",
     "previous": "0.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.4"
    },
    {
@@ -1340,7 +1410,7 @@
     "name": "美国11月机械制造PPI",
     "region": "美国",
     "previous": "200.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "201.3"
    },
    {
@@ -1472,7 +1542,7 @@
     "name": "欧元区11月PPI年率(%)",
     "region": "欧元区",
     "previous": "13.1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1482,7 +1552,7 @@
     "name": "欧元区11月PPI月率(%)",
     "region": "欧元区",
     "previous": "1.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -1559,7 +1629,7 @@
     "name": "美国9月达拉斯联储均值截尾PCE通胀率(%)",
     "region": "美国",
     "previous": "1.900000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.800000"
    },
    {
@@ -1599,7 +1669,7 @@
     "name": "美国10月达拉斯联储均值截尾PCE通胀率(%)",
     "region": "美国",
     "previous": "2.800000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.830000"
    },
    {
@@ -1609,7 +1679,7 @@
     "name": "美国11月达拉斯联储均值截尾PCE通胀率(%)",
     "region": "美国",
     "previous": "2.830000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -1670,7 +1740,7 @@
     "name": "美国12月私营企业非农就业人数变动(万)",
     "region": "美国",
     "previous": "0.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1680,7 +1750,7 @@
     "name": "美国12月非农就业人口变动季调后(万)",
     "region": "美国",
     "previous": "-0.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1690,7 +1760,7 @@
     "name": "美国2026年非农就业基准年度变动-未季调修正值(万人)",
     "region": "美国",
     "previous": "-7.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -1706,7 +1776,7 @@
     "name": "美国截至10月3日当周ADP就业周度发布变动(万人)",
     "region": "美国",
     "previous": "2.48",
-    "predict": "",
+    "predict": "\"\"",
     "current": "1.85"
    },
    {
@@ -1716,7 +1786,7 @@
     "name": "美国截至10月10日当周ADP就业周度发布变动(万人)",
     "region": "美国",
     "previous": "1.85",
-    "predict": "",
+    "predict": "\"\"",
     "current": "1.68"
    },
    {
@@ -1736,7 +1806,7 @@
     "name": "美国截至10月24日当周ADP就业周度发布变动(万人)",
     "region": "美国",
     "previous": "1.68",
-    "predict": "",
+    "predict": "\"\"",
     "current": "1.98"
    },
    {
@@ -1746,7 +1816,7 @@
     "name": "美国截至10月31日当周ADP就业周度发布变动(万人)",
     "region": "美国",
     "previous": "1.98",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.38"
    },
    {
@@ -1756,7 +1826,7 @@
     "name": "美国截至11月7日当周ADP就业周度发布变动(万人)",
     "region": "美国",
     "previous": "2.38",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.1"
    },
    {
@@ -1776,7 +1846,7 @@
     "name": "美国截至11月21日当周ADP就业周度发布变动(万人)",
     "region": "美国",
     "previous": "2.1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.9"
    },
    {
@@ -1786,7 +1856,7 @@
     "name": "美国截至11月28日当周ADP就业周度发布变动(万人)",
     "region": "美国",
     "previous": "0.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.13"
    },
    {
@@ -1795,8 +1865,8 @@
     "importance": "重要",
     "name": "美国截至12月5日当周ADP就业周度发布变动(万人)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1805,18 +1875,8 @@
     "importance": "重要",
     "name": "美国截至12月12日当周ADP就业周度发布变动(万人)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/06",
-    "time": "21:15",
-    "importance": "重要",
-    "name": "美国12月ADP就业人数变动(万)",
-    "region": "美国",
-    "previous": "7.6",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1825,8 +1885,8 @@
     "importance": "重要",
     "name": "美国截至12月26日当周ADP就业周度发布变动(万人)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -1852,7 +1912,7 @@
     "name": "美国10月失业率:U6:季调(%)",
     "region": "美国",
     "previous": "7.600000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7.900000"
    },
    {
@@ -1872,7 +1932,7 @@
     "name": "美国11月失业率:U6:季调(%)",
     "region": "美国",
     "previous": "7.900000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7.500000"
    },
    {
@@ -1882,7 +1942,7 @@
     "name": "美国12月失业率:U3:季调(%)",
     "region": "美国",
     "previous": "4.000000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -1892,7 +1952,7 @@
     "name": "美国12月失业率:U6:季调(%)",
     "region": "美国",
     "previous": "7.500000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -1928,7 +1988,7 @@
     "name": "欧元区11月失业率(%)",
     "region": "欧元区",
     "previous": "6.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -1990,7 +2050,7 @@
     "name": "韩国11月季调后失业率(%)",
     "region": "韩国",
     "previous": "2.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.6"
    }
   ]
@@ -2006,7 +2066,7 @@
     "name": "美国10月17日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
     "previous": "19.875000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "19.800000"
    },
    {
@@ -2020,33 +2080,13 @@
     "current": "19.500000"
    },
    {
-    "date": "2026/10/22",
-    "time": "20:30",
-    "importance": "重要",
-    "name": "美国截至10月17日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "19.9",
-    "predict": "20",
-    "current": "19.4"
-   },
-   {
-    "date": "2026/10/22",
-    "time": "20:30",
-    "importance": "不重要",
-    "name": "美国截至10月17日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "19.85",
-    "predict": "",
-    "current": "19.77"
-   },
-   {
     "date": "2026/10/29",
     "time": "20:30",
     "importance": "不重要",
     "name": "美国10月24日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
     "previous": "19.800000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "19.700000"
    },
    {
@@ -2060,33 +2100,13 @@
     "current": "19.500000"
    },
    {
-    "date": "2026/10/29",
-    "time": "20:30",
-    "importance": "重要",
-    "name": "美国截至10月24日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "19.4",
-    "predict": "19.9",
-    "current": "19.4"
-   },
-   {
-    "date": "2026/10/29",
-    "time": "20:30",
-    "importance": "不重要",
-    "name": "美国截至10月24日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "19.77",
-    "predict": "",
-    "current": "19.68"
-   },
-   {
     "date": "2026/11/05",
     "time": "21:30",
     "importance": "不重要",
     "name": "美国10月31日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
     "previous": "19.700000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "19.480000"
    },
    {
@@ -2100,33 +2120,13 @@
     "current": "19.100000"
    },
    {
-    "date": "2026/11/05",
-    "time": "21:30",
-    "importance": "重要",
-    "name": "美国截至10月31日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "19.7",
-    "predict": "19.5",
-    "current": "18.9"
-   },
-   {
-    "date": "2026/11/05",
-    "time": "21:30",
-    "importance": "不重要",
-    "name": "美国截至10月31日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "19.5",
-    "predict": "",
-    "current": "19.48"
-   },
-   {
     "date": "2026/11/12",
     "time": "21:30",
     "importance": "不重要",
     "name": "美国11月7日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
     "previous": "19.480000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "19.520000"
    },
    {
@@ -2140,33 +2140,13 @@
     "current": "20.200000"
    },
    {
-    "date": "2026/11/12",
-    "time": "21:30",
-    "importance": "重要",
-    "name": "美国截至11月7日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "18.9",
-    "predict": "19.5",
-    "current": "20"
-   },
-   {
-    "date": "2026/11/12",
-    "time": "21:30",
-    "importance": "不重要",
-    "name": "美国截至11月7日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "19.48",
-    "predict": "",
-    "current": "19.52"
-   },
-   {
     "date": "2026/11/19",
     "time": "21:30",
     "importance": "不重要",
     "name": "美国11月14日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
     "previous": "19.520000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "19.770000"
    },
    {
@@ -2180,33 +2160,13 @@
     "current": "20.200000"
    },
    {
-    "date": "2026/11/19",
-    "time": "21:30",
-    "importance": "重要",
-    "name": "美国截至11月14日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "20",
-    "predict": "19.7",
-    "current": "20.3"
-   },
-   {
-    "date": "2026/11/19",
-    "time": "21:30",
-    "importance": "不重要",
-    "name": "美国截至11月14日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "19.52",
-    "predict": "",
-    "current": "19.77"
-   },
-   {
     "date": "2026/11/25",
     "time": "21:30",
     "importance": "不重要",
     "name": "美国11月21日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
     "previous": "19.770000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "19.650000"
    },
    {
@@ -2220,33 +2180,13 @@
     "current": "19.100000"
    },
    {
-    "date": "2026/11/25",
-    "time": "21:30",
-    "importance": "重要",
-    "name": "美国截至11月21日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "20.3",
-    "predict": "20",
-    "current": "18.9"
-   },
-   {
-    "date": "2026/11/25",
-    "time": "21:30",
-    "importance": "不重要",
-    "name": "美国截至11月21日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "19.77",
-    "predict": "",
-    "current": "19.6"
-   },
-   {
     "date": "2026/12/03",
     "time": "21:30",
     "importance": "不重要",
     "name": "美国11月28日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
     "previous": "19.650000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "19.400000"
    },
    {
@@ -2260,33 +2200,13 @@
     "current": "18.100000"
    },
    {
-    "date": "2026/12/03",
-    "time": "21:30",
-    "importance": "重要",
-    "name": "美国截至11月28日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "18.9",
-    "predict": "19.5",
-    "current": "18.1"
-   },
-   {
-    "date": "2026/12/03",
-    "time": "21:30",
-    "importance": "不重要",
-    "name": "美国截至11月28日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "19.6",
-    "predict": "",
-    "current": "19.4"
-   },
-   {
     "date": "2026/12/10",
     "time": "21:30",
     "importance": "不重要",
     "name": "美国12月5日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
     "previous": "19.400000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "19.180000"
    },
    {
@@ -2300,34 +2220,14 @@
     "current": "19.500000"
    },
    {
-    "date": "2026/12/10",
-    "time": "21:30",
-    "importance": "重要",
-    "name": "美国截至12月5日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "18.1",
-    "predict": "19.1",
-    "current": "19.3"
-   },
-   {
-    "date": "2026/12/10",
-    "time": "21:30",
-    "importance": "不重要",
-    "name": "美国截至12月5日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "19.4",
-    "predict": "",
-    "current": "19.18"
-   },
-   {
     "date": "2026/12/17",
     "time": "21:30",
     "importance": "不重要",
     "name": "美国12月12日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
     "previous": "19.180000",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "18.700000"
    },
    {
     "date": "2026/12/17",
@@ -2340,33 +2240,13 @@
     "current": "18.100000"
    },
    {
-    "date": "2026/12/17",
-    "time": "21:30",
-    "importance": "重要",
-    "name": "美国截至12月12日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "19.3",
-    "predict": "19.5",
-    "current": "未公布"
-   },
-   {
-    "date": "2026/12/17",
-    "time": "21:30",
-    "importance": "不重要",
-    "name": "美国截至12月12日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "19.18",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
     "date": "2026/12/24",
     "time": "21:30",
     "importance": "不重要",
     "name": "美国12月19日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
-    "previous": "19.180000",
-    "predict": "",
+    "previous": "18.700000",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -2376,27 +2256,7 @@
     "name": "美国12月19日初请失业金人数:季调(万人)",
     "region": "美国",
     "previous": "18.100000",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2026/12/24",
-    "time": "21:30",
-    "importance": "重要",
-    "name": "美国截至12月19日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2026/12/24",
-    "time": "21:30",
-    "importance": "不重要",
-    "name": "美国截至12月19日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -2405,8 +2265,8 @@
     "importance": "不重要",
     "name": "美国12月26日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
-    "previous": "19.180000",
-    "predict": "",
+    "previous": "18.700000",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -2416,27 +2276,7 @@
     "name": "美国12月26日初请失业金人数:季调(万人)",
     "region": "美国",
     "previous": "18.100000",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2026/12/31",
-    "time": "21:30",
-    "importance": "重要",
-    "name": "美国截至12月26日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2026/12/31",
-    "time": "21:30",
-    "importance": "不重要",
-    "name": "美国截至12月26日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -2445,8 +2285,8 @@
     "importance": "不重要",
     "name": "美国1月2日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
-    "previous": "19.180000",
-    "predict": "",
+    "previous": "18.700000",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -2456,27 +2296,7 @@
     "name": "美国1月2日初请失业金人数:季调(万人)",
     "region": "美国",
     "previous": "18.100000",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/07",
-    "time": "21:30",
-    "importance": "重要",
-    "name": "美国截至1月2日当周初请失业金人数(万)",
-    "region": "美国",
-    "previous": "",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/07",
-    "time": "21:30",
-    "importance": "不重要",
-    "name": "美国截至1月2日当周初请失业金人数四周均值(万)",
-    "region": "美国",
-    "previous": "",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -2512,7 +2332,7 @@
     "name": "美国11月JOLTs非农部门职位空缺数:季调(万人)",
     "region": "美国",
     "previous": "773.900000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -2608,7 +2428,7 @@
     "name": "美国第三季度实际GDP:终值:环比折年率(%)",
     "region": "美国",
     "previous": "2.200000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -2617,8 +2437,8 @@
     "importance": "重要",
     "name": "美国12月关联GDP的零售额控制组月率-季调后(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -2796,7 +2616,7 @@
     "name": "日本第三季度GDP外需季率-日历调整及季调后修正值(%)",
     "region": "日本",
     "previous": "-0.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-0.7"
    },
    {
@@ -2938,7 +2758,7 @@
     "name": "美国12月工业产出:环比(%)",
     "region": "美国",
     "previous": "-0.122052",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -2994,36 +2814,6 @@
   "country": "中国",
   "rows": [
    {
-    "date": "2026/10/19",
-    "time": "10:00",
-    "importance": "重要",
-    "name": "中国9月规模以上工业增加值年率-单月(%)",
-    "region": "中国",
-    "previous": "5.2",
-    "predict": "5.5",
-    "current": "5.5"
-   },
-   {
-    "date": "2026/10/19",
-    "time": "10:00",
-    "importance": "重要",
-    "name": "中国9月规模以上工业增加值年率-年初至今(%)",
-    "region": "中国",
-    "previous": "5.3",
-    "predict": "",
-    "current": "5.3"
-   },
-   {
-    "date": "2026/10/19",
-    "time": "10:00",
-    "importance": "不重要",
-    "name": "中国9月规模以上工业增加值月率-单月(%)",
-    "region": "中国",
-    "previous": "0.54",
-    "predict": "",
-    "current": "0.61"
-   },
-   {
     "date": "2026/11/16",
     "time": "10:00",
     "importance": "重要",
@@ -3040,7 +2830,7 @@
     "name": "中国10月规模以上工业增加值年率-年初至今(%)",
     "region": "中国",
     "previous": "5.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "5.3"
    },
    {
@@ -3050,7 +2840,7 @@
     "name": "中国10月规模以上工业增加值月率-单月(%)",
     "region": "中国",
     "previous": "0.61",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.21"
    },
    {
@@ -3070,7 +2860,7 @@
     "name": "中国11月规模以上工业增加值年率-年初至今(%)",
     "region": "中国",
     "previous": "5.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "5.2"
    },
    {
@@ -3080,7 +2870,7 @@
     "name": "中国11月规模以上工业增加值月率-单月(%)",
     "region": "中国",
     "previous": "0.21",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.31"
    },
    {
@@ -3090,7 +2880,7 @@
     "name": "中国12月规模以上工业增加值年率-单月(%)",
     "region": "中国",
     "previous": "4.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -3106,7 +2896,7 @@
     "name": "美国截至10月19日当周红皮书商业零售销售年率(%)",
     "region": "美国",
     "previous": "9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "9.3"
    },
    {
@@ -3116,7 +2906,7 @@
     "name": "美国截至10月26日当周红皮书商业零售销售年率(%)",
     "region": "美国",
     "previous": "9.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "10.4"
    },
    {
@@ -3126,7 +2916,7 @@
     "name": "美国截至11月2日当周红皮书商业零售销售年率(%)",
     "region": "美国",
     "previous": "10.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "10.1"
    },
    {
@@ -3136,7 +2926,7 @@
     "name": "美国10月核心零售销售(亿美元)",
     "region": "美国",
     "previous": "6051.88",
-    "predict": "",
+    "predict": "\"\"",
     "current": "6112.26"
    },
    {
@@ -3156,7 +2946,7 @@
     "name": "美国10月零售销售(亿美元)",
     "region": "美国",
     "previous": "7450.21",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7482.2"
    },
    {
@@ -3166,7 +2956,7 @@
     "name": "美国10月零售销售年率(%)",
     "region": "美国",
     "previous": "6.29",
-    "predict": "",
+    "predict": "\"\"",
     "current": "6.82"
    },
    {
@@ -3186,7 +2976,7 @@
     "name": "美国截至11月9日当周红皮书商业零售销售年率(%)",
     "region": "美国",
     "previous": "10.1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "9.5"
    },
    {
@@ -3196,7 +2986,7 @@
     "name": "美国截至11月16日当周红皮书商业零售销售年率(%)",
     "region": "美国",
     "previous": "9.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "11.3"
    },
    {
@@ -3206,7 +2996,7 @@
     "name": "美国截至11月23日当周红皮书商业零售销售年率(%)",
     "region": "美国",
     "previous": "11.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "13"
    },
    {
@@ -3216,7 +3006,7 @@
     "name": "美国截至11月30日当周红皮书商业零售销售年率(%)",
     "region": "美国",
     "previous": "13",
-    "predict": "",
+    "predict": "\"\"",
     "current": "9.6"
    },
    {
@@ -3226,7 +3016,7 @@
     "name": "美国截至12月7日当周红皮书商业零售销售年率(%)",
     "region": "美国",
     "previous": "9.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "9.8"
    },
    {
@@ -3236,7 +3026,7 @@
     "name": "美国11月核心零售销售(亿美元)",
     "region": "美国",
     "previous": "6112.26",
-    "predict": "",
+    "predict": "\"\"",
     "current": "6110.45"
    },
    {
@@ -3256,7 +3046,7 @@
     "name": "美国11月零售销售(亿美元)",
     "region": "美国",
     "previous": "7482.2",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7487.38"
    },
    {
@@ -3266,7 +3056,7 @@
     "name": "美国11月零售销售年率(%)",
     "region": "美国",
     "previous": "6.82",
-    "predict": "",
+    "predict": "\"\"",
     "current": "6.25"
    },
    {
@@ -3285,8 +3075,8 @@
     "importance": "不重要",
     "name": "美国截至12月14日当周红皮书商业零售销售年率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3295,8 +3085,8 @@
     "importance": "不重要",
     "name": "美国截至12月21日当周红皮书商业零售销售年率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3305,8 +3095,8 @@
     "importance": "不重要",
     "name": "美国截至12月28日当周红皮书商业零售销售年率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3315,8 +3105,8 @@
     "importance": "不重要",
     "name": "美国12月核心零售销售(亿美元)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3325,8 +3115,8 @@
     "importance": "重要",
     "name": "美国12月核心零售销售月率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3335,8 +3125,8 @@
     "importance": "不重要",
     "name": "美国12月零售销售(亿美元)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3345,8 +3135,8 @@
     "importance": "重要",
     "name": "美国12月零售销售年率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3355,8 +3145,8 @@
     "importance": "重要",
     "name": "美国12月零售销售月率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -3431,36 +3221,6 @@
   "query": "社会消费品零售",
   "country": "中国",
   "rows": [
-   {
-    "date": "2026/10/19",
-    "time": "10:00",
-    "importance": "重要",
-    "name": "中国9月社会消费品零售总额年率(%)",
-    "region": "中国",
-    "previous": "0.4",
-    "predict": "0.6",
-    "current": "1.1"
-   },
-   {
-    "date": "2026/10/19",
-    "time": "10:00",
-    "importance": "重要",
-    "name": "中国9月社会消费品零售总额年率-年初至今(%)",
-    "region": "中国",
-    "previous": "1.13",
-    "predict": "\"\"",
-    "current": "1.13"
-   },
-   {
-    "date": "2026/10/19",
-    "time": "10:00",
-    "importance": "重要",
-    "name": "中国9月社会消费品零售总额月率(%)",
-    "region": "中国",
-    "previous": "-0.13",
-    "predict": "\"\"",
-    "current": "0.35"
-   },
    {
     "date": "2026/11/16",
     "time": "10:00",
@@ -4041,7 +3801,7 @@
     "name": "日本10月Jibun服务业PMI初值",
     "region": "日本",
     "previous": "51.3",
-    "predict": "\"\"",
+    "predict": "",
     "current": "52"
    },
    {
@@ -4061,7 +3821,7 @@
     "name": "日本10月Jibun制造业PMI终值",
     "region": "日本",
     "previous": "53.3",
-    "predict": "\"\"",
+    "predict": "",
     "current": "53.3"
    },
    {
@@ -4071,7 +3831,7 @@
     "name": "日本10月Jibun服务业PMI终值",
     "region": "日本",
     "previous": "52",
-    "predict": "\"\"",
+    "predict": "",
     "current": "51.7"
    },
    {
@@ -4081,7 +3841,7 @@
     "name": "日本10月Jibun综合PMI终值",
     "region": "日本",
     "previous": "52.3",
-    "predict": "\"\"",
+    "predict": "",
     "current": "52.1"
    },
    {
@@ -4091,7 +3851,7 @@
     "name": "日本11月Jibun制造业PMI初值",
     "region": "日本",
     "previous": "53.3",
-    "predict": "\"\"",
+    "predict": "",
     "current": "53.7"
    },
    {
@@ -4101,7 +3861,7 @@
     "name": "日本11月Jibun服务业PMI初值",
     "region": "日本",
     "previous": "51.7",
-    "predict": "\"\"",
+    "predict": "",
     "current": "50.5"
    },
    {
@@ -4111,7 +3871,7 @@
     "name": "日本11月Jibun综合PMI初值",
     "region": "日本",
     "previous": "52.1",
-    "predict": "\"\"",
+    "predict": "",
     "current": "51.5"
    },
    {
@@ -4121,7 +3881,7 @@
     "name": "日本11月Jibun制造业PMI终值",
     "region": "日本",
     "previous": "53.7",
-    "predict": "\"\"",
+    "predict": "",
     "current": "53.6"
    },
    {
@@ -4131,7 +3891,7 @@
     "name": "日本11月Jibun服务业PMI终值",
     "region": "日本",
     "previous": "50.5",
-    "predict": "\"\"",
+    "predict": "",
     "current": "50.9"
    },
    {
@@ -4141,7 +3901,7 @@
     "name": "日本11月Jibun综合PMI终值",
     "region": "日本",
     "previous": "51.5",
-    "predict": "\"\"",
+    "predict": "",
     "current": "51.7"
    },
    {
@@ -4151,7 +3911,7 @@
     "name": "日本12月Jibun制造业PMI初值",
     "region": "日本",
     "previous": "53.6",
-    "predict": "\"\"",
+    "predict": "",
     "current": "54.8"
    },
    {
@@ -4161,7 +3921,7 @@
     "name": "日本12月Jibun服务业PMI初值",
     "region": "日本",
     "previous": "50.9",
-    "predict": "\"\"",
+    "predict": "",
     "current": "52.7"
    },
    {
@@ -4171,7 +3931,7 @@
     "name": "日本12月Jibun综合PMI初值",
     "region": "日本",
     "previous": "51.7",
-    "predict": "\"\"",
+    "predict": "",
     "current": "53"
    },
    {
@@ -4180,8 +3940,8 @@
     "importance": "不重要",
     "name": "日本12月Jibun制造业PMI终值",
     "region": "日本",
-    "previous": "\"\"",
-    "predict": "\"\"",
+    "previous": "",
+    "predict": "",
     "current": "未公布"
    },
    {
@@ -4190,8 +3950,8 @@
     "importance": "不重要",
     "name": "日本12月Jibun服务业PMI终值",
     "region": "日本",
-    "previous": "\"\"",
-    "predict": "\"\"",
+    "previous": "",
+    "predict": "",
     "current": "未公布"
    },
    {
@@ -4200,8 +3960,8 @@
     "importance": "不重要",
     "name": "日本12月Jibun综合PMI终值",
     "region": "日本",
-    "previous": "\"\"",
-    "predict": "\"\"",
+    "previous": "",
+    "predict": "",
     "current": "未公布"
    },
    {
@@ -4211,7 +3971,7 @@
     "name": "日本12月Jibun服务业PMI初值",
     "region": "日本",
     "previous": "50.5",
-    "predict": "\"\"",
+    "predict": "",
     "current": "未公布"
    },
    {
@@ -4221,7 +3981,7 @@
     "name": "日本12月Jibun综合PMI初值",
     "region": "日本",
     "previous": "51.5",
-    "predict": "\"\"",
+    "predict": "",
     "current": "未公布"
    },
    {
@@ -4230,8 +3990,8 @@
     "importance": "不重要",
     "name": "日本12月Jibun服务业PMI终值",
     "region": "日本",
-    "previous": "\"\"",
-    "predict": "\"\"",
+    "previous": "",
+    "predict": "",
     "current": "未公布"
    },
    {
@@ -4240,8 +4000,8 @@
     "importance": "不重要",
     "name": "日本12月Jibun综合PMI终值",
     "region": "日本",
-    "previous": "\"\"",
-    "predict": "\"\"",
+    "previous": "",
+    "predict": "",
     "current": "未公布"
    }
   ]
@@ -4380,16 +4140,6 @@
     "date": "2026/10/27",
     "time": "22:00",
     "importance": "重要",
-    "name": "美10月谘商会消费者信心指数:1985年=100",
-    "region": "美国",
-    "previous": "81.900000",
-    "predict": "81",
-    "current": "91.700000"
-   },
-   {
-    "date": "2026/10/27",
-    "time": "22:00",
-    "importance": "重要",
     "name": "美国10月谘商会消费者信心指数:1985年=100",
     "region": "美国",
     "previous": "81.900000",
@@ -4403,7 +4153,7 @@
     "name": "美国11月RCM/TIPP消费者信心指数",
     "region": "美国",
     "previous": "46.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "48.5"
    },
    {
@@ -4443,7 +4193,7 @@
     "name": "美国12月RCM/TIPP消费者信心指数",
     "region": "美国",
     "previous": "48.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "45.4"
    },
    {
@@ -4482,8 +4232,8 @@
     "importance": "重要",
     "name": "美国1月密歇根大学消费者信心指数初值",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -4492,8 +4242,8 @@
     "importance": "不重要",
     "name": "美国1月RCM/TIPP消费者信心指数",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -4549,7 +4299,7 @@
     "name": "欧元区12月消费者信心指数初值",
     "region": "欧元区",
     "previous": "-16.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -4558,8 +4308,8 @@
     "importance": "重要",
     "name": "欧元区12月消费者信心指数终值",
     "region": "欧元区",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -4585,7 +4335,7 @@
     "name": "日本11月家庭消费者信心指数",
     "region": "日本",
     "previous": "35",
-    "predict": "",
+    "predict": "\"\"",
     "current": "34.5"
    },
    {
@@ -4595,7 +4345,7 @@
     "name": "日本12月家庭消费者信心指数",
     "region": "日本",
     "previous": "34.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -4711,33 +4461,13 @@
   "country": "美国",
   "rows": [
    {
-    "date": "2026/10/19",
-    "time": "23:30",
-    "importance": "不重要",
-    "name": "美国10月19日3个月期国债竞拍-中标利率(%)",
-    "region": "美国",
-    "previous": "4.09",
-    "predict": "",
-    "current": "4.1"
-   },
-   {
-    "date": "2026/10/19",
-    "time": "23:30",
-    "importance": "不重要",
-    "name": "美国10月19日6个月期国债竞拍-中标利率(%)",
-    "region": "美国",
-    "previous": "4.2",
-    "predict": "",
-    "current": "4.22"
-   },
-   {
     "date": "2026/10/21",
     "time": "19:00",
     "importance": "不重要",
     "name": "美国截至10月16日当周MBA30年期固定抵押贷款利率(%)",
     "region": "美国",
     "previous": "7.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7.41"
    },
    {
@@ -4747,7 +4477,7 @@
     "name": "美国10月22日4星期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3.95"
    },
    {
@@ -4757,7 +4487,7 @@
     "name": "美国10月22日8周国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.05",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.01"
    },
    {
@@ -4767,7 +4497,7 @@
     "name": "美国10月26日3个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.05"
    },
    {
@@ -4777,7 +4507,7 @@
     "name": "美国10月26日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.22",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.21"
    },
    {
@@ -4787,7 +4517,7 @@
     "name": "美国10月27日12个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.29"
    },
    {
@@ -4797,7 +4527,7 @@
     "name": "美国截至10月23日当周MBA30年期固定抵押贷款利率(%)",
     "region": "美国",
     "previous": "7.41",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7.37"
    },
    {
@@ -4807,7 +4537,7 @@
     "name": "美国10月29日4星期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "3.95",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3.91"
    },
    {
@@ -4817,7 +4547,7 @@
     "name": "美国10月29日8周国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.01",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.02"
    },
    {
@@ -4827,28 +4557,8 @@
     "name": "美国10月联储超额准备金利率(%)",
     "region": "美国",
     "previous": "3.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3.9"
-   },
-   {
-    "date": "2026/10/29",
-    "time": "02:00",
-    "importance": "重要",
-    "name": "美国10月联邦基金利率目标上限(%)",
-    "region": "美国",
-    "previous": "4",
-    "predict": "4",
-    "current": "4"
-   },
-   {
-    "date": "2026/10/29",
-    "time": "02:00",
-    "importance": "重要",
-    "name": "美国10月联邦基金利率目标下限(%)",
-    "region": "美国",
-    "previous": "3.75",
-    "predict": "3.75",
-    "current": "3.75"
    },
    {
     "date": "2026/10/29",
@@ -4877,7 +4587,7 @@
     "name": "美国11月2日3个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.05",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.04"
    },
    {
@@ -4887,7 +4597,7 @@
     "name": "美国11月2日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.21",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.15"
    },
    {
@@ -4897,7 +4607,7 @@
     "name": "美国截至10月30日当周MBA30年期固定抵押贷款利率(%)",
     "region": "美国",
     "previous": "7.37",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7.3"
    },
    {
@@ -4907,7 +4617,7 @@
     "name": "美国11月5日4星期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "3.91",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3.89"
    },
    {
@@ -4917,7 +4627,7 @@
     "name": "美国11月6日8周国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.02",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3.98"
    },
    {
@@ -4927,7 +4637,7 @@
     "name": "美国11月9日3个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.04",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.06"
    },
    {
@@ -4937,7 +4647,7 @@
     "name": "美国11月9日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.15",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.14"
    },
    {
@@ -4947,7 +4657,7 @@
     "name": "美国11月10日10年期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "5.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "5.02"
    },
    {
@@ -4957,7 +4667,7 @@
     "name": "美国截至11月6日当周MBA30年期固定抵押贷款利率(%)",
     "region": "美国",
     "previous": "7.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7.21"
    },
    {
@@ -4967,7 +4677,7 @@
     "name": "美国11月12日4星期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "3.89",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3.96"
    },
    {
@@ -4977,7 +4687,7 @@
     "name": "美国11月13日8周国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "3.98",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.08"
    },
    {
@@ -4987,7 +4697,7 @@
     "name": "美国11月16日3个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.06",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.16"
    },
    {
@@ -4997,7 +4707,7 @@
     "name": "美国11月16日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.14",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.31"
    },
    {
@@ -5007,7 +4717,7 @@
     "name": "美国截至11月13日当周MBA30年期固定抵押贷款利率(%)",
     "region": "美国",
     "previous": "7.21",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7.35"
    },
    {
@@ -5017,7 +4727,7 @@
     "name": "美国11月19日4星期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "3.96",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.05"
    },
    {
@@ -5027,7 +4737,7 @@
     "name": "美国11月20日8周国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.08",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.11"
    },
    {
@@ -5037,7 +4747,7 @@
     "name": "美国11月23日3个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.16",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.18"
    },
    {
@@ -5047,7 +4757,7 @@
     "name": "美国11月23日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.31",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.34"
    },
    {
@@ -5057,7 +4767,7 @@
     "name": "美国11月24日12个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.29",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.37"
    },
    {
@@ -5067,7 +4777,7 @@
     "name": "美国截至11月20日当周MBA30年期固定抵押贷款利率(%)",
     "region": "美国",
     "previous": "7.35",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7.38"
    },
    {
@@ -5077,7 +4787,7 @@
     "name": "美国11月25日4星期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.05",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.12"
    },
    {
@@ -5087,7 +4797,7 @@
     "name": "美国11月26日8周国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.11",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.12"
    },
    {
@@ -5097,7 +4807,7 @@
     "name": "美国11月30日3个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.18",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.22"
    },
    {
@@ -5107,7 +4817,7 @@
     "name": "美国11月30日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.34",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.37"
    },
    {
@@ -5117,7 +4827,7 @@
     "name": "美国截至11月27日当周MBA30年期固定抵押贷款利率(%)",
     "region": "美国",
     "previous": "7.38",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7.28"
    },
    {
@@ -5127,7 +4837,7 @@
     "name": "美国12月3日4个月国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.23",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.32"
    },
    {
@@ -5137,7 +4847,7 @@
     "name": "美国12月3日4星期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.12",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.16"
    },
    {
@@ -5147,7 +4857,7 @@
     "name": "美国12月4日8周国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.12",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.16"
    },
    {
@@ -5157,7 +4867,7 @@
     "name": "美国12月7日3个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.22",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.26"
    },
    {
@@ -5167,7 +4877,7 @@
     "name": "美国12月7日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.37",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.39"
    },
    {
@@ -5177,7 +4887,7 @@
     "name": "美国12月8日10年期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "5.02",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.98"
    },
    {
@@ -5187,7 +4897,7 @@
     "name": "美国截至12月4日当周MBA30年期固定抵押贷款利率(%)",
     "region": "美国",
     "previous": "7.28",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7.35"
    },
    {
@@ -5199,26 +4909,6 @@
     "previous": "3.9",
     "predict": "4.14",
     "current": "4.15"
-   },
-   {
-    "date": "2026/12/10",
-    "time": "03:00",
-    "importance": "重要",
-    "name": "美国12月联邦基金利率目标上限(%)",
-    "region": "美国",
-    "previous": "4",
-    "predict": "4.25",
-    "current": "4.25"
-   },
-   {
-    "date": "2026/12/10",
-    "time": "03:00",
-    "importance": "重要",
-    "name": "美国12月联邦基金利率目标下限(%)",
-    "region": "美国",
-    "previous": "3.75",
-    "predict": "4",
-    "current": "4"
    },
    {
     "date": "2026/12/10",
@@ -5247,7 +4937,7 @@
     "name": "美国第四季度联邦基金利率:中位数预测值:第0年年末(%)",
     "region": "美国",
     "previous": "4.100000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.100000"
    },
    {
@@ -5257,7 +4947,7 @@
     "name": "美国第四季度联邦基金利率:中位数预测值:第1年年末(%)",
     "region": "美国",
     "previous": "4.100000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.600000"
    },
    {
@@ -5267,7 +4957,7 @@
     "name": "美国第四季度联邦基金利率:中位数预测值:第2年年末(%)",
     "region": "美国",
     "previous": "3.900000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.100000"
    },
    {
@@ -5277,7 +4967,7 @@
     "name": "美国第四季度联邦基金利率:中位数预测值:第3年年末(%)",
     "region": "美国",
     "previous": "3.600000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3.600000"
    },
    {
@@ -5287,58 +4977,8 @@
     "name": "美国第四季度联邦基金利率:中位数预测值:长期(%)",
     "region": "美国",
     "previous": "3.200000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3.400000"
-   },
-   {
-    "date": "2026/12/10",
-    "time": "03:00",
-    "importance": "不重要",
-    "name": "美国第四季度联邦基金利率FFR预期-后面第1年(%)",
-    "region": "美国",
-    "previous": "4.1",
-    "predict": "",
-    "current": "4.6"
-   },
-   {
-    "date": "2026/12/10",
-    "time": "03:00",
-    "importance": "不重要",
-    "name": "美国第四季度联邦基金利率FFR预期-后面第2年(%)",
-    "region": "美国",
-    "previous": "3.9",
-    "predict": "",
-    "current": "4.1"
-   },
-   {
-    "date": "2026/12/10",
-    "time": "03:00",
-    "importance": "不重要",
-    "name": "美国第四季度联邦基金利率FFR预期-后面第3年(%)",
-    "region": "美国",
-    "previous": "3.6",
-    "predict": "",
-    "current": "3.6"
-   },
-   {
-    "date": "2026/12/10",
-    "time": "03:00",
-    "importance": "不重要",
-    "name": "美国第四季度联邦基金利率FFR预期-当前年度(%)",
-    "region": "美国",
-    "previous": "4.1",
-    "predict": "",
-    "current": "4.1"
-   },
-   {
-    "date": "2026/12/10",
-    "time": "03:00",
-    "importance": "不重要",
-    "name": "美国第四季度联邦基金利率FFR预期-长期(%)",
-    "region": "美国",
-    "previous": "3.2",
-    "predict": "",
-    "current": "3.4"
    },
    {
     "date": "2026/12/11",
@@ -5347,7 +4987,7 @@
     "name": "美国12月10日4星期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.16",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.11"
    },
    {
@@ -5357,7 +4997,7 @@
     "name": "美国12月11日8周国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.16",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.2"
    },
    {
@@ -5367,7 +5007,7 @@
     "name": "美国12月14日3个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.26",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.28"
    },
    {
@@ -5377,7 +5017,7 @@
     "name": "美国12月14日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.39",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.43"
    },
    {
@@ -5387,7 +5027,7 @@
     "name": "美国截至12月11日当周MBA30年期固定抵押贷款利率(%)",
     "region": "美国",
     "previous": "7.35",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7.32"
    },
    {
@@ -5397,8 +5037,8 @@
     "name": "美国12月17日4星期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.11",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "4.14"
    },
    {
     "date": "2026/12/18",
@@ -5407,8 +5047,8 @@
     "name": "美国12月18日8周国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.2",
-    "predict": "",
-    "current": "未公布"
+    "predict": "\"\"",
+    "current": "4.25"
    },
    {
     "date": "2026/12/22",
@@ -5417,7 +5057,7 @@
     "name": "美国12月21日3个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.28",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5427,7 +5067,7 @@
     "name": "美国12月21日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.43",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5437,7 +5077,7 @@
     "name": "美国6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.43",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5447,7 +5087,7 @@
     "name": "美国12月22日12个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.37",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5456,8 +5096,8 @@
     "importance": "不重要",
     "name": "美国截至12月18日当周MBA30年期固定抵押贷款利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5466,8 +5106,8 @@
     "importance": "不重要",
     "name": "美国12月24日4星期国债竞拍-中标利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5476,8 +5116,8 @@
     "importance": "不重要",
     "name": "美国12月25日8周国债竞拍-中标利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5486,8 +5126,8 @@
     "importance": "不重要",
     "name": "美国12月28日3个月期国债竞拍-中标利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5496,8 +5136,8 @@
     "importance": "不重要",
     "name": "美国截至12月25日当周MBA30年期固定抵押贷款利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5506,8 +5146,8 @@
     "importance": "不重要",
     "name": "美国12月31日4星期国债竞拍-中标利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5516,8 +5156,8 @@
     "importance": "不重要",
     "name": "美国1月1日8周国债竞拍-中标利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5526,8 +5166,8 @@
     "importance": "不重要",
     "name": "美国1月4日3个月期国债竞拍-中标利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5536,8 +5176,8 @@
     "importance": "不重要",
     "name": "美国1月4日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5546,8 +5186,8 @@
     "importance": "不重要",
     "name": "美国1月8日8周国债竞拍-中标利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5556,8 +5196,8 @@
     "importance": "不重要",
     "name": "美国1月14日4星期国债竞拍-中标利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5566,8 +5206,8 @@
     "importance": "不重要",
     "name": "美国1月15日8周国债竞拍-中标利率(%)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -5583,7 +5223,7 @@
     "name": "中国10月一年期贷款市场报价利率LPR(%)",
     "region": "中国",
     "previous": "3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3"
    },
    {
@@ -5593,7 +5233,7 @@
     "name": "中国10月五年期贷款市场报价利率LPR(%)",
     "region": "中国",
     "previous": "3.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "3.5"
    },
    {
@@ -5623,7 +5263,7 @@
     "name": "中国12月一年期贷款市场报价利率LPR(%)",
     "region": "中国",
     "previous": "3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5633,7 +5273,7 @@
     "name": "中国12月五年期贷款市场报价利率LPR(%)",
     "region": "中国",
     "previous": "3.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5642,8 +5282,8 @@
     "importance": "重要",
     "name": "中国1月15日中期借贷便利MLF中标利率(%)",
     "region": "中国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -5679,7 +5319,7 @@
     "name": "欧元区10月欧洲央行边际贷款利率(%)",
     "region": "欧元区",
     "previous": "2.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "2.9"
    },
    {
@@ -5690,7 +5330,7 @@
     "region": "欧元区",
     "previous": "2.65",
     "predict": "2.9",
-    "current": "未公布"
+    "current": "2.9"
    },
    {
     "date": "2026/12/17",
@@ -5700,7 +5340,7 @@
     "region": "欧元区",
     "previous": "2.5",
     "predict": "2.75",
-    "current": "未公布"
+    "current": "2.75"
    },
    {
     "date": "2026/12/17",
@@ -5709,8 +5349,8 @@
     "name": "欧元区12月欧洲央行边际贷款利率(%)",
     "region": "欧元区",
     "previous": "2.9",
-    "predict": "",
-    "current": "未公布"
+    "predict": "3.15",
+    "current": "3.15"
    }
   ]
  },
@@ -5736,7 +5376,7 @@
     "region": "日本",
     "previous": "1.25",
     "predict": "1.5",
-    "current": "未公布"
+    "current": "1.5"
    }
   ]
  },
@@ -5833,7 +5473,7 @@
     "name": "中国10月M0货币供应年率(%)",
     "region": "中国",
     "previous": "10.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "10.7"
    },
    {
@@ -5863,7 +5503,7 @@
     "name": "中国11月M0货币供应年率(%)",
     "region": "中国",
     "previous": "10.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "10.1"
    },
    {
@@ -5873,7 +5513,7 @@
     "name": "中国11月M1货币供应年率(%)",
     "region": "中国",
     "previous": "4.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "4.2"
    },
    {
@@ -5914,7 +5554,7 @@
     "name": "美国9月商品贸易帐修正值(亿美元)",
     "region": "美国",
     "previous": "-1349",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-1350.8"
    },
    {
@@ -5944,7 +5584,7 @@
     "name": "美国10月商品贸易帐修正值(亿美元)",
     "region": "美国",
     "previous": "-1495",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-1496.8"
    },
    {
@@ -5963,8 +5603,8 @@
     "importance": "不重要",
     "name": "美国11月商品贸易帐初值(亿美元)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5973,8 +5613,8 @@
     "importance": "不重要",
     "name": "美国11月商品贸易帐修正值(亿美元)",
     "region": "美国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5984,7 +5624,7 @@
     "name": "美国11月贸易帐(亿美元)",
     "region": "美国",
     "previous": "-1203",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -6000,7 +5640,7 @@
     "name": "中国10月贸易帐-人民币计价(亿元)",
     "region": "中国",
     "previous": "9059.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7127.8"
    },
    {
@@ -6020,7 +5660,7 @@
     "name": "中国11月贸易帐-人民币计价(亿元)",
     "region": "中国",
     "previous": "7127.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "7910.3"
    },
    {
@@ -6040,7 +5680,7 @@
     "name": "中国12月贸易帐-人民币计价(亿元)",
     "region": "中国",
     "previous": "7910.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -6050,7 +5690,7 @@
     "name": "中国12月贸易帐-美元计价(亿美元)",
     "region": "中国",
     "previous": "1175.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -6142,7 +5782,7 @@
     "name": "日本9月季调后商品贸易帐(亿日元)",
     "region": "日本",
     "previous": "-8405.88",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-7039.67"
    },
    {
@@ -6182,7 +5822,7 @@
     "name": "日本11月季调后商品贸易帐(亿日元)",
     "region": "日本",
     "previous": "-7672.17",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-7520.39"
    }
   ]
@@ -6202,26 +5842,6 @@
   "country": "中国",
   "rows": [
    {
-    "date": "2026/10/19",
-    "time": "10:00",
-    "importance": "重要",
-    "name": "中国9月城镇固定资产投资年率-年初至今(%)",
-    "region": "中国",
-    "previous": "-7.2",
-    "predict": "-7.3",
-    "current": "-7.2"
-   },
-   {
-    "date": "2026/10/19",
-    "time": "10:00",
-    "importance": "不重要",
-    "name": "中国9月城镇固定资产投资月率(%)",
-    "region": "中国",
-    "previous": "-0.5",
-    "predict": "",
-    "current": "0.07"
-   },
-   {
     "date": "2026/11/16",
     "time": "10:00",
     "importance": "重要",
@@ -6238,7 +5858,7 @@
     "name": "中国10月城镇固定资产投资月率(%)",
     "region": "中国",
     "previous": "0.07",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-2.93"
    },
    {
@@ -6258,7 +5878,7 @@
     "name": "中国11月城镇固定资产投资月率(%)",
     "region": "中国",
     "previous": "-2.93",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-0.57"
    }
   ]
@@ -6279,7 +5899,7 @@
     "name": "中国9月规模以上工业企业利润年率-单月(%)",
     "region": "中国",
     "previous": "4.2",
-    "predict": "",
+    "predict": "\"\"",
     "current": "14.4"
    },
    {
@@ -6289,7 +5909,7 @@
     "name": "中国9月规模以上工业企业利润年率-年初至今(%)",
     "region": "中国",
     "previous": "15.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "15.5"
    },
    {
@@ -6299,7 +5919,7 @@
     "name": "中国9月规模以上工业企业利润金额-年初至今(亿元)",
     "region": "中国",
     "previous": "52719.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "60337.4"
    },
    {
@@ -6309,7 +5929,7 @@
     "name": "中国10月规模以上工业企业利润年率-单月(%)",
     "region": "中国",
     "previous": "14.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "20.1"
    },
    {
@@ -6319,7 +5939,7 @@
     "name": "中国10月规模以上工业企业利润年率-年初至今(%)",
     "region": "中国",
     "previous": "15.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "16"
    },
    {
@@ -6329,7 +5949,7 @@
     "name": "中国10月规模以上工业企业利润金额-年初至今(亿元)",
     "region": "中国",
     "previous": "60337.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "67373.6"
    },
    {
@@ -6339,7 +5959,7 @@
     "name": "中国11月规模以上工业企业利润年率-单月(%)",
     "region": "中国",
     "previous": "20.1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -6349,7 +5969,7 @@
     "name": "中国11月规模以上工业企业利润年率-年初至今(%)",
     "region": "中国",
     "previous": "16",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -6359,7 +5979,7 @@
     "name": "中国11月规模以上工业企业利润金额-年初至今(亿元)",
     "region": "中国",
     "previous": "67373.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
