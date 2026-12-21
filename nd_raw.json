@@ -3182,7 +3182,7 @@
     "name": "欧元区11月零售销售年率(%)",
     "region": "欧元区",
     "previous": "0.1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3192,7 +3192,7 @@
     "name": "欧元区11月零售销售月率(%)",
     "region": "欧元区",
     "previous": "0.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -3218,7 +3218,7 @@
     "name": "中国10月社会消费品零售总额年率-年初至今(%)",
     "region": "中国",
     "previous": "1.13",
-    "predict": "",
+    "predict": "\"\"",
     "current": "1"
    },
    {
@@ -3228,7 +3228,7 @@
     "name": "中国10月社会消费品零售总额月率(%)",
     "region": "中国",
     "previous": "0.35",
-    "predict": "",
+    "predict": "\"\"",
     "current": "0.02"
    },
    {
@@ -3248,7 +3248,7 @@
     "name": "中国11月社会消费品零售总额年率-年初至今(%)",
     "region": "中国",
     "previous": "1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "1"
    },
    {
@@ -3258,7 +3258,7 @@
     "name": "中国11月社会消费品零售总额月率(%)",
     "region": "中国",
     "previous": "0.02",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-0.15"
    },
    {
@@ -3268,7 +3268,7 @@
     "name": "中国12月社会消费品零售总额年率-年初至今(%)",
     "region": "中国",
     "previous": "1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3278,7 +3278,7 @@
     "name": "中国12月社会消费品零售总额月率(%)",
     "region": "中国",
     "previous": "-0.15",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -3344,7 +3344,7 @@
     "name": "美国10月ISM制造业PMI:生产指数",
     "region": "美国",
     "previous": "56.700000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "59.000000"
    },
    {
@@ -3354,7 +3354,7 @@
     "name": "美国10月ISM制造业PMI:自有库存指数",
     "region": "美国",
     "previous": "48.600000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "51.400000"
    },
    {
@@ -3374,7 +3374,7 @@
     "name": "美国10月ISM非制造业PMI:价格指数",
     "region": "美国",
     "previous": "74.000000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "73.000000"
    },
    {
@@ -3384,7 +3384,7 @@
     "name": "美国10月ISM非制造业PMI:企业活动指数",
     "region": "美国",
     "previous": "56.500000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "53.800000"
    },
    {
@@ -3394,7 +3394,7 @@
     "name": "美国10月ISM非制造业PMI:供应商交付指数",
     "region": "美国",
     "previous": "53.200000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "56.700000"
    },
    {
@@ -3404,7 +3404,7 @@
     "name": "美国10月ISM非制造业PMI:就业指数",
     "region": "美国",
     "previous": "50.100000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "51.400000"
    },
    {
@@ -3414,7 +3414,7 @@
     "name": "美国10月ISM非制造业PMI:新订单指数",
     "region": "美国",
     "previous": "59.800000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "55.900000"
    },
    {
@@ -3424,7 +3424,7 @@
     "name": "美国10月ISM非制造业PMI:自有库存指数",
     "region": "美国",
     "previous": "57.800000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "55.400000"
    },
    {
@@ -3484,7 +3484,7 @@
     "name": "美国11月ISM制造业PMI:生产指数",
     "region": "美国",
     "previous": "59.000000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "54.800000"
    },
    {
@@ -3494,7 +3494,7 @@
     "name": "美国11月ISM制造业PMI:自有库存指数",
     "region": "美国",
     "previous": "51.400000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "51.000000"
    },
    {
@@ -3514,7 +3514,7 @@
     "name": "美国11月ISM非制造业PMI:价格指数",
     "region": "美国",
     "previous": "73.000000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "68.500000"
    },
    {
@@ -3524,7 +3524,7 @@
     "name": "美国11月ISM非制造业PMI:企业活动指数",
     "region": "美国",
     "previous": "53.800000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "59.400000"
    },
    {
@@ -3534,7 +3534,7 @@
     "name": "美国11月ISM非制造业PMI:供应商交付指数",
     "region": "美国",
     "previous": "56.700000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "52.900000"
    },
    {
@@ -3544,7 +3544,7 @@
     "name": "美国11月ISM非制造业PMI:就业指数",
     "region": "美国",
     "previous": "51.400000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "48.900000"
    },
    {
@@ -3554,7 +3554,7 @@
     "name": "美国11月ISM非制造业PMI:自有库存指数",
     "region": "美国",
     "previous": "55.400000",
-    "predict": "",
+    "predict": "\"\"",
     "current": "58.900000"
    },
    {
@@ -3564,7 +3564,7 @@
     "name": "美国12月芝加哥PMI",
     "region": "美国",
     "previous": "57.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3574,7 +3574,7 @@
     "name": "美国12月ISM制造业PMI",
     "region": "美国",
     "previous": "55.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3584,7 +3584,7 @@
     "name": "美国12月ISM非制造业PMI",
     "region": "美国",
     "previous": "55.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3594,7 +3594,7 @@
     "name": "美国12月ISM非制造业PMI分项-企业活动指数",
     "region": "美国",
     "previous": "59.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -3620,7 +3620,7 @@
     "name": "中国10月官方综合PMI",
     "region": "中国",
     "previous": "50.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "49.7"
    },
    {
@@ -3630,7 +3630,7 @@
     "name": "中国10月官方非制造业PMI",
     "region": "中国",
     "previous": "50.2",
-    "predict": "",
+    "predict": "\"\"",
     "current": "49.7"
    },
    {
@@ -3650,7 +3650,7 @@
     "name": "中国11月官方综合PMI",
     "region": "中国",
     "previous": "49.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "50"
    },
    {
@@ -3690,7 +3690,7 @@
     "name": "中国11月RatingDog综合PMI",
     "region": "中国",
     "previous": "52",
-    "predict": "",
+    "predict": "\"\"",
     "current": "52.3"
    },
    {
@@ -3700,7 +3700,7 @@
     "name": "中国12月官方制造业PMI",
     "region": "中国",
     "previous": "49.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3710,7 +3710,7 @@
     "name": "中国12月官方综合PMI",
     "region": "中国",
     "previous": "50",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3720,7 +3720,7 @@
     "name": "中国12月官方非制造业PMI",
     "region": "中国",
     "previous": "49.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3730,7 +3730,7 @@
     "name": "中国12月RatingDog制造业PMI",
     "region": "中国",
     "previous": "51.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3739,8 +3739,8 @@
     "importance": "重要",
     "name": "中国12月RatingDog制造业PMI",
     "region": "中国",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3750,7 +3750,7 @@
     "name": "中国12月RatingDog服务业PMI",
     "region": "中国",
     "previous": "51.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -3781,7 +3781,7 @@
     "name": "日本10月Jibun服务业PMI初值",
     "region": "日本",
     "previous": "51.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "52"
    },
    {
@@ -3801,7 +3801,7 @@
     "name": "日本10月Jibun制造业PMI终值",
     "region": "日本",
     "previous": "53.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "53.3"
    },
    {
@@ -3811,7 +3811,7 @@
     "name": "日本10月Jibun服务业PMI终值",
     "region": "日本",
     "previous": "52",
-    "predict": "",
+    "predict": "\"\"",
     "current": "51.7"
    },
    {
@@ -3821,7 +3821,7 @@
     "name": "日本10月Jibun综合PMI终值",
     "region": "日本",
     "previous": "52.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "52.1"
    },
    {
@@ -3831,7 +3831,7 @@
     "name": "日本11月Jibun制造业PMI初值",
     "region": "日本",
     "previous": "53.3",
-    "predict": "",
+    "predict": "\"\"",
     "current": "53.7"
    },
    {
@@ -3841,7 +3841,7 @@
     "name": "日本11月Jibun服务业PMI初值",
     "region": "日本",
     "previous": "51.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "50.5"
    },
    {
@@ -3851,7 +3851,7 @@
     "name": "日本11月Jibun综合PMI初值",
     "region": "日本",
     "previous": "52.1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "51.5"
    },
    {
@@ -3861,7 +3861,7 @@
     "name": "日本11月Jibun制造业PMI终值",
     "region": "日本",
     "previous": "53.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "53.6"
    },
    {
@@ -3871,7 +3871,7 @@
     "name": "日本11月Jibun服务业PMI终值",
     "region": "日本",
     "previous": "50.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "50.9"
    },
    {
@@ -3881,7 +3881,7 @@
     "name": "日本11月Jibun综合PMI终值",
     "region": "日本",
     "previous": "51.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "51.7"
    },
    {
@@ -3891,7 +3891,7 @@
     "name": "日本12月Jibun制造业PMI初值",
     "region": "日本",
     "previous": "53.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "54.8"
    },
    {
@@ -3901,7 +3901,7 @@
     "name": "日本12月Jibun服务业PMI初值",
     "region": "日本",
     "previous": "50.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "52.7"
    },
    {
@@ -3911,7 +3911,7 @@
     "name": "日本12月Jibun综合PMI初值",
     "region": "日本",
     "previous": "51.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "53"
    },
    {
@@ -3920,8 +3920,8 @@
     "importance": "不重要",
     "name": "日本12月Jibun制造业PMI终值",
     "region": "日本",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3930,8 +3930,8 @@
     "importance": "不重要",
     "name": "日本12月Jibun服务业PMI终值",
     "region": "日本",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3940,8 +3940,8 @@
     "importance": "不重要",
     "name": "日本12月Jibun综合PMI终值",
     "region": "日本",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3951,7 +3951,7 @@
     "name": "日本12月Jibun服务业PMI初值",
     "region": "日本",
     "previous": "50.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3961,7 +3961,7 @@
     "name": "日本12月Jibun综合PMI初值",
     "region": "日本",
     "previous": "51.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3970,8 +3970,8 @@
     "importance": "不重要",
     "name": "日本12月Jibun服务业PMI终值",
     "region": "日本",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -3980,8 +3980,8 @@
     "importance": "不重要",
     "name": "日本12月Jibun综合PMI终值",
     "region": "日本",
-    "previous": "",
-    "predict": "",
+    "previous": "\"\"",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -3997,7 +3997,7 @@
     "name": "美国11月ISM非制造业新订单指数",
     "region": "美国",
     "previous": "55.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "61.9"
    },
    {
@@ -4007,7 +4007,7 @@
     "name": "美国12月ISM制造业产出指数",
     "region": "美国",
     "previous": "54.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -4017,7 +4017,7 @@
     "name": "美国12月ISM制造业就业指数",
     "region": "美国",
     "previous": "54.2",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -4027,7 +4027,7 @@
     "name": "美国12月ISM制造业库存指数",
     "region": "美国",
     "previous": "51",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -4037,7 +4037,7 @@
     "name": "美国12月ISM制造业新订单指数",
     "region": "美国",
     "previous": "56.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -4047,7 +4047,7 @@
     "name": "美国12月ISM制造业物价支付指数",
     "region": "美国",
     "previous": "70.2",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -4057,7 +4057,7 @@
     "name": "美国12月ISM非制造业供应商交付指数",
     "region": "美国",
     "previous": "52.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -4067,7 +4067,7 @@
     "name": "美国12月ISM非制造业就业指数",
     "region": "美国",
     "previous": "48.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -4077,7 +4077,7 @@
     "name": "美国12月ISM非制造业库存指数",
     "region": "美国",
     "previous": "58.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -4087,7 +4087,7 @@
     "name": "美国12月ISM非制造业投入物价指数",
     "region": "美国",
     "previous": "68.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -4097,7 +4097,7 @@
     "name": "美国12月ISM非制造业新订单指数",
     "region": "美国",
     "previous": "61.9",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -4430,16 +4430,6 @@
   "query": "利率",
   "country": "美国",
   "rows": [
-   {
-    "date": "2026/10/21",
-    "time": "19:00",
-    "importance": "不重要",
-    "name": "美国截至10月16日当周MBA30年期固定抵押贷款利率(%)",
-    "region": "美国",
-    "previous": "7.5",
-    "predict": "",
-    "current": "7.41"
-   },
    {
     "date": "2026/10/22",
     "time": "23:30",
@@ -5361,7 +5351,7 @@
     "name": "韩国12月央行基准利率(%)",
     "region": "韩国",
     "previous": "3.25",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
@@ -5716,26 +5706,6 @@
   "country": "日本",
   "rows": [
    {
-    "date": "2026/10/21",
-    "time": "07:50",
-    "importance": "重要",
-    "name": "日本9月商品贸易帐-未季调(亿日元)",
-    "region": "日本",
-    "previous": "-11056",
-    "predict": "18100",
-    "current": "-5366"
-   },
-   {
-    "date": "2026/10/21",
-    "time": "07:50",
-    "importance": "重要",
-    "name": "日本9月季调后商品贸易帐(亿日元)",
-    "region": "日本",
-    "previous": "-8405.88",
-    "predict": "",
-    "current": "-7039.67"
-   },
-   {
     "date": "2026/11/18",
     "time": "07:50",
     "importance": "重要",
@@ -5808,7 +5778,7 @@
     "name": "中国10月城镇固定资产投资月率(%)",
     "region": "中国",
     "previous": "0.07",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-2.93"
    },
    {
@@ -5828,7 +5798,7 @@
     "name": "中国11月城镇固定资产投资月率(%)",
     "region": "中国",
     "previous": "-2.93",
-    "predict": "",
+    "predict": "\"\"",
     "current": "-0.57"
    }
   ]
@@ -5849,7 +5819,7 @@
     "name": "中国9月规模以上工业企业利润年率-单月(%)",
     "region": "中国",
     "previous": "4.2",
-    "predict": "",
+    "predict": "\"\"",
     "current": "14.4"
    },
    {
@@ -5859,7 +5829,7 @@
     "name": "中国9月规模以上工业企业利润年率-年初至今(%)",
     "region": "中国",
     "previous": "15.7",
-    "predict": "",
+    "predict": "\"\"",
     "current": "15.5"
    },
    {
@@ -5869,7 +5839,7 @@
     "name": "中国9月规模以上工业企业利润金额-年初至今(亿元)",
     "region": "中国",
     "previous": "52719.8",
-    "predict": "",
+    "predict": "\"\"",
     "current": "60337.4"
    },
    {
@@ -5879,7 +5849,7 @@
     "name": "中国10月规模以上工业企业利润年率-单月(%)",
     "region": "中国",
     "previous": "14.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "20.1"
    },
    {
@@ -5889,7 +5859,7 @@
     "name": "中国10月规模以上工业企业利润年率-年初至今(%)",
     "region": "中国",
     "previous": "15.5",
-    "predict": "",
+    "predict": "\"\"",
     "current": "16"
    },
    {
@@ -5899,7 +5869,7 @@
     "name": "中国10月规模以上工业企业利润金额-年初至今(亿元)",
     "region": "中国",
     "previous": "60337.4",
-    "predict": "",
+    "predict": "\"\"",
     "current": "67373.6"
    },
    {
@@ -5909,7 +5879,7 @@
     "name": "中国11月规模以上工业企业利润年率-单月(%)",
     "region": "中国",
     "previous": "20.1",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5919,7 +5889,7 @@
     "name": "中国11月规模以上工业企业利润年率-年初至今(%)",
     "region": "中国",
     "previous": "16",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    },
    {
@@ -5929,7 +5899,7 @@
     "name": "中国11月规模以上工业企业利润金额-年初至今(亿元)",
     "region": "中国",
     "previous": "67373.6",
-    "predict": "",
+    "predict": "\"\"",
     "current": "未公布"
    }
   ]
