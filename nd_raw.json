@@ -102,16 +102,6 @@
     "previous": "9",
     "predict": "6.5",
     "current": "8.6"
-   },
-   {
-    "date": "2026/10/27",
-    "time": "20:15",
-    "importance": "重要",
-    "name": "美国截至10月10日当周ADP就业周度发布变动(万人)",
-    "region": "美国",
-    "previous": "1.85",
-    "predict": "",
-    "current": "1.68"
    }
   ]
  },
@@ -1150,12 +1140,12 @@
    {
     "date": "2026/12/10",
     "time": "21:30",
-    "importance": "重要",
-    "name": "美国10月核心CPI年率未季调(%)",
+    "importance": "不重要",
+    "name": "美国11月核心CPI:1982-1984年=100:季调:环比(%)",
     "region": "美国",
-    "previous": "2.6",
-    "predict": "2.9",
-    "current": "2.9"
+    "previous": "0.300000",
+    "predict": "0.2",
+    "current": "0.200000"
    },
    {
     "date": "2026/12/10",
@@ -1166,16 +1156,6 @@
     "previous": "2.900000",
     "predict": "",
     "current": "2.900000"
-   },
-   {
-    "date": "2026/12/10",
-    "time": "21:30",
-    "importance": "不重要",
-    "name": "美国11月核心CPI:1982-1984年=100:季调:环比(%)",
-    "region": "美国",
-    "previous": "0.300000",
-    "predict": "0.2",
-    "current": "0.200000"
    },
    {
     "date": "2026/12/10",
@@ -1246,6 +1226,16 @@
     "previous": "337.476000",
     "predict": "335.96",
     "current": "337.196000"
+   },
+   {
+    "date": "2026/12/10",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国10月核心CPI年率未季调(%)",
+    "region": "美国",
+    "previous": "2.6",
+    "predict": "2.9",
+    "current": "2.9"
    },
    {
     "date": "2026/11/11",
@@ -1718,6 +1708,16 @@
   "country": "美国",
   "rows": [
    {
+    "date": "2027/02/25",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国第四季度实际GDP:修正值:环比折年率(%)",
+    "region": "美国",
+    "previous": "4.300000",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
     "date": "2027/01/28",
     "time": "21:30",
     "importance": "重要",
@@ -1862,26 +1862,6 @@
     "previous": "3.4",
     "predict": "3.4",
     "current": "3.5"
-   },
-   {
-    "date": "2026/10/27",
-    "time": "07:00",
-    "importance": "不重要",
-    "name": "韩国第三季度GDP季率初值(%)",
-    "region": "韩国",
-    "previous": "0.6",
-    "predict": "0.7",
-    "current": "1"
-   },
-   {
-    "date": "2026/10/27",
-    "time": "07:00",
-    "importance": "不重要",
-    "name": "韩国第三季度GDP年率初值(%)",
-    "region": "韩国",
-    "previous": "3.7",
-    "predict": "3",
-    "current": "3.4"
    }
   ]
  },
@@ -1893,29 +1873,9 @@
     "date": "2027/02/03",
     "time": "23:00",
     "importance": "不重要",
-    "name": "美国1月ISM非制造业PMI:自有库存指数",
-    "region": "美国",
-    "previous": "58.9",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/02/03",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国1月ISM非制造业PMI:新订单指数",
-    "region": "美国",
-    "previous": "61.9",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/02/03",
-    "time": "23:00",
-    "importance": "不重要",
     "name": "美国1月ISM非制造业PMI:就业指数",
     "region": "美国",
-    "previous": "48.9",
+    "previous": "48.900000",
     "predict": "",
     "current": "未公布"
    },
@@ -1925,7 +1885,17 @@
     "importance": "不重要",
     "name": "美国1月ISM非制造业PMI:供应商交付指数",
     "region": "美国",
-    "previous": "52.9",
+    "previous": "52.900000",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/02/03",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国1月ISM非制造业PMI:自有库存指数",
+    "region": "美国",
+    "previous": "58.900000",
     "predict": "",
     "current": "未公布"
    },
@@ -1935,7 +1905,17 @@
     "importance": "不重要",
     "name": "美国1月ISM非制造业PMI:企业活动指数",
     "region": "美国",
-    "previous": "59.4",
+    "previous": "59.400000",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/02/03",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国1月ISM非制造业PMI:新订单指数",
+    "region": "美国",
+    "previous": "61.900000",
     "predict": "",
     "current": "未公布"
    },
@@ -1945,7 +1925,7 @@
     "importance": "不重要",
     "name": "美国1月ISM非制造业PMI:价格指数",
     "region": "美国",
-    "previous": "68.5",
+    "previous": "68.500000",
     "predict": "",
     "current": "未公布"
    },
@@ -1955,7 +1935,7 @@
     "importance": "不重要",
     "name": "美国1月ISM制造业PMI:自有库存指数",
     "region": "美国",
-    "previous": "51",
+    "previous": "51.000000",
     "predict": "",
     "current": "未公布"
    },
@@ -1965,7 +1945,7 @@
     "importance": "不重要",
     "name": "美国1月ISM制造业PMI:生产指数",
     "region": "美国",
-    "previous": "54.8",
+    "previous": "54.800000",
     "predict": "",
     "current": "未公布"
    },
@@ -1975,7 +1955,7 @@
     "importance": "不重要",
     "name": "美国1月ISM制造业PMI:新订单指数",
     "region": "美国",
-    "previous": "56.9",
+    "previous": "56.900000",
     "predict": "",
     "current": "未公布"
    },
@@ -1985,7 +1965,7 @@
     "importance": "不重要",
     "name": "美国1月ISM制造业PMI:就业指数",
     "region": "美国",
-    "previous": "54.2",
+    "previous": "54.200000",
     "predict": "",
     "current": "未公布"
    },
@@ -1995,7 +1975,7 @@
     "importance": "不重要",
     "name": "美国1月ISM制造业PMI:价格指数",
     "region": "美国",
-    "previous": "70.2",
+    "previous": "70.200000",
     "predict": "",
     "current": "未公布"
    },
@@ -2005,37 +1985,7 @@
     "importance": "重要",
     "name": "美国1月ISM制造业PMI",
     "region": "美国",
-    "previous": "55.4",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/07",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国12月ISM非制造业PMI:自有库存指数",
-    "region": "美国",
-    "previous": "58.9",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/07",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国12月ISM非制造业PMI:新订单指数",
-    "region": "美国",
-    "previous": "61.9",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/07",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国12月ISM非制造业PMI:就业指数",
-    "region": "美国",
-    "previous": "48.9",
+    "previous": "55.400000",
     "predict": "",
     "current": "未公布"
    },
@@ -2045,17 +1995,7 @@
     "importance": "不重要",
     "name": "美国12月ISM非制造业PMI:供应商交付指数",
     "region": "美国",
-    "previous": "52.9",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/07",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国12月ISM非制造业PMI:企业活动指数",
-    "region": "美国",
-    "previous": "59.4",
+    "previous": "52.900000",
     "predict": "",
     "current": "未公布"
    },
@@ -2065,7 +2005,47 @@
     "importance": "不重要",
     "name": "美国12月ISM非制造业PMI:价格指数",
     "region": "美国",
-    "previous": "68.5",
+    "previous": "68.500000",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/07",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国12月ISM非制造业PMI:企业活动指数",
+    "region": "美国",
+    "previous": "59.400000",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/07",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国12月ISM非制造业PMI:就业指数",
+    "region": "美国",
+    "previous": "48.900000",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/07",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国12月ISM非制造业PMI:新订单指数",
+    "region": "美国",
+    "previous": "61.900000",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/07",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国12月ISM非制造业PMI:自有库存指数",
+    "region": "美国",
+    "previous": "58.900000",
     "predict": "",
     "current": "未公布"
    },
@@ -2075,7 +2055,7 @@
     "importance": "不重要",
     "name": "美国12月ISM制造业PMI:自有库存指数",
     "region": "美国",
-    "previous": "51",
+    "previous": "51.000000",
     "predict": "",
     "current": "未公布"
    },
@@ -2085,7 +2065,7 @@
     "importance": "不重要",
     "name": "美国12月ISM制造业PMI:生产指数",
     "region": "美国",
-    "previous": "54.8",
+    "previous": "54.800000",
     "predict": "",
     "current": "未公布"
    },
@@ -2095,7 +2075,7 @@
     "importance": "不重要",
     "name": "美国12月ISM制造业PMI:新订单指数",
     "region": "美国",
-    "previous": "56.9",
+    "previous": "56.900000",
     "predict": "",
     "current": "未公布"
    },
@@ -2105,7 +2085,7 @@
     "importance": "不重要",
     "name": "美国12月ISM制造业PMI:就业指数",
     "region": "美国",
-    "previous": "54.2",
+    "previous": "54.200000",
     "predict": "",
     "current": "未公布"
    },
@@ -2115,67 +2095,17 @@
     "importance": "不重要",
     "name": "美国12月ISM制造业PMI:价格指数",
     "region": "美国",
-    "previous": "70.2",
+    "previous": "70.200000",
     "predict": "",
     "current": "未公布"
    },
    {
     "date": "2027/01/04",
     "time": "23:00",
-    "importance": "不重要",
-    "name": "美国12月ISM非制造业新订单指数",
+    "importance": "重要",
+    "name": "美国12月ISM制造业PMI",
     "region": "美国",
-    "previous": "61.9",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/04",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国12月ISM非制造业投入物价指数",
-    "region": "美国",
-    "previous": "68.5",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/04",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国12月ISM非制造业库存指数",
-    "region": "美国",
-    "previous": "58.9",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/04",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国12月ISM非制造业就业指数",
-    "region": "美国",
-    "previous": "48.9",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/04",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国12月ISM非制造业供应商交付指数",
-    "region": "美国",
-    "previous": "52.9",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
-    "date": "2027/01/04",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国12月ISM非制造业PMI分项-企业活动指数",
-    "region": "美国",
-    "previous": "59.4",
+    "previous": "55.4",
     "predict": "",
     "current": "未公布"
    },
@@ -2193,9 +2123,59 @@
     "date": "2027/01/04",
     "time": "23:00",
     "importance": "不重要",
-    "name": "美国12月ISM制造业物价支付指数",
+    "name": "美国12月ISM非制造业PMI分项-企业活动指数",
     "region": "美国",
-    "previous": "70.2",
+    "previous": "59.4",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/04",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国12月ISM非制造业供应商交付指数",
+    "region": "美国",
+    "previous": "52.9",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/04",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国12月ISM非制造业就业指数",
+    "region": "美国",
+    "previous": "48.9",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/04",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国12月ISM非制造业库存指数",
+    "region": "美国",
+    "previous": "58.9",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/04",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国12月ISM非制造业投入物价指数",
+    "region": "美国",
+    "previous": "68.5",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/04",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国12月ISM非制造业新订单指数",
+    "region": "美国",
+    "previous": "61.9",
     "predict": "",
     "current": "未公布"
    },
@@ -2206,6 +2186,16 @@
     "name": "美国12月ISM制造业新订单指数",
     "region": "美国",
     "previous": "56.9",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/01/04",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国12月ISM制造业物价支付指数",
+    "region": "美国",
+    "previous": "70.2",
     "predict": "",
     "current": "未公布"
    },
@@ -2240,16 +2230,6 @@
     "current": "未公布"
    },
    {
-    "date": "2027/01/04",
-    "time": "23:00",
-    "importance": "重要",
-    "name": "美国12月ISM制造业PMI",
-    "region": "美国",
-    "previous": "55.4",
-    "predict": "",
-    "current": "未公布"
-   },
-   {
     "date": "2026/12/03",
     "time": "23:00",
     "importance": "不重要",
@@ -2265,9 +2245,9 @@
     "importance": "不重要",
     "name": "美国11月ISM非制造业PMI:自有库存指数",
     "region": "美国",
-    "previous": "55.4",
+    "previous": "55.400000",
     "predict": "",
-    "current": "58.9"
+    "current": "58.900000"
    },
    {
     "date": "2026/12/03",
@@ -2275,9 +2255,9 @@
     "importance": "不重要",
     "name": "美国11月ISM非制造业PMI:就业指数",
     "region": "美国",
-    "previous": "51.4",
+    "previous": "51.400000",
     "predict": "",
-    "current": "48.9"
+    "current": "48.900000"
    },
    {
     "date": "2026/12/03",
@@ -2285,9 +2265,9 @@
     "importance": "不重要",
     "name": "美国11月ISM非制造业PMI:供应商交付指数",
     "region": "美国",
-    "previous": "56.7",
+    "previous": "56.700000",
     "predict": "",
-    "current": "52.9"
+    "current": "52.900000"
    },
    {
     "date": "2026/12/03",
@@ -2295,9 +2275,9 @@
     "importance": "不重要",
     "name": "美国11月ISM非制造业PMI:企业活动指数",
     "region": "美国",
-    "previous": "53.8",
+    "previous": "53.800000",
     "predict": "",
-    "current": "59.4"
+    "current": "59.400000"
    },
    {
     "date": "2026/12/03",
@@ -2305,9 +2285,9 @@
     "importance": "不重要",
     "name": "美国11月ISM非制造业PMI:价格指数",
     "region": "美国",
-    "previous": "73",
+    "previous": "73.000000",
     "predict": "",
-    "current": "68.5"
+    "current": "68.500000"
    },
    {
     "date": "2026/12/03",
@@ -2315,9 +2295,9 @@
     "importance": "重要",
     "name": "美国11月ISM非制造业PMI",
     "region": "美国",
-    "previous": "54.5",
+    "previous": "54.500000",
     "predict": "54.5",
-    "current": "55.8"
+    "current": "55.800000"
    },
    {
     "date": "2026/12/01",
@@ -2325,49 +2305,9 @@
     "importance": "不重要",
     "name": "美国11月ISM制造业PMI:自有库存指数",
     "region": "美国",
-    "previous": "51.4",
+    "previous": "51.400000",
     "predict": "",
-    "current": "51"
-   },
-   {
-    "date": "2026/12/01",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国11月ISM制造业PMI:生产指数",
-    "region": "美国",
-    "previous": "59",
-    "predict": "",
-    "current": "54.8"
-   },
-   {
-    "date": "2026/12/01",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国11月ISM制造业PMI:新订单指数",
-    "region": "美国",
-    "previous": "55.5",
-    "predict": "55",
-    "current": "56.9"
-   },
-   {
-    "date": "2026/12/01",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国11月ISM制造业PMI:就业指数",
-    "region": "美国",
-    "previous": "52.4",
-    "predict": "52.5",
-    "current": "54.2"
-   },
-   {
-    "date": "2026/12/01",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国11月ISM制造业PMI:价格指数",
-    "region": "美国",
-    "previous": "75.2",
-    "predict": "720",
-    "current": "70.2"
+    "current": "51.000000"
    },
    {
     "date": "2026/12/01",
@@ -2375,9 +2315,49 @@
     "importance": "重要",
     "name": "美国11月ISM制造业PMI",
     "region": "美国",
-    "previous": "55.5",
+    "previous": "55.500000",
     "predict": "55",
-    "current": "55.4"
+    "current": "55.400000"
+   },
+   {
+    "date": "2026/12/01",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国11月ISM制造业PMI:价格指数",
+    "region": "美国",
+    "previous": "75.200000",
+    "predict": "720",
+    "current": "70.200000"
+   },
+   {
+    "date": "2026/12/01",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国11月ISM制造业PMI:就业指数",
+    "region": "美国",
+    "previous": "52.400000",
+    "predict": "52.5",
+    "current": "54.200000"
+   },
+   {
+    "date": "2026/12/01",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国11月ISM制造业PMI:新订单指数",
+    "region": "美国",
+    "previous": "55.500000",
+    "predict": "55",
+    "current": "56.900000"
+   },
+   {
+    "date": "2026/12/01",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国11月ISM制造业PMI:生产指数",
+    "region": "美国",
+    "previous": "59.000000",
+    "predict": "",
+    "current": "54.800000"
    },
    {
     "date": "2026/11/04",
@@ -2385,9 +2365,9 @@
     "importance": "不重要",
     "name": "美国10月ISM非制造业PMI:自有库存指数",
     "region": "美国",
-    "previous": "57.8",
+    "previous": "57.800000",
     "predict": "",
-    "current": "55.4"
+    "current": "55.400000"
    },
    {
     "date": "2026/11/04",
@@ -2395,9 +2375,9 @@
     "importance": "不重要",
     "name": "美国10月ISM非制造业PMI:新订单指数",
     "region": "美国",
-    "previous": "59.8",
+    "previous": "59.800000",
     "predict": "",
-    "current": "55.9"
+    "current": "55.900000"
    },
    {
     "date": "2026/11/04",
@@ -2405,9 +2385,9 @@
     "importance": "不重要",
     "name": "美国10月ISM非制造业PMI:就业指数",
     "region": "美国",
-    "previous": "50.1",
+    "previous": "50.100000",
     "predict": "",
-    "current": "51.4"
+    "current": "51.400000"
    },
    {
     "date": "2026/11/04",
@@ -2415,9 +2395,9 @@
     "importance": "不重要",
     "name": "美国10月ISM非制造业PMI:供应商交付指数",
     "region": "美国",
-    "previous": "53.2",
+    "previous": "53.200000",
     "predict": "",
-    "current": "56.7"
+    "current": "56.700000"
    },
    {
     "date": "2026/11/04",
@@ -2425,9 +2405,9 @@
     "importance": "不重要",
     "name": "美国10月ISM非制造业PMI:企业活动指数",
     "region": "美国",
-    "previous": "56.5",
+    "previous": "56.500000",
     "predict": "",
-    "current": "53.8"
+    "current": "53.800000"
    },
    {
     "date": "2026/11/04",
@@ -2435,9 +2415,9 @@
     "importance": "不重要",
     "name": "美国10月ISM非制造业PMI:价格指数",
     "region": "美国",
-    "previous": "74",
+    "previous": "74.000000",
     "predict": "",
-    "current": "73"
+    "current": "73.000000"
    },
    {
     "date": "2026/11/04",
@@ -2445,49 +2425,9 @@
     "importance": "重要",
     "name": "美国10月ISM非制造业PMI",
     "region": "美国",
-    "previous": "54.9",
+    "previous": "54.900000",
     "predict": "54.8",
-    "current": "54.5"
-   },
-   {
-    "date": "2026/11/02",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国10月ISM制造业PMI:自有库存指数",
-    "region": "美国",
-    "previous": "48.6",
-    "predict": "",
-    "current": "51.4"
-   },
-   {
-    "date": "2026/11/02",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国10月ISM制造业PMI:生产指数",
-    "region": "美国",
-    "previous": "56.7",
-    "predict": "",
-    "current": "59"
-   },
-   {
-    "date": "2026/11/02",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国10月ISM制造业PMI:新订单指数",
-    "region": "美国",
-    "previous": "55.3",
-    "predict": "54.5",
-    "current": "55.5"
-   },
-   {
-    "date": "2026/11/02",
-    "time": "23:00",
-    "importance": "不重要",
-    "name": "美国10月ISM制造业PMI:就业指数",
-    "region": "美国",
-    "previous": "52.7",
-    "predict": "52",
-    "current": "52.4"
+    "current": "54.500000"
    },
    {
     "date": "2026/11/02",
@@ -2495,19 +2435,29 @@
     "importance": "不重要",
     "name": "美国10月ISM制造业PMI:价格指数",
     "region": "美国",
-    "previous": "77.9",
+    "previous": "77.900000",
     "predict": "77",
-    "current": "75.2"
+    "current": "75.200000"
    },
    {
     "date": "2026/11/02",
     "time": "23:00",
-    "importance": "重要",
-    "name": "美国10月ISM制造业PMI",
+    "importance": "不重要",
+    "name": "美国10月ISM制造业PMI:就业指数",
     "region": "美国",
-    "previous": "54.5",
-    "predict": "54.6",
-    "current": "55.5"
+    "previous": "52.700000",
+    "predict": "52",
+    "current": "52.400000"
+   },
+   {
+    "date": "2026/11/02",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国10月ISM制造业PMI:生产指数",
+    "region": "美国",
+    "previous": "56.700000",
+    "predict": "",
+    "current": "59.000000"
    }
   ]
  },
@@ -3081,6 +3031,36 @@
     "current": "57.4"
    },
    {
+    "date": "2026/11/02",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国10月ISM制造业PMI:自有库存指数",
+    "region": "美国",
+    "previous": "48.600000",
+    "predict": "",
+    "current": "51.400000"
+   },
+   {
+    "date": "2026/11/02",
+    "time": "23:00",
+    "importance": "不重要",
+    "name": "美国10月ISM制造业PMI:新订单指数",
+    "region": "美国",
+    "previous": "55.300000",
+    "predict": "54.5",
+    "current": "55.500000"
+   },
+   {
+    "date": "2026/11/02",
+    "time": "23:00",
+    "importance": "重要",
+    "name": "美国10月ISM制造业PMI",
+    "region": "美国",
+    "previous": "54.500000",
+    "predict": "54.6",
+    "current": "55.500000"
+   },
+   {
     "date": "2026/10/30",
     "time": "21:45",
     "importance": "重要",
@@ -3508,6 +3488,26 @@
   "country": "美国",
   "rows": [
    {
+    "date": "2027/02/25",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国2月20日初请失业金人数:季调(万人)",
+    "region": "美国",
+    "previous": "18.100000",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
+    "date": "2027/02/25",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国2月20日初请失业金人数:4周移动平均:季调(万人)",
+    "region": "美国",
+    "previous": "18.100000",
+    "predict": "",
+    "current": "未公布"
+   },
+   {
     "date": "2027/02/18",
     "time": "21:30",
     "importance": "重要",
@@ -3670,20 +3670,20 @@
    {
     "date": "2026/12/24",
     "time": "21:30",
-    "importance": "不重要",
-    "name": "美国12月19日初请失业金人数:4周移动平均:季调(万人)",
+    "importance": "重要",
+    "name": "美国12月19日初请失业金人数:季调(万人)",
     "region": "美国",
-    "previous": "18.700000",
+    "previous": "18.100000",
     "predict": "",
     "current": "18.100000"
    },
    {
     "date": "2026/12/24",
     "time": "21:30",
-    "importance": "重要",
-    "name": "美国12月19日初请失业金人数:季调(万人)",
+    "importance": "不重要",
+    "name": "美国12月19日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
-    "previous": "18.100000",
+    "previous": "18.700000",
     "predict": "",
     "current": "18.100000"
    },
@@ -3750,22 +3750,22 @@
    {
     "date": "2026/12/03",
     "time": "21:30",
-    "importance": "重要",
-    "name": "美国11月28日初请失业金人数:季调(万人)",
-    "region": "美国",
-    "previous": "19.100000",
-    "predict": "19.5",
-    "current": "18.100000"
-   },
-   {
-    "date": "2026/12/03",
-    "time": "21:30",
     "importance": "不重要",
     "name": "美国11月28日初请失业金人数:4周移动平均:季调(万人)",
     "region": "美国",
     "previous": "19.650000",
     "predict": "",
     "current": "19.400000"
+   },
+   {
+    "date": "2026/12/03",
+    "time": "21:30",
+    "importance": "重要",
+    "name": "美国11月28日初请失业金人数:季调(万人)",
+    "region": "美国",
+    "previous": "19.100000",
+    "predict": "19.5",
+    "current": "18.100000"
    },
    {
     "date": "2026/11/25",
@@ -4045,7 +4045,7 @@
     "date": "2027/01/15",
     "time": "00:30",
     "importance": "不重要",
-    "name": "美国1月15日8周国债竞拍-中标利率(%)",
+    "name": "美国1月14日4星期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "",
     "predict": "",
@@ -4055,7 +4055,7 @@
     "date": "2027/01/15",
     "time": "00:30",
     "importance": "不重要",
-    "name": "美国1月14日4星期国债竞拍-中标利率(%)",
+    "name": "美国1月15日8周国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "",
     "predict": "",
@@ -4375,21 +4375,21 @@
     "date": "2026/12/08",
     "time": "00:30",
     "importance": "不重要",
-    "name": "美国12月7日3个月期国债竞拍-中标利率(%)",
-    "region": "美国",
-    "previous": "4.22",
-    "predict": "",
-    "current": "4.26"
-   },
-   {
-    "date": "2026/12/08",
-    "time": "00:30",
-    "importance": "不重要",
     "name": "美国12月7日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.37",
     "predict": "",
     "current": "4.39"
+   },
+   {
+    "date": "2026/12/08",
+    "time": "00:30",
+    "importance": "不重要",
+    "name": "美国12月7日3个月期国债竞拍-中标利率(%)",
+    "region": "美国",
+    "previous": "4.22",
+    "predict": "",
+    "current": "4.26"
    },
    {
     "date": "2026/12/04",
@@ -4495,21 +4495,21 @@
     "date": "2026/11/24",
     "time": "00:30",
     "importance": "不重要",
-    "name": "美国11月23日3个月期国债竞拍-中标利率(%)",
-    "region": "美国",
-    "previous": "4.16",
-    "predict": "",
-    "current": "4.18"
-   },
-   {
-    "date": "2026/11/24",
-    "time": "00:30",
-    "importance": "不重要",
     "name": "美国11月23日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.31",
     "predict": "",
     "current": "4.34"
+   },
+   {
+    "date": "2026/11/24",
+    "time": "00:30",
+    "importance": "不重要",
+    "name": "美国11月23日3个月期国债竞拍-中标利率(%)",
+    "region": "美国",
+    "previous": "4.16",
+    "predict": "",
+    "current": "4.18"
    },
    {
     "date": "2026/11/20",
@@ -4605,21 +4605,21 @@
     "date": "2026/11/10",
     "time": "00:30",
     "importance": "不重要",
-    "name": "美国11月9日3个月期国债竞拍-中标利率(%)",
-    "region": "美国",
-    "previous": "4.04",
-    "predict": "",
-    "current": "4.06"
-   },
-   {
-    "date": "2026/11/10",
-    "time": "00:30",
-    "importance": "不重要",
     "name": "美国11月9日6个月期国债竞拍-中标利率(%)",
     "region": "美国",
     "previous": "4.15",
     "predict": "",
     "current": "4.14"
+   },
+   {
+    "date": "2026/11/10",
+    "time": "00:30",
+    "importance": "不重要",
+    "name": "美国11月9日3个月期国债竞拍-中标利率(%)",
+    "region": "美国",
+    "previous": "4.04",
+    "predict": "",
+    "current": "4.06"
    },
    {
     "date": "2026/11/06",
@@ -4730,16 +4730,6 @@
     "previous": "7.41",
     "predict": "",
     "current": "7.37"
-   },
-   {
-    "date": "2026/10/27",
-    "time": "23:30",
-    "importance": "不重要",
-    "name": "美国10月27日12个月期国债竞拍-中标利率(%)",
-    "region": "美国",
-    "previous": "4.4",
-    "predict": "",
-    "current": "4.29"
    }
   ]
  },
@@ -5050,7 +5040,7 @@
     "importance": "重要",
     "name": "美国1月工业产出:环比(%)",
     "region": "美国",
-    "previous": "-0.12",
+    "previous": "-0.120000",
     "predict": "",
     "current": "未公布"
    },
@@ -5060,7 +5050,7 @@
     "importance": "重要",
     "name": "美国12月工业产出:环比(%)",
     "region": "美国",
-    "previous": "-0.12",
+    "previous": "-0.120000",
     "predict": "",
     "current": "未公布"
    },
@@ -5070,9 +5060,9 @@
     "importance": "重要",
     "name": "美国11月工业产出:环比(%)",
     "region": "美国",
-    "previous": "-0.39",
+    "previous": "-0.390000",
     "predict": "0.1",
-    "current": "-0.12"
+    "current": "-0.120000"
    },
    {
     "date": "2026/11/17",
@@ -5080,9 +5070,9 @@
     "importance": "重要",
     "name": "美国10月工业产出:环比(%)",
     "region": "美国",
-    "previous": "0.57",
+    "previous": "0.570000",
     "predict": "0.1",
-    "current": "-0.39"
+    "current": "-0.390000"
    }
   ]
  },
@@ -5149,36 +5139,6 @@
     "previous": "60337.4",
     "predict": "",
     "current": "67373.6"
-   },
-   {
-    "date": "2026/10/27",
-    "time": "09:30",
-    "importance": "重要",
-    "name": "中国9月规模以上工业企业利润年率-单月(%)",
-    "region": "中国",
-    "previous": "4.2",
-    "predict": "",
-    "current": "14.4"
-   },
-   {
-    "date": "2026/10/27",
-    "time": "09:30",
-    "importance": "不重要",
-    "name": "中国9月规模以上工业企业利润年率-年初至今(%)",
-    "region": "中国",
-    "previous": "15.7",
-    "predict": "",
-    "current": "15.5"
-   },
-   {
-    "date": "2026/10/27",
-    "time": "09:30",
-    "importance": "不重要",
-    "name": "中国9月规模以上工业企业利润金额-年初至今(亿元)",
-    "region": "中国",
-    "previous": "52719.8",
-    "predict": "",
-    "current": "60337.4"
    }
   ]
  },
@@ -5518,16 +5478,6 @@
     "previous": "46.8",
     "predict": "",
     "current": "48.5"
-   },
-   {
-    "date": "2026/10/27",
-    "time": "22:00",
-    "importance": "重要",
-    "name": "美国10月谘商会消费者信心指数:1985年=100",
-    "region": "美国",
-    "previous": "81.900000",
-    "predict": "81",
-    "current": "91.700000"
    }
   ]
  },
@@ -6423,16 +6373,6 @@
     "previous": "9.3",
     "predict": "",
     "current": "10.4"
-   },
-   {
-    "date": "2026/10/27",
-    "time": "20:55",
-    "importance": "不重要",
-    "name": "美国截至10月19日当周红皮书商业零售销售年率(%)",
-    "region": "美国",
-    "previous": "9",
-    "predict": "",
-    "current": "9.3"
    }
   ]
  },
